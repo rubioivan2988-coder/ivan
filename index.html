@@ -491,6 +491,7 @@
           <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
           <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
           <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
+          <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
           <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
         </nav>
 
@@ -978,7 +979,7 @@
                         </div>
                         <div class="p-2 rounded-xl bg-porcelain">
                           <p class="text-[9px] font-bold text-slatebody uppercase" data-i18n="famStatShieldLabel">Escudo Estafas</p>
-                          <p class="text-[10.5px] font-extrabold text-emeraldcalm mt-0.5" data-i18n="famStatShieldOn">✓ Activo</p>
+                          <p id="family-zone-shield" class="text-[10.5px] font-extrabold text-emeraldcalm mt-0.5" data-i18n="famStatShieldOn">✓ Activo</p>
                         </div>
                       </div>
                     </div>
@@ -1292,6 +1293,202 @@
       </div>
     </section>
 
+    <!-- ==================== 5.5. APP PERMISSIONS GUIDE (BILINGUAL ES/EN) ==================== -->
+    <section id="permisos" class="py-20 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto space-y-10">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="permEyebrow">
+            Guía fácil · Paso a paso
+          </span>
+          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="permTitle">
+            Permisos para que la app funcione al 100%
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="permSubtitle">
+            Al instalar Guardian Senior AI en el teléfono del adulto mayor, acepta estos 7 permisos para que la alarma suene fuerte incluso en silencio, el Escudo Antiestafas filtre mensajes al instante y la familia quede conectada sin problemas.
+          </p>
+        </div>
+
+        <!-- Quick Start: 3 Steps Block -->
+        <div class="vision-glass-strong rounded-[32px] p-6 sm:p-8 space-y-6 reveal">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-xl sm:text-2xl font-display font-extrabold text-ink" data-i18n="startStepsTitle">
+              Cómo empezar en 3 pasos
+            </h3>
+            <span class="px-3 py-1 rounded-full bg-emeraldcalm/12 text-emeraldcalm text-[11px] font-extrabold" data-i18n="startStepsBadge">
+              Configuración en menos de 2 min
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl bg-white/90 border border-black/5 space-y-2">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-cobalt text-white text-xs font-extrabold">1</span>
+              <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep1Title">Paso 1</p>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep1Desc">
+                Crea tu cuenta y elige si eres Adulto Mayor o Familiar / Cuidador.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white/90 border border-black/5 space-y-2">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-cobalt text-white text-xs font-extrabold">2</span>
+              <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep2Title">Paso 2</p>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep2Desc">
+                En el teléfono del adulto mayor, configura su Zona Segura (casa y radio de 50 a 500 m) y activa los permisos de esta guía.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white/90 border border-black/5 space-y-2">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-emeraldcalm text-white text-xs font-extrabold">3</span>
+              <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep3Title">Paso 3</p>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep3Desc">
+                En el teléfono del familiar, escanea el Código QR (o escribe el código de 6 dígitos) para quedar conectados al instante.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Featured Permission 1: Acceso a los modos / No molestar -->
+          <div class="vision-glass-strong rounded-[28px] p-6 border-2 border-cobalt/25 shadow-vision flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <div class="w-11 h-11 rounded-2xl bg-coral/12 text-coral flex items-center justify-center text-xl">
+                  🔕
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-coral/12 text-coral text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permCriticalBadge">
+                  Muy importante
+                </span>
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm1Title">
+                Acceso a los modos (No molestar)
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm1Desc">
+                Cuando Android te muestre "¿Permitir que Guardian Senior AI acceda a los modos?", toca "Permitir" y activa el interruptor. Esto deja que la alarma de emergencia suene a máximo volumen aunque el teléfono esté en silencio o en modo No molestar.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm1Action">
+              Qué tocar: Activar interruptor → Permitir
+            </div>
+          </div>
+
+          <!-- Featured Permission 2: Acceso a notificaciones (Escudo Antiestafas) -->
+          <div class="vision-glass-strong rounded-[28px] p-6 border-2 border-cobalt/25 shadow-vision flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">
+                  🛡️
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-cobalt/12 text-cobalt text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permImportantBadge">
+                  Importante
+                </span>
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm6Title">
+                Acceso a notificaciones (Escudo Antiestafas)
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm6Desc">
+                Necesario para que Guardian revise automáticamente los SMS y mensajes sospechosos apenas llegan, incluso con la app cerrada.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm6Action">
+              Qué tocar: Escudo Estafas → Activar → Permitir acceso a notificaciones
+            </div>
+          </div>
+
+          <!-- Permission 3: Ubicación GPS -->
+          <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">
+                📍
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm2Title">
+                Ubicación GPS (Siempre)
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm2Desc">
+                Permite que la Zona Segura y el botón SOS envíen la ubicación exacta a la familia incluso cuando la pantalla está apagada o la app está en segundo plano.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm2Action">
+              Qué tocar: Permitir todo el tiempo
+            </div>
+          </div>
+
+          <!-- Permission 4: Notificaciones y Alarmas -->
+          <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-2xl bg-emeraldcalm/12 text-emeraldcalm flex items-center justify-center text-xl">
+                🔔
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm3Title">
+                Notificaciones y Alarmas
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm3Desc">
+                Necesario para mostrar alertas de estafas en tiempo real, avisos de chequeo diario y notificaciones prioritarias para la familia.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm3Action">
+              Qué tocar: Permitir notificaciones
+            </div>
+          </div>
+
+          <!-- Permission 5: Micrófono -->
+          <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-2xl bg-lavender/20 text-ink flex items-center justify-center text-xl">
+                🎙️
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm4Title">
+                Micrófono
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm4Desc">
+                Se usa únicamente cuando tocas "Presiona para hablar" para escuchar tu voz con calma y responderte al instante.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm4Action">
+              Qué tocar: Mientras la app está en uso
+            </div>
+          </div>
+
+          <!-- Permission 6: Cámara (Conexión familiar) -->
+          <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-2xl bg-skysoft/20 text-cobalt flex items-center justify-center text-xl">
+                📷
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm7Title">
+                Cámara (Conexión familiar)
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm7Desc">
+                Se usa únicamente para escanear el código QR del adulto mayor y vincular a la familia en segundos.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm7Action">
+              Qué tocar: Mientras la app está en uso
+            </div>
+          </div>
+
+          <!-- Permission 7: Batería sin restricciones -->
+          <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal md:col-span-2 lg:col-span-3">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center text-xl">
+                🔋
+              </div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm5Title">
+                Batería sin restricciones
+              </h3>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm5Desc">
+                Evita que el teléfono "duerma" o cierre Guardian Senior AI cuando lleva horas sin usarse, asegurando que el botón SOS, el Escudo Anti-Estafas y la Zona Segura estén siempre despiertos las 24 horas.
+              </p>
+              <p class="text-xs sm:text-sm font-semibold text-amber-800 bg-amber-500/10 border border-amber-500/20 rounded-2xl px-3.5 py-2.5" data-i18n="perm5Tip">
+                Tip: En OnePlus, OPPO o Xiaomi, también puedes bloquear la app con el candado en aplicaciones recientes.
+              </p>
+            </div>
+            <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm5Action">
+              Qué tocar: Ajustes de la app → Batería → Sin restricciones
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== 6. FOOTER ==================== -->
     <footer class="border-t border-black/5 bg-white/60 backdrop-blur-md pt-10 pb-24 px-5 sm:px-8">
       <div class="max-w-5xl mx-auto text-center space-y-4">
@@ -1299,6 +1496,7 @@
           <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
           <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
           <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
+          <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
           <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
           <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="hover:text-cobalt transition-colors" data-i18n="footerTop">↑ Volver arriba</button>
         </div>
@@ -1465,17 +1663,9 @@
 
   <!-- ==================== BILINGUAL I18N + SOUND ENGINE + THREE.JS + TWIN PHONES ==================== -->
   <script>
-    // =========================================================================
-    // 0. LAUNCH CONFIGURATION (Conecta tu Formspree aquí en 1 sola línea)
-    // =========================================================================
-    // Crea una cuenta gratis en formspree.io y pega tu endpoint abajo, ej:
-    // const WAITLIST_ENDPOINT = 'https://formspree.io/f/tuCodigoAqui';
     const WAITLIST_ENDPOINT = '';
     const WAITLIST_EMAIL_FALLBACK = 'hola@guardianseniorai.com';
 
-    // =========================================================================
-    // 1. COMPLETE BILINGUAL DICTIONARY (ES / EN)
-    // =========================================================================
     const I18N = {
       es: {
         pageTitle: 'Guardian Senior AI — Tranquilidad real para quien más quieres',
@@ -1493,6 +1683,7 @@
         navApp: 'La App',
         navShield: 'Escudo',
         navSafeZone: 'Zona Segura',
+        navPermissions: 'Permisos',
         navPricing: 'Precios',
         navCta: 'Probar Demo',
         heroBadge: 'Protección diseñada con calma • Sin anuncios',
@@ -1720,6 +1911,41 @@
         calcShareWaMsg: (n, mo, fam) =>
           `Hola familia 👋 Miren esta app para cuidar a nuestros mayores: Guardian Senior AI. Para ${n === 1 ? '1 adulto mayor' : `${n} adultos mayores`} sale en $${mo}/mes e incluye hasta ${fam} familiares gratis para recibir alertas SOS, Escudo Anti-Estafas y Zona Segura GPS. Échenle un ojo aquí: https://guardianseniorai.com`,
         priceFootnote: 'Precios estimados de la aplicación móvil (impuestos o facturación de tienda pueden aplicar según la región; disponibilidad vía guardianseniorai.com).',
+        permEyebrow: 'Guía fácil · Paso a paso',
+        permTitle: 'Permisos para que la app funcione al 100%',
+        permSubtitle: 'Al instalar Guardian Senior AI en el teléfono del adulto mayor, acepta estos 7 permisos para que la alarma suene fuerte incluso en silencio, el Escudo Antiestafas filtre mensajes al instante y la familia quede conectada sin problemas.',
+        startStepsTitle: 'Cómo empezar en 3 pasos',
+        startStepsBadge: 'Configuración en menos de 2 min',
+        startStep1Title: 'Paso 1',
+        startStep1Desc: 'Crea tu cuenta y elige si eres Adulto Mayor o Familiar / Cuidador.',
+        startStep2Title: 'Paso 2',
+        startStep2Desc: 'En el teléfono del adulto mayor, configura su Zona Segura (casa y radio de 50 a 500 m) y activa los permisos de esta guía.',
+        startStep3Title: 'Paso 3',
+        startStep3Desc: 'En el teléfono del familiar, escanea el Código QR (o escribe el código de 6 dígitos) para quedar conectados al instante.',
+        permCriticalBadge: 'Muy importante',
+        permImportantBadge: 'Importante',
+        perm1Title: 'Acceso a los modos (No molestar)',
+        perm1Desc: 'Cuando Android te muestre "¿Permitir que Guardian Senior AI acceda a los modos?", toca "Permitir" y activa el interruptor. Esto deja que la alarma de emergencia suene a máximo volumen aunque el teléfono esté en silencio o en modo No molestar.',
+        perm1Action: 'Qué tocar: Activar interruptor → Permitir',
+        perm2Title: 'Ubicación GPS (Siempre)',
+        perm2Desc: 'Permite que la Zona Segura y el botón SOS envíen la ubicación exacta a la familia incluso cuando la pantalla está apagada o la app está en segundo plano.',
+        perm2Action: 'Qué tocar: Permitir todo el tiempo',
+        perm3Title: 'Notificaciones y Alarmas',
+        perm3Desc: 'Necesario para mostrar alertas de estafas en tiempo real, avisos de chequeo diario y notificaciones prioritarias para la familia.',
+        perm3Action: 'Qué tocar: Permitir notificaciones',
+        perm4Title: 'Micrófono',
+        perm4Desc: 'Se usa únicamente cuando tocas "Presiona para hablar" para escuchar tu voz con calma y responderte al instante.',
+        perm4Action: 'Qué tocar: Mientras la app está en uso',
+        perm5Title: 'Batería sin restricciones',
+        perm5Desc: 'Evita que el teléfono "duerma" o cierre Guardian Senior AI cuando lleva horas sin usarse, asegurando que el botón SOS, el Escudo Anti-Estafas y la Zona Segura estén siempre despiertos las 24 horas.',
+        perm5Tip: 'Tip: En OnePlus, OPPO o Xiaomi, también puedes bloquear la app con el candado en aplicaciones recientes.',
+        perm5Action: 'Qué tocar: Ajustes de la app → Batería → Sin restricciones',
+        perm6Title: 'Acceso a notificaciones (Escudo Antiestafas)',
+        perm6Desc: 'Necesario para que Guardian revise automáticamente los SMS y mensajes sospechosos apenas llegan, incluso con la app cerrada.',
+        perm6Action: 'Qué tocar: Escudo Estafas → Activar → Permitir acceso a notificaciones',
+        perm7Title: 'Cámara (Conexión familiar)',
+        perm7Desc: 'Se usa únicamente para escanear el código QR del adulto mayor y vincular a la familia en segundos.',
+        perm7Action: 'Qué tocar: Mientras la app está en uso',
         footerTop: '↑ Volver arriba',
         sosModalTitle: 'Alerta SOS Simulada',
         sosModalDesc: 'En la app real, esto enviaría una alerta prioritaria con ubicación GPS a tus familiares conectados (María y hasta 4 cuidadores más).',
@@ -1771,6 +1997,7 @@
         navApp: 'The App',
         navShield: 'Shield',
         navSafeZone: 'Safe Zone',
+        navPermissions: 'Permissions',
         navPricing: 'Pricing',
         navCta: 'Try Demo',
         heroBadge: 'Protection designed for calm • Ad-free',
@@ -1998,6 +2225,41 @@
         calcShareWaMsg: (n, mo, fam) =>
           `Hey family 👋 Take a look at Guardian Senior AI to keep our parents safe: for ${n === 1 ? '1 senior' : `${n} seniors`}, it's just $${mo}/mo and includes up to ${fam} family members free for SOS alerts, Scam Shield, and Safe Zone GPS. Check it out: https://guardianseniorai.com`,
         priceFootnote: 'Estimated mobile app pricing (taxes/store billing may apply by region; launch availability via guardianseniorai.com).',
+        permEyebrow: 'Easy Guide · Step by Step',
+        permTitle: 'Permissions to keep the app at 100%',
+        permSubtitle: 'When installing Guardian Senior AI on the senior’s phone, allow these 7 permissions so emergency alarms ring loud even on silent, Scam Shield scans messages instantly, and family stays connected smoothly.',
+        startStepsTitle: 'How to get started in 3 steps',
+        startStepsBadge: 'Setup in under 2 min',
+        startStep1Title: 'Step 1',
+        startStep1Desc: 'Create your account and choose whether you are the Senior or Family / Caregiver.',
+        startStep2Title: 'Step 2',
+        startStep2Desc: 'On the senior’s phone, set up their Safe Zone (home and 50 to 500 m radius) and enable the permissions in this guide.',
+        startStep3Title: 'Step 3',
+        startStep3Desc: 'On the family member’s phone, scan the QR Code (or enter the 6-digit code) to connect instantly.',
+        permCriticalBadge: 'Very important',
+        permImportantBadge: 'Important',
+        perm1Title: 'Modes & Do Not Disturb Access',
+        perm1Desc: 'When Android asks "Allow Guardian Senior AI to access modes?", tap "Allow" and turn the switch on. This lets the emergency alarm ring at full volume even if the phone is muted or on Do Not Disturb.',
+        perm1Action: 'What to tap: Turn switch ON → Allow',
+        perm2Title: 'GPS Location (Always)',
+        perm2Desc: 'Lets Safe Zone and the SOS button send the exact location to family even when the screen is off or the app is in the background.',
+        perm2Action: 'What to tap: Allow all the time',
+        perm3Title: 'Notifications & Alarms',
+        perm3Desc: 'Required to show real-time scam alerts, daily check-in reminders, and priority notifications for connected family.',
+        perm3Action: 'What to tap: Allow notifications',
+        perm4Title: 'Microphone',
+        perm4Desc: 'Used only when you tap "Press to talk" so the assistant can listen calmly and answer you right away.',
+        perm4Action: 'What to tap: While using the app',
+        perm5Title: 'Unrestricted Battery',
+        perm5Desc: 'Prevents the phone from putting Guardian Senior AI to sleep after hours of inactivity, keeping SOS, Scam Shield, and Safe Zone active 24/7.',
+        perm5Tip: 'Tip: On OnePlus, OPPO, or Xiaomi phones, you can also lock the app using the padlock icon in Recent Apps.',
+        perm5Action: 'What to tap: App settings → Battery → Unrestricted',
+        perm6Title: 'Notification Access (Scam Shield)',
+        perm6Desc: 'Required so Guardian can automatically scan incoming SMS and suspicious messages the moment they arrive, even when the app is closed.',
+        perm6Action: 'What to tap: Scam Shield → Enable → Allow notification access',
+        perm7Title: 'Camera (Family Pairing)',
+        perm7Desc: 'Used only to scan the senior’s QR code and link family members in seconds.',
+        perm7Action: 'What to tap: While using the app',
         footerTop: '↑ Back to top',
         sosModalTitle: 'Simulated SOS Alert',
         sosModalDesc: 'In the real app, this sends a priority alert with live GPS location to your connected family (María and up to 4 other caregivers).',
@@ -2046,9 +2308,6 @@
         : (I18N.es[key] || key);
     }
 
-    // =========================================================================
-    // 2. SUBTLE TACTILE SOUND ENGINE (WEB AUDIO API) + REAL BILINGUAL VOICE
-    // =========================================================================
     let soundEnabled = true;
     let audioCtx = null;
 
@@ -2165,9 +2424,6 @@
       updateSoundButtonUI();
     };
 
-    // =========================================================================
-    // 3. TWIN PHONE SYNC ENGINE (EDUARDO -> MARÍA LIVE FEED)
-    // =========================================================================
     const familyFeedItems = [
       { badgeKey: 'famInitial1Badge', timeKey: 'famInitial1Time', textKey: 'famInitial1Text', tone: 'emerald' },
       { badgeKey: 'famInitial2Badge', timeKey: 'famInitial2Time', textKey: 'famInitial2Text', tone: 'coral' },
@@ -2251,9 +2507,6 @@
       }, 360);
     }
 
-    // =========================================================================
-    // 4. LANGUAGE SWITCHER
-    // =========================================================================
     window.setLanguage = function (lang) {
       currentLang = lang === 'en' ? 'en' : 'es';
       try { localStorage.setItem('gsai_lang', currentLang); } catch (_) {}
@@ -2306,16 +2559,12 @@
       syncAgentWelcomeLanguage();
     };
 
-    // =========================================================================
-    // 5. THREE.JS SPATIAL 3D ENGINE (4 SCULPTURES + REACTIVE SHIELD PARTICLES)
-    // =========================================================================
     let activeSceneIdx = 0;
     let manualSceneOverride = false;
     let manualOverrideTimer = null;
     let exploreMode = false;
     let geofenceAlertState = false;
     let shieldAlertPulse = 0;
-
     let threeState = null;
 
     function initSpatial3D() {
@@ -2355,12 +2604,8 @@
       const stageRoot = new THREE.Group();
       scene.add(stageRoot);
 
-      // --- Sculpture 0: Iridescent Calm Orb (GLSL Shader) ---
       const orbGroup = new THREE.Group();
-      const orbUniforms = {
-        uTime: { value: 0 },
-        uAlert: { value: 0 },
-      };
+      const orbUniforms = { uTime: { value: 0 }, uAlert: { value: 0 } };
       const orbMat = new THREE.ShaderMaterial({
         uniforms: orbUniforms,
         transparent: true,
@@ -2418,7 +2663,6 @@
       orbGroup.add(haloRing2);
       stageRoot.add(orbGroup);
 
-      // --- Sculpture 1: Reactive 3D Anti-Scam Shield + Attack Particles ---
       const shieldGroup = new THREE.Group();
       const shieldShape = new THREE.Shape();
       shieldShape.moveTo(0, 1.85);
@@ -2472,17 +2716,10 @@
         const mesh = new THREE.Mesh(shardGeo, pMat);
         mesh.visible = false;
         shieldGroup.add(mesh);
-        shieldParticles.push({
-          mesh,
-          mat: pMat,
-          vel: new THREE.Vector3(),
-          state: 'idle',
-          life: 0,
-        });
+        shieldParticles.push({ mesh, mat: pMat, vel: new THREE.Vector3(), state: 'idle', life: 0 });
       }
       stageRoot.add(shieldGroup);
 
-      // --- Sculpture 2: Safe Zone GPS 3D Diorama ---
       const geoGroup = new THREE.Group();
       const baseDisc = new THREE.Mesh(
         new THREE.CylinderGeometry(2.35, 2.5, 0.18, 64),
@@ -2526,7 +2763,6 @@
       geoGroup.rotation.x = 0.26;
       stageRoot.add(geoGroup);
 
-      // --- Sculpture 3: Dual Connection (1 Senior Core + 5 Family Nodes) ---
       const dualGroup = new THREE.Group();
       const coreNode = new THREE.Mesh(
         new THREE.SphereGeometry(0.75, 36, 36),
@@ -2569,14 +2805,7 @@
         g.visible = idx === 0;
       });
 
-      let pointerX = 0;
-      let pointerY = 0;
-      let dragging = false;
-      let prevX = 0;
-      let prevY = 0;
-      let orbitRotY = 0;
-      let orbitRotX = 0;
-      let shockwaveProgress = 1;
+      let pointerX = 0, pointerY = 0, dragging = false, prevX = 0, prevY = 0, orbitRotY = 0, orbitRotX = 0, shockwaveProgress = 1;
 
       window.addEventListener('mousemove', (e) => {
         pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
@@ -2585,17 +2814,14 @@
 
       canvas.addEventListener('pointerdown', (e) => {
         if (!exploreMode) return;
-        dragging = true;
-        prevX = e.clientX;
-        prevY = e.clientY;
+        dragging = true; prevX = e.clientX; prevY = e.clientY;
         canvas.setPointerCapture?.(e.pointerId);
       });
       canvas.addEventListener('pointermove', (e) => {
         if (!exploreMode || !dragging) return;
         orbitRotY += (e.clientX - prevX) * 0.008;
         orbitRotX = Math.max(-0.9, Math.min(0.9, orbitRotX + (e.clientY - prevY) * 0.006));
-        prevX = e.clientX;
-        prevY = e.clientY;
+        prevX = e.clientX; prevY = e.clientY;
       });
       const endDrag = () => { dragging = false; };
       canvas.addEventListener('pointerup', endDrag);
@@ -2640,20 +2866,8 @@
       }
 
       threeState = {
-        sculptures,
-        orbUniforms,
-        shieldMat,
-        safeRingMat,
-        safePulseMat,
-        safePulseRing,
-        pinMat,
-        seniorPin,
-        haloRing,
-        haloRing2,
-        shieldAura,
-        dualGroup,
-        stageRoot,
-        spawnShieldImpact,
+        sculptures, orbUniforms, shieldMat, safeRingMat, safePulseMat, safePulseRing,
+        pinMat, seniorPin, haloRing, haloRing2, shieldAura, dualGroup, stageRoot, spawnShieldImpact,
       };
 
       const clock = new THREE.Clock();
@@ -2724,10 +2938,7 @@
             p.life -= dt * 1.1;
             p.mat.opacity = Math.max(0, p.life);
             p.mesh.scale.setScalar(Math.max(0.05, p.life * 0.75));
-            if (p.life <= 0) {
-              p.state = 'idle';
-              p.mesh.visible = false;
-            }
+            if (p.life <= 0) { p.state = 'idle'; p.mesh.visible = false; }
           }
         });
 
@@ -2740,7 +2951,6 @@
         safePulseRing.scale.setScalar(pulseScale);
 
         dualGroup.rotation.y = t * 0.28;
-
         renderer.render(scene, camera);
       }
       animate();
@@ -2774,14 +2984,9 @@
         exitBar.classList.toggle('hidden', !exploreMode);
         exitBar.classList.toggle('flex', exploreMode);
       }
-      if (exploreMode && dock) {
-        dock.classList.remove('dock-hidden');
-      }
+      if (exploreMode && dock) dock.classList.remove('dock-hidden');
     };
 
-    // =========================================================================
-    // 6. INTERACTIVE TWIN PHONE ACTIONS (VOICE, CHECK-IN, SOS, NOTIFY)
-    // =========================================================================
     let phoneToastTimer = null;
 
     window.showPhoneToast = function (msg) {
@@ -2794,8 +2999,7 @@
     };
 
     window.switchPhoneScreen = function (name) {
-      const screens = ['home', 'welcome', 'scam'];
-      screens.forEach((s) => {
+      ['home', 'welcome', 'scam'].forEach((s) => {
         const panel = document.getElementById(`screen-${s}`);
         const tab = document.getElementById(`phone-tab-${s}`);
         const active = s === name;
@@ -2841,9 +3045,7 @@
       if (label) label.textContent = tr('checkinSentLabel');
       showPhoneToast(tr('checkinToast'));
       syncEventToMaria('famLiveCheckinBadge', 'famLiveCheckinText', 'emerald', '♥');
-      setTimeout(() => {
-        if (label) label.textContent = tr('checkinBtnLabel');
-      }, 3200);
+      setTimeout(() => { if (label) label.textContent = tr('checkinBtnLabel'); }, 3200);
     };
 
     window.triggerNotifyFamily = function () {
@@ -2890,29 +3092,21 @@
       const sosText = document.getElementById('phone-sos-text');
       if (!sosBtn || !sosFill || !sosText) return;
 
-      let holdStart = 0;
-      let holdFrame = null;
-      let triggered = false;
-      let lastTickStep = -1;
+      let holdStart = 0, holdFrame = null, triggered = false, lastTickStep = -1;
       const HOLD_MS = 2000;
 
       const cancelHold = () => {
         if (holdFrame) cancelAnimationFrame(holdFrame);
         holdFrame = null;
-        if (!triggered && holdStart > 0 && Date.now() - holdStart < HOLD_MS) {
-          showPhoneToast(tr('toastHold2s'));
-        }
-        holdStart = 0;
-        lastTickStep = -1;
+        if (!triggered && holdStart > 0 && Date.now() - holdStart < HOLD_MS) showPhoneToast(tr('toastHold2s'));
+        holdStart = 0; lastTickStep = -1;
         sosFill.style.width = '0%';
         sosText.textContent = tr('barSos');
       };
 
       const startHold = (e) => {
         e.preventDefault();
-        triggered = false;
-        holdStart = Date.now();
-        lastTickStep = -1;
+        triggered = false; holdStart = Date.now(); lastTickStep = -1;
         sosText.textContent = tr('barSosHolding');
 
         const step = () => {
@@ -2921,10 +3115,7 @@
           sosFill.style.width = `${pct}%`;
 
           const tickStep = Math.floor(pct / 25);
-          if (tickStep > lastTickStep && pct < 100) {
-            lastTickStep = tickStep;
-            SoundFX.sosTick(pct);
-          }
+          if (tickStep > lastTickStep && pct < 100) { lastTickStep = tickStep; SoundFX.sosTick(pct); }
 
           if (elapsed >= HOLD_MS) {
             triggered = true;
@@ -2932,12 +3123,8 @@
             SoundFX.sosAlert();
             syncEventToMaria('famLiveSosBadge', 'famLiveSosText', 'coral', '🚨');
             openSosModal();
-            setTimeout(() => {
-              sosFill.style.width = '0%';
-              sosText.textContent = tr('barSos');
-            }, 900);
-            holdStart = 0;
-            holdFrame = null;
+            setTimeout(() => { sosFill.style.width = '0%'; sosText.textContent = tr('barSos'); }, 900);
+            holdStart = 0; holdFrame = null;
             return;
           }
           holdFrame = requestAnimationFrame(step);
@@ -2951,9 +3138,6 @@
       sosBtn.addEventListener('pointercancel', cancelHold);
     }
 
-    // =========================================================================
-    // 7. ANTI-SCAM LAB & SAFE ZONE SIMULATION
-    // =========================================================================
     window.focusScamLab = function () {
       setManualScene(1);
       setTimeout(() => document.getElementById('scam-lab-input')?.focus(), 350);
@@ -2971,27 +3155,9 @@
       const box = document.getElementById('scam-lab-verdict');
       if (!box) return;
       const styles = {
-        high: {
-          pill: 'bg-coral/15 text-coral',
-          badge: tr('verdictHighBadge'),
-          sub: tr('verdictHighSub'),
-          reason: tr('verdictHighReason'),
-          action: tr('verdictHighAction'),
-        },
-        sus: {
-          pill: 'bg-amber-500/15 text-amber-700',
-          badge: tr('verdictSusBadge'),
-          sub: tr('verdictSusSub'),
-          reason: tr('verdictSusReason'),
-          action: tr('verdictSusAction'),
-        },
-        safe: {
-          pill: 'bg-emeraldcalm/15 text-emeraldcalm',
-          badge: tr('verdictSafeBadge'),
-          sub: tr('verdictSafeSub'),
-          reason: tr('verdictSafeReason'),
-          action: tr('verdictSafeAction'),
-        },
+        high: { pill: 'bg-coral/15 text-coral', badge: tr('verdictHighBadge'), sub: tr('verdictHighSub'), reason: tr('verdictHighReason'), action: tr('verdictHighAction') },
+        sus: { pill: 'bg-amber-500/15 text-amber-700', badge: tr('verdictSusBadge'), sub: tr('verdictSusSub'), reason: tr('verdictSusReason'), action: tr('verdictSusAction') },
+        safe: { pill: 'bg-emeraldcalm/15 text-emeraldcalm', badge: tr('verdictSafeBadge'), sub: tr('verdictSafeSub'), reason: tr('verdictSafeReason'), action: tr('verdictSafeAction') },
       };
       const cfg = styles[level] || styles.safe;
       box.innerHTML = `
@@ -3028,15 +3194,9 @@
         threeState.spawnShieldImpact(level);
       }
 
-      if (level === 'high') {
-        SoundFX.shieldBlock();
-        syncEventToMaria('famLiveScamHighBadge', 'famLiveScamHighText', 'coral', '🛡️');
-      } else if (level === 'sus') {
-        SoundFX.shieldBlock();
-        syncEventToMaria('famLiveScamSusBadge', 'famLiveScamSusText', 'amber', '⚠');
-      } else {
-        SoundFX.shieldSafe();
-      }
+      if (level === 'high') { SoundFX.shieldBlock(); syncEventToMaria('famLiveScamHighBadge', 'famLiveScamHighText', 'coral', '🛡️'); }
+      else if (level === 'sus') { SoundFX.shieldBlock(); syncEventToMaria('famLiveScamSusBadge', 'famLiveScamSusText', 'amber', '⚠'); }
+      else { SoundFX.shieldSafe(); }
     };
 
     function applyGeofenceVisualText(isAlert) {
@@ -3059,9 +3219,7 @@
         card.className = isAlert
           ? 'mt-5 p-4 rounded-2xl bg-amber-500/12 border border-amber-500/35 transition-all'
           : 'mt-5 p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all';
-        badge.className = isAlert
-          ? 'text-[11px] font-extrabold text-amber-700'
-          : 'text-[11px] font-extrabold text-emeraldcalm';
+        badge.className = isAlert ? 'text-[11px] font-extrabold text-amber-700' : 'text-[11px] font-extrabold text-emeraldcalm';
         badge.textContent = isAlert ? tr('geoAlertBadge') : tr('geoSafeBadge');
         text.textContent = isAlert ? tr('geoAlertText') : tr('geoSafeText');
       }
@@ -3080,20 +3238,10 @@
       const mapCircle = document.getElementById('mini-map-circle');
       const mapDot = document.getElementById('mini-map-dot');
       const mapBadge = document.getElementById('mini-map-badge');
-      if (mapCircle) {
-        mapCircle.className = isAlert
-          ? 'w-11 h-11 rounded-full bg-amber-500/20 border border-amber-500/60 flex items-center justify-center transition-colors'
-          : 'w-11 h-11 rounded-full bg-cobalt/15 border border-cobalt/50 flex items-center justify-center transition-colors';
-      }
-      if (mapDot) {
-        mapDot.className = isAlert
-          ? 'w-2.5 h-2.5 rounded-full bg-amber-500 border-2 border-white shadow transition-colors'
-          : 'w-2.5 h-2.5 rounded-full bg-cobalt border-2 border-white shadow transition-colors';
-      }
+      if (mapCircle) mapCircle.className = isAlert ? 'w-11 h-11 rounded-full bg-amber-500/20 border border-amber-500/60 flex items-center justify-center transition-colors' : 'w-11 h-11 rounded-full bg-cobalt/15 border border-cobalt/50 flex items-center justify-center transition-colors';
+      if (mapDot) mapDot.className = isAlert ? 'w-2.5 h-2.5 rounded-full bg-amber-500 border-2 border-white shadow transition-colors' : 'w-2.5 h-2.5 rounded-full bg-cobalt border-2 border-white shadow transition-colors';
       if (mapBadge) {
-        mapBadge.className = isAlert
-          ? 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-amber-700 transition-colors'
-          : 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-cobalt transition-colors';
+        mapBadge.className = isAlert ? 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-amber-700 transition-colors' : 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-cobalt transition-colors';
         mapBadge.textContent = isAlert ? tr('miniMapOut') : tr('miniMapHome');
       }
 
@@ -3101,24 +3249,10 @@
       const famAvatar = document.getElementById('family-avatar-ring');
       const famStatusSub = document.getElementById('family-status-sub');
       const famZoneVal = document.getElementById('family-zone-val');
-      if (famCard) {
-        famCard.className = isAlert
-          ? 'p-3.5 rounded-3xl bg-white shadow-sm border border-amber-500/45 space-y-2.5 transition-all'
-          : 'p-3.5 rounded-3xl bg-white shadow-sm border border-emeraldcalm/25 space-y-2.5 transition-all';
-      }
-      if (famAvatar) {
-        famAvatar.className = isAlert
-          ? 'w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center font-extrabold text-sm'
-          : 'w-10 h-10 rounded-2xl bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center font-extrabold text-sm';
-      }
-      if (famStatusSub) {
-        famStatusSub.className = isAlert ? 'text-[10px] font-bold text-amber-700' : 'text-[10px] font-bold text-emeraldcalm';
-        famStatusSub.textContent = isAlert ? tr('famStatusAlert') : tr('famStatusCalm');
-      }
-      if (famZoneVal) {
-        famZoneVal.className = isAlert ? 'text-[10.5px] font-extrabold text-amber-700 mt-0.5' : 'text-[10.5px] font-extrabold text-ink mt-0.5';
-        famZoneVal.textContent = isAlert ? tr('famStatZoneOut') : tr('famStatZoneSafe');
-      }
+      if (famCard) famCard.className = isAlert ? 'p-3.5 rounded-3xl bg-white shadow-sm border border-amber-500/45 space-y-2.5 transition-all' : 'p-3.5 rounded-3xl bg-white shadow-sm border border-emeraldcalm/25 space-y-2.5 transition-all';
+      if (famAvatar) famAvatar.className = isAlert ? 'w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center font-extrabold text-sm' : 'w-10 h-10 rounded-2xl bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center font-extrabold text-sm';
+      if (famStatusSub) { famStatusSub.className = isAlert ? 'text-[10px] font-bold text-amber-700' : 'text-[10px] font-bold text-emeraldcalm'; famStatusSub.textContent = isAlert ? tr('famStatusAlert') : tr('famStatusCalm'); }
+      if (famZoneVal) { famZoneVal.className = isAlert ? 'text-[10.5px] font-extrabold text-amber-700 mt-0.5' : 'text-[10.5px] font-extrabold text-ink mt-0.5'; famZoneVal.textContent = isAlert ? tr('famStatZoneOut') : tr('famStatZoneSafe'); }
 
       if (threeState) {
         const ringCol = isAlert ? 0xf59e0b : 0x0f9d68;
@@ -3131,18 +3265,10 @@
       geofenceAlertState = Boolean(isAlert);
       setManualScene(2);
       applyGeofenceVisualText(geofenceAlertState);
-      if (geofenceAlertState) {
-        SoundFX.shieldBlock();
-        syncEventToMaria('famLiveGeoOutBadge', 'famLiveGeoOutText', 'amber', '⚠');
-      } else {
-        SoundFX.shieldSafe();
-        syncEventToMaria('famLiveGeoInBadge', 'famLiveGeoInText', 'emerald', '✓');
-      }
+      if (geofenceAlertState) { SoundFX.shieldBlock(); syncEventToMaria('famLiveGeoOutBadge', 'famLiveGeoOutText', 'amber', '⚠'); }
+      else { SoundFX.shieldSafe(); syncEventToMaria('famLiveGeoInBadge', 'famLiveGeoInText', 'emerald', '✓'); }
     };
 
-    // =========================================================================
-    // 8. INTERACTIVE PRICING CALCULATOR (1 TO 5 SENIORS) + WHATSAPP SHARE
-    // =========================================================================
     let seniorCount = 1;
     const PRICE_PER_SENIOR = 2.99;
 
@@ -3166,20 +3292,9 @@
       if (familyEl) familyEl.textContent = I18N[currentLang].calcFamilyFmt(maxFamily);
     }
 
-    window.setSeniorCount = function (val) {
-      seniorCount = Math.max(1, Math.min(5, Number(val) || 1));
-      updatePricingCalculator();
-    };
-
-    window.changeSeniorCount = function (delta) {
-      setSeniorCount(seniorCount + delta);
-    };
-
-    window.incrementCalculatorTo = function (target) {
-      setSeniorCount(target);
-      document.getElementById('calculadora-precios')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    };
-
+    window.setSeniorCount = function (val) { seniorCount = Math.max(1, Math.min(5, Number(val) || 1)); updatePricingCalculator(); };
+    window.changeSeniorCount = function (delta) { setSeniorCount(seniorCount + delta); };
+    window.incrementCalculatorTo = function (target) { setSeniorCount(target); document.getElementById('calculadora-precios')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
     window.sharePlanWhatsApp = function () {
       const monthly = (seniorCount * PRICE_PER_SENIOR).toFixed(2);
       const maxFamily = seniorCount * 5;
@@ -3188,20 +3303,14 @@
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     };
 
-    // =========================================================================
-    // 9. MODALS, WAITLIST SUBMISSION, SUPPORT AGENT CHAT (ELENA) & OBSERVERS
-    // =========================================================================
     let agentChatOpen = false;
 
     function syncAgentWelcomeLanguage() {
       const feed = document.getElementById('agent-messages');
       if (!feed) return;
       const welcomeEl = feed.querySelector('[data-agent-welcome="true"]');
-      if (welcomeEl) {
-        welcomeEl.textContent = tr('agentWelcome');
-      } else if (feed.children.length === 0) {
-        appendAgentMessage(tr('agentWelcome'), 'bot', true);
-      }
+      if (welcomeEl) welcomeEl.textContent = tr('agentWelcome');
+      else if (feed.children.length === 0) appendAgentMessage(tr('agentWelcome'), 'bot', true);
     }
 
     function appendAgentMessage(text, sender, isWelcome = false) {
@@ -3227,25 +3336,16 @@
       panel.classList.toggle('hidden', !agentChatOpen);
       panel.classList.toggle('flex', agentChatOpen);
       if (agentChatOpen && tooltip) tooltip.classList.add('hidden');
-      if (agentChatOpen) {
-        syncAgentWelcomeLanguage();
-        setTimeout(() => document.getElementById('agent-input')?.focus(), 120);
-      }
+      if (agentChatOpen) { syncAgentWelcomeLanguage(); setTimeout(() => document.getElementById('agent-input')?.focus(), 120); }
     };
 
-    window.dismissAgentTooltip = function () {
-      const tooltip = document.getElementById('agent-tooltip');
-      if (tooltip) tooltip.classList.add('hidden');
-    };
+    window.dismissAgentTooltip = function () { document.getElementById('agent-tooltip')?.classList.add('hidden'); };
 
     window.askAgentQuick = function (topic) {
       const qMap = { how: 'agentChip1', family: 'agentChip2', price: 'agentChip3', download: 'agentChip4' };
       const aMap = { how: 'agentReplyHow', family: 'agentReplyFamily', price: 'agentReplyPrice', download: 'agentReplyDownload' };
       appendAgentMessage(tr(qMap[topic]), 'user');
-      setTimeout(() => {
-        appendAgentMessage(tr(aMap[topic]), 'bot');
-        SoundFX.syncPing();
-      }, 260);
+      setTimeout(() => { appendAgentMessage(tr(aMap[topic]), 'bot'); SoundFX.syncPing(); }, 260);
     };
 
     window.handleAgentSubmit = function (e) {
@@ -3258,42 +3358,23 @@
 
       const lower = text.toLowerCase();
       let replyKey = 'agentReplyFallback';
-      if (/(reloj|smartwatch|watch|pulsera|muñeca|wrist)/.test(lower)) {
-        replyKey = 'agentReplyWatch';
-      } else if (/(precio|cuesta|costo|cuánto|cuanto|plan|price|cost|much|2\.99)/.test(lower)) {
-        replyKey = 'agentReplyPrice';
-      } else if (/(familiar|cuidador|gratis|incluye|family|caregiver|free|5)/.test(lower)) {
-        replyKey = 'agentReplyFamily';
-      } else if (/(descarg|apk|beta|android|download|install|instalar)/.test(lower)) {
-        replyKey = 'agentReplyDownload';
-      } else if (/(funciona|escudo|estafa|gps|sos|zona|work|shield|scam|safe)/.test(lower)) {
-        replyKey = 'agentReplyHow';
-      }
-      setTimeout(() => {
-        appendAgentMessage(tr(replyKey), 'bot');
-        SoundFX.syncPing();
-      }, 320);
+      if (/(reloj|smartwatch|watch|pulsera|muñeca|wrist)/.test(lower)) replyKey = 'agentReplyWatch';
+      else if (/(precio|cuesta|costo|cuánto|cuanto|plan|price|cost|much|2\.99)/.test(lower)) replyKey = 'agentReplyPrice';
+      else if (/(familiar|cuidador|gratis|incluye|family|caregiver|free|5)/.test(lower)) replyKey = 'agentReplyFamily';
+      else if (/(descarg|apk|beta|android|download|install|instalar)/.test(lower)) replyKey = 'agentReplyDownload';
+      else if (/(funciona|escudo|estafa|gps|sos|zona|work|shield|scam|safe)/.test(lower)) replyKey = 'agentReplyHow';
+      setTimeout(() => { appendAgentMessage(tr(replyKey), 'bot'); SoundFX.syncPing(); }, 320);
     };
 
-    window.openSosModal = function () {
-      const m = document.getElementById('sos-modal');
-      m.classList.remove('hidden'); m.classList.add('flex');
-    };
-    window.closeSosModal = function () {
-      const m = document.getElementById('sos-modal');
-      m.classList.add('hidden'); m.classList.remove('flex');
-    };
+    window.openSosModal = function () { const m = document.getElementById('sos-modal'); m.classList.remove('hidden'); m.classList.add('flex'); };
+    window.closeSosModal = function () { const m = document.getElementById('sos-modal'); m.classList.add('hidden'); m.classList.remove('flex'); };
     window.openAccessModal = function () {
       document.getElementById('modal-form-step').classList.remove('hidden');
       document.getElementById('modal-done-step').classList.add('hidden');
       document.getElementById('waitlist-error')?.classList.add('hidden');
-      const m = document.getElementById('access-modal');
-      m.classList.remove('hidden'); m.classList.add('flex');
+      const m = document.getElementById('access-modal'); m.classList.remove('hidden'); m.classList.add('flex');
     };
-    window.closeAccessModal = function () {
-      const m = document.getElementById('access-modal');
-      m.classList.add('hidden'); m.classList.remove('flex');
-    };
+    window.closeAccessModal = function () { const m = document.getElementById('access-modal'); m.classList.add('hidden'); m.classList.remove('flex'); };
 
     window.submitWaitlist = async function (e) {
       e.preventDefault();
@@ -3317,10 +3398,7 @@
       };
 
       errorEl?.classList.add('hidden');
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = tr('betaSending');
-      }
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = tr('betaSending'); }
 
       let sentToEndpoint = false;
       if (WAITLIST_ENDPOINT) {
@@ -3333,10 +3411,7 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           sentToEndpoint = true;
         } catch (_) {
-          if (errorEl) {
-            errorEl.textContent = tr('betaError');
-            errorEl.classList.remove('hidden');
-          }
+          if (errorEl) { errorEl.textContent = tr('betaError'); errorEl.classList.remove('hidden'); }
         }
       } else {
         try {
@@ -3346,18 +3421,12 @@
         } catch (_) {}
       }
 
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = tr('betaSubmit');
-      }
-
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = tr('betaSubmit'); }
       document.getElementById('waitlist-confirm-email').textContent = email;
 
       if (mailtoEl) {
         if (!sentToEndpoint) {
-          const subject = currentLang === 'en'
-            ? 'Beta Access Request — Guardian Senior AI'
-            : 'Solicitud de acceso Beta — Guardian Senior AI';
+          const subject = currentLang === 'en' ? 'Beta Access Request — Guardian Senior AI' : 'Solicitud de acceso Beta — Guardian Senior AI';
           const body = currentLang === 'en'
             ? `Hi! I'd like Beta access to Guardian Senior AI.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo)`
             : `¡Hola! Quiero acceso Beta a Guardian Senior AI.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mes)`;
@@ -3398,9 +3467,7 @@
       const spatialDock = document.getElementById('spatial-dock');
       if (pricingSection && spatialDock) {
         const dockObs = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            spatialDock.classList.toggle('dock-hidden', entry.isIntersecting);
-          });
+          entries.forEach((entry) => { spatialDock.classList.toggle('dock-hidden', entry.isIntersecting); });
         }, { threshold: 0.2 });
         dockObs.observe(pricingSection);
       }
