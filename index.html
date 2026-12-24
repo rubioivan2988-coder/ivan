@@ -1,0 +1,3419 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guardian Senior AI — Tranquilidad real para quien más quieres</title>
+  <meta name="description" content="Protección inteligente para adultos mayores sin anuncios: asistente por voz, Escudo Anti-Estafas en tiempo real, Zona Segura GPS y botón SOS de 2 segundos. $2.99/mes con hasta 5 familiares gratis." />
+  <meta name="theme-color" content="#F4F7FB" />
+  <link rel="canonical" href="https://guardianseniorai.com/" />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F172A'/%3E%3Cpath d='M32 12l18 9v13c0 12.5-8.5 21.5-18 23-9.5-1.5-18-10.5-18-23V21l18-9z' fill='none' stroke='%2338BDF8' stroke-width='4.5' stroke-linejoin='round'/%3E%3Cpath d='M25 33l5 5 10-11' fill='none' stroke='%236EE7B7' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://guardianseniorai.com/" />
+  <meta property="og:site_name" content="Guardian Senior AI" />
+  <meta property="og:title" content="Guardian Senior AI — Tranquilidad real para quien más quieres" />
+  <meta property="og:description" content="Asistente por voz, Escudo Anti-Estafas en tiempo real, Zona Segura GPS y botón SOS (2s). Solo $2.99/mes por adulto mayor + hasta 5 familiares gratis." />
+  <meta property="og:image" content="https://guardianseniorai.com/og-preview.png" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guardian Senior AI — Tranquilidad real para quien más quieres" />
+  <meta name="twitter:description" content="Protección diseñada con calma para adultos mayores: Escudo Anti-Estafas, Zona Segura GPS y SOS (2s). $2.99/mes + hasta 5 familiares gratis." />
+  <meta name="twitter:image" content="https://guardianseniorai.com/og-preview.png" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'sans-serif'],
+          },
+          colors: {
+            porcelain: '#F4F7FB',
+            ice: '#ECF2F9',
+            ink: '#0F172A',
+            slatebody: '#52627A',
+            emeraldcalm: '#0F9D68',
+            cobalt: '#2563EB',
+            skysoft: '#38BDF8',
+            coral: '#EF5A60',
+            lavender: '#A78BFA',
+            peach: '#FDBA74',
+          },
+          boxShadow: {
+            vision: '0 24px 60px -15px rgba(15, 23, 42, 0.08), 0 4px 18px -4px rgba(15, 23, 42, 0.04)',
+            'vision-lg': '0 32px 80px -20px rgba(37, 99, 235, 0.14), 0 8px 24px -6px rgba(15, 23, 42, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Three.js r160 -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+  <style>
+    :root {
+      --bg-a: #F4F7FB;
+      --bg-b: #ECF2F9;
+      --ink: #0F172A;
+      --muted: #52627A;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(167, 139, 250, 0.16) 0%, transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 75% 72%, rgba(110, 231, 183, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 20% 82%, rgba(253, 186, 116, 0.14) 0%, transparent 42%),
+        linear-gradient(180deg, var(--bg-a) 0%, var(--bg-b) 100%);
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+    }
+
+    /* Fullscreen fixed 3D WebGL stage */
+    #webgl-stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+    #webgl-stage.interactive-3d {
+      pointer-events: auto;
+      cursor: grab;
+      touch-action: none;
+    }
+    #webgl-stage.interactive-3d:active {
+      cursor: grabbing;
+    }
+
+    /* VisionOS frosted glass surfaces */
+    .vision-glass {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(24px) saturate(165%);
+      -webkit-backdrop-filter: blur(24px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 20px 50px -16px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    /* Higher-contrast frosted glass for pricing cards & calculator */
+    .vision-glass-strong {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(28px) saturate(185%);
+      -webkit-backdrop-filter: blur(28px) saturate(185%);
+      border: 1px solid rgba(255, 255, 255, 0.98);
+      box-shadow: 0 24px 60px -18px rgba(15, 23, 42, 0.11), inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    /* Primary featured plan subtle glow */
+    .pricing-card-featured {
+      border: 1.5px solid rgba(37, 99, 235, 0.42);
+      box-shadow:
+        0 28px 70px -18px rgba(37, 99, 235, 0.2),
+        0 0 0 4px rgba(37, 99, 235, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    /* Smooth hide for bottom 3D dock when viewing Pricing/Calculator */
+    #spatial-dock {
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #spatial-dock.dock-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 18px);
+    }
+
+    /* Hide floating support widget in Explore 3D mode */
+    body.explore-3d-active #support-agent-widget {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+    }
+    #support-agent-widget {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .vision-nav {
+      background: rgba(244, 247, 251, 0.8);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.85);
+    }
+
+    /* UI fade in Explore 3D mode */
+    #ui-layer {
+      position: relative;
+      z-index: 10;
+      transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    body.explore-3d-active #ui-layer {
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.985);
+    }
+
+    /* Segmented Language Switcher (ES | EN) with sliding pill */
+    .lang-switch {
+      position: relative;
+      display: inline-grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 3px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .lang-pill {
+      position: absolute;
+      top: 3px;
+      bottom: 3px;
+      left: 3px;
+      width: calc(50% - 3px);
+      border-radius: 9999px;
+      background: #0F172A;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.22);
+    }
+    .lang-switch[data-lang="en"] .lang-pill {
+      transform: translateX(100%);
+    }
+    .lang-btn {
+      position: relative;
+      z-index: 2;
+      padding: 4px 11px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      border-radius: 9999px;
+      transition: color 0.22s ease;
+    }
+
+    /* Subtle 2D fallback if WebGL is unavailable */
+    #fallback-2d-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      display: none;
+    }
+    .fallback-orb {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(60px);
+      opacity: 0.55;
+      animation: floatSlow 12s ease-in-out infinite;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(24px, -18px) scale(1.06); }
+    }
+
+    /* Iridescent "TODO EN CALMA / ALL CALM" ring inside phone */
+    @keyframes iridescentSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes calmPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.028); }
+    }
+    .iridescent-ring-wrap {
+      position: relative;
+      width: 158px;
+      height: 158px;
+      border-radius: 9999px;
+      padding: 11px;
+      animation: calmPulse 4.6s ease-in-out infinite;
+    }
+    .iridescent-ring-bg {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background: conic-gradient(
+        from 0deg,
+        #A78BFA 0deg,
+        #6EE7B7 90deg,
+        #38BDF8 180deg,
+        #FDBA74 270deg,
+        #A78BFA 360deg
+      );
+      filter: blur(5px);
+      opacity: 0.92;
+      animation: iridescentSpin 11s linear infinite;
+      transition: filter 0.35s ease;
+    }
+    .iridescent-ring-wrap.alert-mode .iridescent-ring-bg {
+      background: conic-gradient(
+        from 0deg,
+        #F59E0B 0deg,
+        #FB923C 120deg,
+        #FDE68A 240deg,
+        #F59E0B 360deg
+      );
+    }
+    .iridescent-ring-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #f8fafc 100%);
+      box-shadow: inset 0 2px 10px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(167, 139, 250, 0.18);
+    }
+
+    /* Tactile gradient pill voice button */
+    .voice-pill-gradient {
+      background:
+        linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+        linear-gradient(90deg, #A78BFA 0%, #38BDF8 45%, #FDBA74 100%) border-box;
+      border: 2px solid transparent;
+    }
+
+    /* Animated audio waveform bars */
+    @keyframes waveIdle {
+      0%, 100% { transform: scaleY(0.55); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes waveActive {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1.38); }
+    }
+    .audio-bar {
+      width: 3px;
+      border-radius: 9999px;
+      animation: waveIdle 1.6s ease-in-out infinite;
+    }
+    .listening .audio-bar {
+      animation: waveActive 0.42s ease-in-out infinite;
+    }
+
+    /* Smartphone 3D Tilt */
+    .phone-stage {
+      perspective: 1500px;
+    }
+    .phone-chassis {
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, box-shadow 0.35s ease;
+      background: linear-gradient(145deg, #323746 0%, #161923 48%, #2d323e 100%);
+      box-shadow:
+        0 40px 90px -20px rgba(15, 23, 42, 0.28),
+        0 0 0 1px rgba(255, 255, 255, 0.24) inset,
+        0 0 0 4px #0F172A;
+    }
+    .phone-chassis-family {
+      background: linear-gradient(145deg, #273247 0%, #131b2b 50%, #243044 100%);
+      box-shadow:
+        0 34px 75px -18px rgba(37, 99, 235, 0.22),
+        0 0 0 1px rgba(255, 255, 255, 0.24) inset,
+        0 0 0 4px #0F172A;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+    .phone-chassis-family.sync-glow-emerald {
+      box-shadow: 0 34px 80px -14px rgba(15, 157, 104, 0.52), 0 0 0 3px rgba(15, 157, 104, 0.75), 0 0 0 4px #0F172A;
+      transform: scale(1.018);
+    }
+    .phone-chassis-family.sync-glow-coral {
+      box-shadow: 0 34px 85px -12px rgba(239, 90, 96, 0.62), 0 0 0 3px rgba(239, 90, 96, 0.85), 0 0 0 4px #0F172A;
+      transform: scale(1.022);
+    }
+    .phone-chassis-family.sync-glow-amber {
+      box-shadow: 0 34px 80px -14px rgba(245, 158, 11, 0.55), 0 0 0 3px rgba(245, 158, 11, 0.8), 0 0 0 4px #0F172A;
+      transform: scale(1.018);
+    }
+    .phone-chassis-family.sync-glow-cobalt {
+      box-shadow: 0 34px 80px -14px rgba(37, 99, 235, 0.55), 0 0 0 3px rgba(37, 99, 235, 0.8), 0 0 0 4px #0F172A;
+      transform: scale(1.018);
+    }
+    .phone-glare {
+      pointer-events: none;
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 38%);
+    }
+
+    /* Live Sync Beam between Eduardo & María phones */
+    @keyframes beamTravelH {
+      0% { transform: translateX(-100%); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateX(220%); opacity: 0; }
+    }
+    @keyframes beamTravelV {
+      0% { transform: translateY(-100%); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateY(220%); opacity: 0; }
+    }
+    .sync-beam-pulse-h {
+      animation: beamTravelH 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .sync-beam-pulse-v {
+      animation: beamTravelV 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes feedSlideIn {
+      0% { opacity: 0; transform: translateY(-8px) scale(0.97); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .feed-item-new {
+      animation: feedSlideIn 0.36s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .sos-btn-hold {
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+    }
+
+    .pricing-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+    .pricing-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 30px 70px -18px rgba(37, 99, 235, 0.14);
+    }
+
+    /* Custom range slider for pricing calculator */
+    input[type="range"].gsai-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 9999px;
+      background: #DCE6F4;
+      outline: none;
+    }
+    input[type="range"].gsai-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #2563EB;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+      cursor: pointer;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1), transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="selection:bg-cobalt/15 selection:text-cobalt">
+
+  <!-- ==================== FULLSCREEN 3D WEBGL STAGE ==================== -->
+  <canvas id="webgl-stage"></canvas>
+
+  <!-- ==================== 2D FALLBACK IF WEBGL IS UNAVAILABLE ==================== -->
+  <div id="fallback-2d-bg" aria-hidden="true">
+    <div class="fallback-orb w-96 h-96 bg-lavender/40 top-12 right-12"></div>
+    <div class="fallback-orb w-80 h-80 bg-skysoft/40 bottom-20 left-10" style="animation-delay:-4s"></div>
+    <div class="fallback-orb w-72 h-72 bg-emeraldcalm/25 top-1/2 left-1/2" style="animation-delay:-8s"></div>
+  </div>
+
+  <!-- ==================== EXPLORE 3D EXIT BAR ==================== -->
+  <div id="explore-exit-bar" class="fixed top-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-4 py-2.5 rounded-full vision-glass shadow-vision-lg">
+    <span class="text-xs sm:text-sm font-semibold text-ink" data-i18n="exploreHint">Arrastra en 360° para explorar la escultura 3D</span>
+    <button type="button" onclick="toggleExplore3D(false)" class="px-4 py-1.5 rounded-full bg-ink text-white text-xs font-bold hover:bg-cobalt transition-colors" data-i18n="exploreExit">
+      Volver a la web
+    </button>
+  </div>
+
+  <!-- ==================== FLOATING VISIONOS DOCK (4 3D SCENES) ==================== -->
+  <div id="spatial-dock" class="fixed bottom-4 sm:bottom-5 left-1/2 -translate-x-1/2 z-40 px-2 py-1.5 rounded-full vision-glass shadow-vision flex items-center gap-1 max-w-[96vw] overflow-x-auto">
+    <button type="button" data-scene="0" onclick="setManualScene(0)" class="dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all bg-ink text-white" data-i18n="dock0">
+      1. Orbe de Calma
+    </button>
+    <button type="button" data-scene="1" onclick="setManualScene(1)" class="dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all text-slatebody hover:text-ink" data-i18n="dock1">
+      2. Escudo Anti-Estafas
+    </button>
+    <button type="button" data-scene="2" onclick="setManualScene(2)" class="dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all text-slatebody hover:text-ink" data-i18n="dock2">
+      3. Zona Segura
+    </button>
+    <button type="button" data-scene="3" onclick="setManualScene(3)" class="dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all text-slatebody hover:text-ink" data-i18n="dock3">
+      4. Conexión Dual
+    </button>
+  </div>
+
+  <!-- ==================== MAIN UI LAYER ==================== -->
+  <div id="ui-layer">
+
+    <!-- ==================== 1. STICKY FROSTED NAVBAR ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 vision-nav">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-2">
+        <a href="#hero" class="flex items-center gap-2 group shrink-0">
+          <div class="w-9 h-9 rounded-2xl bg-white shadow-sm border border-black/5 flex items-center justify-center group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-ink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z" />
+            </svg>
+          </div>
+          <span class="font-display font-extrabold text-ink tracking-tight text-sm sm:text-[15px]">Guardian Senior AI</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slatebody">
+          <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
+          <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
+          <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
+          <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <!-- Sound & Voice Toggle -->
+          <button type="button" id="sound-toggle-btn" onclick="toggleSoundEnabled()" data-i18n-aria="soundToggleAria" aria-label="Activar o silenciar sonido y voz"
+            class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-white/85 hover:bg-white text-ink border border-black/8 text-[11px] font-bold transition-all shadow-sm">
+            <span id="sound-toggle-icon" aria-hidden="true">🔊</span>
+            <span id="sound-toggle-label" class="hidden sm:inline" data-i18n="soundOnLabel">Sonido y voz</span>
+          </button>
+
+          <!-- Segmented ES | EN Language Switcher -->
+          <div class="lang-switch" data-lang="es" role="group" data-i18n-aria="langSwitchAria" aria-label="Selector de idioma">
+            <div class="lang-pill"></div>
+            <button type="button" onclick="setLanguage('es')" class="lang-btn text-white" data-lang-btn="es">ES</button>
+            <button type="button" onclick="setLanguage('en')" class="lang-btn text-slatebody" data-lang-btn="en">EN</button>
+          </div>
+
+          <button type="button" onclick="toggleExplore3D(true)" class="hidden xl:inline-flex px-3.5 py-2 rounded-full bg-white/85 hover:bg-white text-ink border border-black/5 text-xs font-bold transition-all shadow-sm" data-i18n="btnExplore3D">
+            Explorar 3D (360°)
+          </button>
+          <a href="#la-app" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-ink text-white text-xs sm:text-sm font-bold hover:bg-cobalt transition-colors shadow-sm" data-i18n="navCta">
+            Probar Demo
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 2. SPATIAL 3D HERO ==================== -->
+    <section id="hero" data-scene-trigger="0" class="min-h-screen pt-28 pb-24 px-5 sm:px-8 flex items-center">
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full vision-glass text-[11px] sm:text-xs font-bold text-ink">
+            <span class="w-2 h-2 rounded-full bg-emeraldcalm animate-pulse"></span>
+            <span data-i18n="heroBadge">Protección diseñada con calma • Sin anuncios</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[58px] font-display font-extrabold tracking-tight text-ink leading-[1.06]">
+            <span data-i18n="heroTitle1">Tranquilidad real para</span><br />
+            <span class="bg-gradient-to-r from-cobalt via-skysoft to-emeraldcalm bg-clip-text text-transparent" data-i18n="heroTitle2">quien más quieres.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slatebody leading-relaxed max-w-xl mx-auto lg:mx-0" data-i18n="heroSubtitle">
+            Guardian Senior AI combina asistencia por voz, filtro anti-estafas en tiempo real, alertas de zona segura y un botón SOS inconfundible — creado para que los adultos mayores lo usen con gusto y sus familias estén informadas sin intrusión.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#la-app" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-ink text-white font-bold text-sm shadow-vision hover:bg-cobalt hover:-translate-y-0.5 transition-all" data-i18n="heroCtaPrimary">
+              Probar teléfonos gemelos en vivo
+            </a>
+            <a href="#precios" class="w-full sm:w-auto px-7 py-3.5 rounded-full vision-glass text-ink font-bold text-sm hover:bg-white transition-all" data-i18n="heroCtaSecondary">
+              Ver precios claros
+            </a>
+          </div>
+
+          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs font-semibold text-slatebody">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat1">✓ SOS de 2 segundos</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat2">✓ Hasta 5 familiares gratis</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat3">✓ Interfaz bilingüe ES / EN</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 hidden lg:flex flex-col items-end justify-end min-h-[420px]">
+          <div class="vision-glass rounded-3xl px-5 py-3.5 max-w-xs text-right">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-cobalt" data-i18n="hero3dLabel">Escultura 3D en vivo</p>
+            <p class="text-xs text-slatebody mt-1" data-i18n="hero3dDesc">Orbe iridiscente de calma renderizado con shader GLSL en Three.js.</p>
+            <button type="button" onclick="toggleExplore3D(true)" class="mt-2.5 px-3.5 py-1.5 rounded-full bg-ink text-white text-[11px] font-bold hover:bg-cobalt transition-colors" data-i18n="btnExplore3D">
+              Explorar 3D (360°)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. TWIN 3D SMARTPHONE SIMULATOR (EDUARDO <-> MARÍA) ==================== -->
+    <section id="la-app" data-scene-trigger="0" class="py-20 lg:py-28 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="simEyebrow">La App · Teléfonos Gemelos en Vivo</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="simTitle">
+            Lo que toca Eduardo llega al instante a María.
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="simSubtitle">
+            Prueba tocar "Estoy muy bien hoy", hablar con el asistente de voz o mantener SOS (2s) en el teléfono de Eduardo y observa cómo vibra y se actualiza el panel familiar de María al instante.
+          </p>
+
+          <!-- 3 Screen Selector Tabs for Eduardo's Phone -->
+          <div class="mt-7 inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-full vision-glass">
+            <button type="button" onclick="switchPhoneScreen('home')" id="phone-tab-home"
+              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all" data-i18n="phoneTab1">
+              1. Inicio ("Hola, Eduardo")
+            </button>
+            <button type="button" onclick="switchPhoneScreen('welcome')" id="phone-tab-welcome"
+              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab2">
+              2. Bienvenida
+            </button>
+            <button type="button" onclick="switchPhoneScreen('scam')" id="phone-tab-scam"
+              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab3">
+              3. Escudo Estafas
+            </button>
+          </div>
+        </div>
+
+        <!-- Twin Phones Stage: Eduardo (Left) <-> Live Sync Beam (Center) <-> María (Right) -->
+        <div class="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-4 xl:gap-8 reveal">
+
+          <!-- LEFT: EDUARDO'S SENIOR PHONE -->
+          <div class="flex flex-col items-center gap-3">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full vision-glass text-xs font-extrabold text-ink">
+              <span class="w-2 h-2 rounded-full bg-emeraldcalm"></span>
+              <span data-i18n="twinSeniorLabel">Teléfono del Adulto Mayor · Eduardo</span>
+            </div>
+
+            <div id="phone-stage" class="phone-stage py-1">
+              <div id="phone-chassis" class="phone-chassis relative w-[330px] sm:w-[356px] h-[712px] rounded-[50px] p-3">
+                <div class="phone-glare absolute inset-0 rounded-[50px] z-20"></div>
+
+                <!-- Inner Screen -->
+                <div class="relative w-full h-full bg-[#F6F8FC] rounded-[40px] overflow-hidden flex flex-col">
+                  <!-- Status bar -->
+                  <div class="px-6 pt-3 pb-1.5 flex items-center justify-between text-[11px] font-bold text-ink bg-[#F6F8FC]">
+                    <span>9:41</span>
+                    <div class="w-24 h-5 bg-ink rounded-full"></div>
+                    <span>5G · 94%</span>
+                  </div>
+
+                  <!-- ================= SCREEN 1: HOME ("Hola, Eduardo") ================= -->
+                  <div id="screen-home" class="flex-1 flex flex-col justify-between overflow-hidden">
+                    <div class="px-4 pt-1 pb-2 overflow-y-auto space-y-2.5">
+                      <!-- Top bar -->
+                      <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                          <div class="w-9 h-9 rounded-xl bg-white shadow-sm border border-black/5 flex items-center justify-center">
+                            <svg class="w-4 h-4 text-ink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z" />
+                            </svg>
+                          </div>
+                          <div class="leading-tight">
+                            <p class="text-[11px] font-extrabold text-ink tracking-wide">GUARDIAN SENIOR AI</p>
+                            <p class="text-[10px] text-slatebody font-medium" data-i18n="appDate">Miércoles, 23 de diciembre</p>
+                          </div>
+                        </div>
+                        <button type="button" onclick="switchPhoneScreen('welcome')" data-i18n-aria="appSettingsAria" aria-label="Configuración" class="w-9 h-9 rounded-full bg-white shadow-sm border border-black/5 flex items-center justify-center text-ink">
+                          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" />
+                          </svg>
+                        </button>
+                      </div>
+
+                      <!-- Greeting -->
+                      <div class="text-center pt-0.5">
+                        <h3 class="text-[20px] font-display font-extrabold text-ink tracking-tight leading-tight" data-i18n="appGreeting">Hola, Eduardo</h3>
+                        <p class="text-[11px] text-slatebody font-medium" data-i18n="appSubgreeting">Tu tranquilidad está activa</p>
+                      </div>
+
+                      <!-- Central iridescent ring orb -->
+                      <div class="flex justify-center py-0.5">
+                        <div id="phone-orb-wrap" class="iridescent-ring-wrap">
+                          <div class="iridescent-ring-bg"></div>
+                          <div class="iridescent-ring-inner flex flex-col items-center justify-center text-center px-3">
+                            <div class="flex items-center gap-1.5">
+                              <span id="phone-orb-dot" class="w-2.5 h-2.5 rounded-full bg-emeraldcalm"></span>
+                              <span id="phone-orb-title" class="text-[12px] font-extrabold text-ink leading-tight">TODO EN<br />CALMA</span>
+                            </div>
+                            <p id="phone-orb-sub1" class="mt-1.5 text-[9.5px] text-slatebody font-medium leading-tight">Zona segura activa</p>
+                            <p id="phone-orb-sub2" class="text-[9.5px] text-slatebody font-medium leading-tight">0 riesgos detectados</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Tactile pill voice button (with real bilingual voice!) -->
+                      <button type="button" id="phone-voice-btn" onclick="triggerPhoneVoice()"
+                        class="voice-pill-gradient w-full py-2 px-3.5 rounded-full shadow-sm flex items-center justify-between hover:shadow-md transition-all active:scale-[0.98]">
+                        <div class="flex items-center gap-[2.5px] h-6">
+                          <span class="audio-bar h-2.5 bg-[#8B5CF6]" style="animation-delay:0s"></span>
+                          <span class="audio-bar h-4 bg-[#7C3AED]" style="animation-delay:0.15s"></span>
+                          <span class="audio-bar h-6 bg-[#6366F1]" style="animation-delay:0.3s"></span>
+                          <span class="audio-bar h-3.5 bg-[#A78BFA]" style="animation-delay:0.2s"></span>
+                        </div>
+
+                        <div class="text-center px-1">
+                          <div class="flex items-center justify-center gap-1 text-ink font-extrabold text-[10.5px] tracking-wide">
+                            <svg class="w-3.5 h-3.5 text-cobalt" fill="currentColor" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M7 4a3 3 0 016 0v4a3 3 0 11-6 0V4zm4 10.93A7.001 7.001 0 0017 8a1 1 0 10-2 0A5 5 0 015 8a1 1 0 00-2 0 7.001 7.001 0 006 6.93V17H6a1 1 0 100 2h8a1 1 0 100-2h-3v-2.07z" clip-rule="evenodd" />
+                            </svg>
+                            <span id="phone-voice-title" data-i18n="voiceBtnTitle">PRESIONA PARA HABLAR</span>
+                          </div>
+                          <p id="phone-voice-sub" class="text-[9.5px] text-slatebody" data-i18n="voiceBtnSub">Toca y escucha la voz real</p>
+                        </div>
+
+                        <div class="flex items-center gap-[2.5px] h-6">
+                          <span class="audio-bar h-3.5 bg-[#FB7185]" style="animation-delay:0.2s"></span>
+                          <span class="audio-bar h-6 bg-[#F43F5E]" style="animation-delay:0.1s"></span>
+                          <span class="audio-bar h-4 bg-[#FB7185]" style="animation-delay:0.3s"></span>
+                          <span class="audio-bar h-2.5 bg-[#FDA4AF]" style="animation-delay:0.05s"></span>
+                        </div>
+                      </button>
+
+                      <!-- Voice reply bubble -->
+                      <div id="phone-voice-reply" class="hidden p-2.5 rounded-2xl bg-cobalt/10 border border-cobalt/20 text-[10px] text-ink leading-snug"></div>
+
+                      <!-- Daily Check-in Card -->
+                      <div class="p-2.5 rounded-3xl bg-white shadow-sm border border-black/5 space-y-2">
+                        <div class="flex items-center gap-2.5">
+                          <div class="w-7 h-7 rounded-full bg-emeraldcalm/12 text-emeraldcalm flex items-center justify-center text-sm">
+                            ♥
+                          </div>
+                          <span class="text-sm font-extrabold text-ink" data-i18n="checkinCardTitle">¿Cómo estás hoy?</span>
+                        </div>
+                        <button type="button" id="checkin-btn" onclick="triggerDailyCheckin()"
+                          class="w-full py-2 px-4 rounded-full bg-emeraldcalm hover:bg-[#0c8558] text-white text-xs font-extrabold flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+                          <span id="checkin-label" data-i18n="checkinBtnLabel">✓ Estoy muy bien hoy</span>
+                        </button>
+                      </div>
+
+                      <!-- Equal-height bottom 2 cards -->
+                      <div class="grid grid-cols-2 gap-2.5 items-stretch">
+                        <a href="#zona-segura" class="p-2.5 rounded-2xl bg-white shadow-sm border border-black/5 flex flex-col justify-between hover:border-cobalt/40 transition-colors">
+                          <span class="text-[10px] font-extrabold text-ink tracking-wide" data-i18n="miniSafeTitle">ZONA SEGURA</span>
+                          <div class="mt-1.5 h-[64px] rounded-xl bg-[#EDF2F7] relative overflow-hidden flex items-center justify-center">
+                            <div id="mini-map-circle" class="w-11 h-11 rounded-full bg-cobalt/15 border border-cobalt/50 flex items-center justify-center transition-colors">
+                              <span id="mini-map-dot" class="w-2.5 h-2.5 rounded-full bg-cobalt border-2 border-white shadow transition-colors"></span>
+                            </div>
+                            <span id="mini-map-badge" class="absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-cobalt transition-colors">⌂ En casa</span>
+                          </div>
+                        </a>
+
+                        <button type="button" onclick="switchPhoneScreen('scam')" class="p-2.5 rounded-2xl bg-white shadow-sm border border-black/5 text-left flex flex-col justify-between hover:border-cobalt/40 transition-colors">
+                          <span class="text-[10px] font-extrabold text-ink tracking-wide" data-i18n="miniScamTitle">ESCUDO ESTAFAS</span>
+                          <div class="my-1 flex justify-center">
+                            <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-skysoft to-cobalt text-white flex items-center justify-center shadow-sm text-sm font-bold">
+                              ✓
+                            </div>
+                          </div>
+                          <div class="text-center">
+                            <p class="text-[9px] font-extrabold text-ink leading-tight" data-i18n="miniScamFilter">FILTRO INSTANTÁNEO</p>
+                            <p class="text-[8.5px] text-slatebody leading-tight mt-0.5" data-i18n="miniScamSub">Mensajes y llamadas seguras</p>
+                          </div>
+                        </button>
+                      </div>
+
+                      <!-- Smartwatch Coming Soon Card inside App -->
+                      <div class="px-3 py-2 rounded-2xl bg-white/95 shadow-sm border border-cobalt/15 flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2 min-w-0">
+                          <div class="w-7 h-7 rounded-xl bg-lavender/15 text-ink flex items-center justify-center text-xs shrink-0">
+                            ⌚
+                          </div>
+                          <div class="leading-tight truncate">
+                            <p class="text-[9.5px] font-extrabold text-ink truncate" data-i18n="miniWatchTitle">RELOJ INTELIGENTE</p>
+                            <p class="text-[8.5px] text-slatebody truncate" data-i18n="miniWatchSub">SOS y bienestar en tu muñeca</p>
+                          </div>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-cobalt/12 text-cobalt text-[8.5px] font-extrabold uppercase tracking-wide shrink-0" data-i18n="comingSoonBadge">PRONTO</span>
+                      </div>
+                    </div>
+
+                    <!-- Persistent bottom action bar -->
+                    <div class="px-3 py-2.5 bg-white border-t border-black/5 flex items-center justify-between gap-2">
+                      <button type="button" onclick="triggerCall911()" class="flex flex-col items-center text-[9px] font-bold text-ink px-1">
+                        <span class="text-sm">📞</span>
+                        <span data-i18n="barCall911">Llamar 911</span>
+                      </button>
+
+                      <button type="button" id="phone-sos-btn"
+                        class="sos-btn-hold relative flex-1 py-2.5 px-3 rounded-full bg-coral text-white font-extrabold text-[10.5px] overflow-hidden shadow-md shadow-coral/30">
+                        <div id="phone-sos-fill" class="absolute inset-y-0 left-0 bg-[#B91C1C] w-0 transition-none"></div>
+                        <span id="phone-sos-text" class="relative z-10" data-i18n="barSos">SOS · MANTENER (2s)</span>
+                      </button>
+
+                      <button type="button" onclick="triggerNotifyFamily()" class="flex flex-col items-center text-[9px] font-bold text-ink px-1">
+                        <span class="text-sm">👥</span>
+                        <span data-i18n="barNotify">Avisar familia</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- ================= SCREEN 2: WELCOME (Step 1 of 2) ================= -->
+                  <div id="screen-welcome" class="hidden flex-1 flex flex-col justify-between px-5 py-6 overflow-y-auto">
+                    <div class="space-y-5">
+                      <div class="text-center space-y-2">
+                        <h3 class="text-2xl font-display font-extrabold text-ink">Guardian Senior AI</h3>
+                        <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emeraldcalm/12 text-emeraldcalm text-[11px] font-bold" data-i18n="welcomeAdFree">
+                          ✓ 100% sin anuncios
+                        </span>
+                      </div>
+
+                      <div class="space-y-1 pt-2">
+                        <p class="text-xs font-bold text-ink" data-i18n="welcomeStep">Bienvenida • Paso 1 de 2</p>
+                        <h4 class="text-xl font-display font-extrabold text-ink leading-tight" data-i18n="welcomeQuestion">¿Quién usará este teléfono?</h4>
+                      </div>
+
+                      <div class="space-y-3">
+                        <button type="button" onclick="selectRoleDemo('senior')"
+                          class="w-full p-4 rounded-3xl bg-white shadow-sm border border-black/5 hover:border-emeraldcalm text-left flex items-center gap-3.5 transition-all">
+                          <div class="w-12 h-12 rounded-full bg-emeraldcalm/12 text-emeraldcalm flex items-center justify-center text-xl shrink-0">
+                            🚶
+                          </div>
+                          <div class="flex-1">
+                            <p class="text-sm font-extrabold text-ink" data-i18n="roleSeniorTitle">Soy el Adulto Mayor</p>
+                            <p class="text-[11px] text-slatebody leading-snug mt-0.5" data-i18n="roleSeniorDesc">Una vista ultra-simple con cuatro botones grandes y claros.</p>
+                          </div>
+                          <span class="text-slatebody font-bold">›</span>
+                        </button>
+
+                        <button type="button" onclick="selectRoleDemo('family')"
+                          class="w-full p-4 rounded-3xl bg-white shadow-sm border border-black/5 hover:border-cobalt text-left flex items-center gap-3.5 transition-all">
+                          <div class="w-12 h-12 rounded-full bg-cobalt/12 text-cobalt flex items-center justify-center text-xl shrink-0">
+                            👨‍👩‍👧
+                          </div>
+                          <div class="flex-1">
+                            <p class="text-sm font-extrabold text-ink" data-i18n="roleFamilyTitle">Soy Familiar / Cuidador</p>
+                            <p class="text-[11px] text-slatebody leading-snug mt-0.5" data-i18n="roleFamilyDesc">Panel completo con alertas, información de salud y herramientas de cuidado.</p>
+                          </div>
+                          <span class="text-slatebody font-bold">›</span>
+                        </button>
+                      </div>
+
+                      <div id="role-demo-feedback" class="hidden p-3 rounded-2xl bg-cobalt/10 border border-cobalt/20 text-[11px] text-ink font-medium"></div>
+                    </div>
+
+                    <p class="text-[10px] text-slatebody text-center leading-relaxed pt-4" data-i18n="medicalDisclaimer">
+                      Solo apoyo familiar. No es un dispositivo médico ni sustituye la atención profesional o los servicios de emergencia como el 911.
+                    </p>
+                  </div>
+
+                  <!-- ================= SCREEN 3: SCAM SHIELD ================= -->
+                  <div id="screen-scam" class="hidden flex-1 flex flex-col justify-between overflow-hidden">
+                    <div class="px-4 pt-2 pb-3 overflow-y-auto space-y-3">
+                      <div class="flex items-center gap-2.5">
+                        <button type="button" onclick="switchPhoneScreen('home')" class="w-8 h-8 rounded-full bg-white shadow-sm border border-black/5 flex items-center justify-center text-ink font-bold">←</button>
+                        <div>
+                          <p class="text-xs font-extrabold text-ink" data-i18n="scamHeaderTitle">ESCUDO ESTAFAS</p>
+                          <p class="text-[10px] text-slatebody" data-i18n="scamHeaderSub">Protección activa en tiempo real</p>
+                        </div>
+                      </div>
+
+                      <div class="p-3.5 rounded-3xl bg-gradient-to-br from-white via-[#F0FDF9] to-[#EFF6FF] shadow-sm border border-emeraldcalm/20 flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-skysoft to-cobalt text-white flex items-center justify-center text-lg font-bold shrink-0 shadow">
+                          ✓
+                        </div>
+                        <div>
+                          <p class="text-xs font-extrabold text-ink" data-i18n="scamActiveTitle">PROTECCIÓN ACTIVA</p>
+                          <p class="text-[10.5px] text-slatebody leading-snug mt-0.5" data-i18n="scamActiveDesc">Tu teléfono está protegido contra fraudes y engaños.</p>
+                        </div>
+                      </div>
+
+                      <a href="#escudo" onclick="focusScamLab()" class="w-full p-3 rounded-2xl bg-white shadow-sm border border-black/5 flex items-center gap-3 hover:border-cobalt transition-colors">
+                        <div class="w-9 h-9 rounded-xl bg-cobalt/10 text-cobalt flex items-center justify-center font-bold shrink-0">⊞</div>
+                        <div class="flex-1">
+                          <p class="text-[11px] font-extrabold text-ink leading-tight" data-i18n="scamScanTitle">PEGAR TEXTO O SUBIR CAPTURA</p>
+                          <p class="text-[10px] text-slatebody" data-i18n="scamScanSub">Análisis inmediato con IA</p>
+                        </div>
+                        <span class="text-slatebody font-bold">›</span>
+                      </a>
+
+                      <div class="space-y-2">
+                        <p class="text-xs font-extrabold text-ink" data-i18n="scamRecentTitle">Detecciones recientes</p>
+
+                        <div class="p-3 rounded-2xl bg-white shadow-sm border border-black/5 space-y-1">
+                          <div class="flex items-center justify-between gap-2">
+                            <span class="px-2 py-0.5 rounded-full bg-coral/12 text-coral text-[9px] font-extrabold" data-i18n="scamDet1Badge">ESTAFA BLOQUEADA</span>
+                            <span class="text-[9px] text-slatebody font-medium" data-i18n="scamDet1Time">hace 12 min</span>
+                          </div>
+                          <p class="text-[10.5px] text-ink leading-snug" data-i18n="scamDet1Text">Mensaje sospechoso bloqueado: intentaba pedir código OTP. Aviso enviado a María.</p>
+                        </div>
+
+                        <div class="p-3 rounded-2xl bg-white shadow-sm border border-black/5 space-y-1">
+                          <div class="flex items-center justify-between gap-2">
+                            <span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-700 text-[9px] font-extrabold" data-i18n="scamDet2Badge">SOSPECHOSO</span>
+                            <span class="text-[9px] text-slatebody font-medium" data-i18n="scamDet2Time">hace 2 h</span>
+                          </div>
+                          <p class="text-[10.5px] text-ink leading-snug" data-i18n="scamDet2Text">Enlace de banco no oficial revisado y marcado como sospechoso.</p>
+                        </div>
+                      </div>
+
+                      <div class="p-3 rounded-2xl bg-white shadow-sm border border-black/5 flex items-center justify-between gap-2">
+                        <div class="space-y-1">
+                          <p class="text-[11px] font-extrabold text-ink" data-i18n="scamWhatTitle">Qué hace el escudo:</p>
+                          <p class="text-[10px] text-ink"><span class="text-emeraldcalm font-bold">✓</span> <span data-i18n="scamWhat1">Detecta enlaces falsos</span></p>
+                          <p class="text-[10px] text-ink"><span class="text-emeraldcalm font-bold">✓</span> <span data-i18n="scamWhat2">Detecta urgencias falsas</span></p>
+                          <p class="text-[10px] text-ink"><span class="text-emeraldcalm font-bold">✓</span> <span data-i18n="scamWhat3">Avisa a tu familia al instante</span></p>
+                        </div>
+                        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-skysoft to-cobalt text-white flex items-center justify-center text-base shadow shrink-0">
+                          🛡️
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="px-2.5 py-2 bg-white border-t border-black/5 grid grid-cols-3 gap-1.5 text-[9px] font-bold">
+                      <div class="py-1.5 px-1 rounded-xl bg-emeraldcalm/12 text-emeraldcalm text-center" data-i18n="scamFooter1">Escudo Activo</div>
+                      <button type="button" onclick="switchPhoneScreen('home')" class="py-1.5 px-1 rounded-xl bg-cobalt/10 text-cobalt text-center" data-i18n="scamFooter2">Hablar con Asistente</button>
+                      <button type="button" onclick="triggerReportSos()" class="py-1.5 px-1 rounded-xl bg-coral/12 text-coral text-center" data-i18n="scamFooter3">SOS Reportar SOS</button>
+                    </div>
+                  </div>
+
+                  <!-- Internal Toast -->
+                  <div id="phone-toast" class="hidden absolute bottom-16 left-3 right-3 z-30 px-3.5 py-2.5 rounded-2xl bg-ink/95 text-white text-[11px] font-semibold text-center shadow-lg"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CENTER: LIVE SYNC BEAM CONNECTOR -->
+          <div class="flex flex-col items-center justify-center gap-2 shrink-0 py-1 lg:py-0">
+            <div class="px-3 py-1 rounded-full vision-glass-strong text-[10px] font-extrabold text-cobalt tracking-wide shadow-sm whitespace-nowrap" data-i18n="syncBeamBadge">
+              ⚡ Conexión en vivo
+            </div>
+
+            <!-- Horizontal beam (Desktop) -->
+            <div class="hidden lg:block relative w-24 xl:w-32 h-1.5 rounded-full bg-cobalt/15 overflow-hidden">
+              <div id="sync-beam-h" class="absolute inset-y-0 left-0 w-1/2 rounded-full bg-gradient-to-r from-transparent via-emeraldcalm to-cobalt opacity-0"></div>
+            </div>
+
+            <!-- Vertical beam (Mobile) -->
+            <div class="lg:hidden relative w-1.5 h-10 rounded-full bg-cobalt/15 overflow-hidden">
+              <div id="sync-beam-v" class="absolute inset-x-0 top-0 h-1/2 rounded-full bg-gradient-to-b from-transparent via-emeraldcalm to-cobalt opacity-0"></div>
+            </div>
+
+            <span id="sync-status-micro" class="text-[10px] font-semibold text-slatebody text-center max-w-[140px]" data-i18n="syncBeamIdle">
+              Toca algo en Eduardo ➔
+            </span>
+          </div>
+
+          <!-- RIGHT: MARÍA'S FAMILY COMPANION PHONE -->
+          <div class="flex flex-col items-center gap-3">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full vision-glass text-xs font-extrabold text-cobalt">
+              <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
+              <span data-i18n="twinFamilyLabel">Panel Familiar · María (Hija · $0)</span>
+            </div>
+
+            <div class="phone-stage py-1">
+              <div id="family-phone-chassis" class="phone-chassis-family relative w-[314px] sm:w-[336px] h-[660px] rounded-[46px] p-3">
+                <div class="phone-glare absolute inset-0 rounded-[46px] z-20"></div>
+
+                <!-- Inner Family Screen -->
+                <div class="relative w-full h-full bg-[#F5F8FD] rounded-[36px] overflow-hidden flex flex-col">
+                  <!-- Status bar -->
+                  <div class="px-5 pt-2.5 pb-1.5 flex items-center justify-between text-[10.5px] font-bold text-ink bg-[#F5F8FD]">
+                    <span>9:41</span>
+                    <div class="w-20 h-4 bg-ink rounded-full"></div>
+                    <span>5G · 88%</span>
+                  </div>
+
+                  <!-- Live Push Banner (slides in on every Eduardo action!) -->
+                  <div id="family-push-banner" class="hidden mx-3 mt-1 px-3 py-2 rounded-2xl bg-ink text-white shadow-lg flex items-center gap-2.5 z-30">
+                    <span id="family-push-icon" class="text-sm shrink-0">✓</span>
+                    <div class="min-w-0 flex-1 leading-tight">
+                      <p id="family-push-title" class="text-[10px] font-extrabold truncate">Guardian Senior AI</p>
+                      <p id="family-push-body" class="text-[9.5px] text-white/85 truncate"></p>
+                    </div>
+                  </div>
+
+                  <!-- Family Dashboard Content -->
+                  <div class="flex-1 px-4 pt-2 pb-3 overflow-y-auto space-y-3">
+                    <!-- Header -->
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p class="text-[10px] font-extrabold uppercase tracking-wider text-cobalt" data-i18n="famHeaderEyebrow">PANEL FAMILIAR · GRATIS</p>
+                        <h3 class="text-base font-display font-extrabold text-ink leading-tight" data-i18n="famHeaderTitle">Hola, María</h3>
+                      </div>
+                      <span class="px-2.5 py-1 rounded-full bg-emeraldcalm/12 text-emeraldcalm text-[9.5px] font-extrabold" data-i18n="famConnectedPill">
+                        ● Conectada
+                      </span>
+                    </div>
+
+                    <!-- Protected Senior Status Card -->
+                    <div id="family-status-card" class="p-3.5 rounded-3xl bg-white shadow-sm border border-emeraldcalm/25 space-y-2.5 transition-all">
+                      <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                          <div id="family-avatar-ring" class="w-10 h-10 rounded-2xl bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center font-extrabold text-sm">
+                            E
+                          </div>
+                          <div>
+                            <p class="text-xs font-extrabold text-ink">Eduardo</p>
+                            <p id="family-status-sub" class="text-[10px] font-bold text-emeraldcalm" data-i18n="famStatusCalm">Todo en calma · En casa</p>
+                          </div>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-porcelain text-[9px] font-bold text-slatebody">🔋 94%</span>
+                      </div>
+
+                      <div class="grid grid-cols-2 gap-2 pt-0.5">
+                        <div class="p-2 rounded-xl bg-porcelain">
+                          <p class="text-[9px] font-bold text-slatebody uppercase" data-i18n="famStatZoneLabel">Zona Segura</p>
+                          <p id="family-zone-val" class="text-[10.5px] font-extrabold text-ink mt-0.5" data-i18n="famStatZoneSafe">⌂ En casa</p>
+                        </div>
+                        <div class="p-2 rounded-xl bg-porcelain">
+                          <p class="text-[9px] font-bold text-slatebody uppercase" data-i18n="famStatShieldLabel">Escudo Estafas</p>
+                          <p class="text-[10.5px] font-extrabold text-emeraldcalm mt-0.5" data-i18n="famStatShieldOn">✓ Activo</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Live Activity Feed -->
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between">
+                        <p class="text-[11px] font-extrabold text-ink" data-i18n="famFeedTitle">Actividad en tiempo real</p>
+                        <span class="text-[9.5px] font-semibold text-slatebody" data-i18n="famFeedSlots">1 de 5 familiares</span>
+                      </div>
+                      <div id="family-live-feed" class="space-y-2">
+                        <!-- Populated dynamically & updated live when Eduardo acts -->
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Bottom Family Bar -->
+                  <div class="px-3.5 py-2.5 bg-white border-t border-black/5 flex items-center justify-between gap-2">
+                    <div class="text-[9.5px] font-semibold text-slatebody" data-i18n="famFooterNote">
+                      Sincronizado con Eduardo
+                    </div>
+                    <button type="button" onclick="triggerDailyCheckin()" class="px-3 py-1.5 rounded-full bg-cobalt/10 hover:bg-cobalt hover:text-white text-cobalt text-[10px] font-extrabold transition-colors" data-i18n="famFooterTestBtn">
+                      Probar chequeo
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Compact Feature Strip below Twin Phones (including Smartwatch Coming Soon) -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto reveal">
+          <div class="vision-glass rounded-3xl p-5">
+            <p class="text-xs font-extrabold text-ink" data-i18n="simCard1Title">✓ Chequeo diario en 1 toque</p>
+            <p class="text-xs text-slatebody mt-1 leading-relaxed" data-i18n="simCard1Desc">Al tocar "Estoy muy bien hoy", sus familiares reciben confirmación al instante.</p>
+          </div>
+          <div class="vision-glass rounded-3xl p-5">
+            <p class="text-xs font-extrabold text-ink" data-i18n="simCard2Title">🛡️ Reglas locales + IA</p>
+            <p class="text-xs text-slatebody mt-1 leading-relaxed" data-i18n="simCard2Desc">Filtra patrones comunes al instante y usa IA cuando el mensaje requiere análisis adicional.</p>
+          </div>
+          <div class="vision-glass rounded-3xl p-5">
+            <p class="text-xs font-extrabold text-ink" data-i18n="simCard3Title">🎙️ Voz amable + SOS seguro</p>
+            <p class="text-xs text-slatebody mt-1 leading-relaxed" data-i18n="simCard3Desc">Respuestas habladas claras y botón SOS de 2 segundos para evitar activaciones accidentales.</p>
+          </div>
+          <div class="vision-glass rounded-3xl p-5 border border-cobalt/20">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs font-extrabold text-ink" data-i18n="simCard4Title">⌚ Reloj Inteligente</p>
+              <span class="px-2 py-0.5 rounded-full bg-cobalt/12 text-cobalt text-[9.5px] font-extrabold uppercase tracking-wide shrink-0" data-i18n="comingSoonPill">Próximamente</span>
+            </div>
+            <p class="text-xs text-slatebody mt-1 leading-relaxed" data-i18n="simCard4Desc">Conexión con smartwatch para alertas SOS y tranquilidad directo desde la muñeca, muy pronto disponible.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. LIVE ANTI-SCAM LAB & SAFE ZONE CONTROL ==================== -->
+    <section id="escudo" data-scene-trigger="1" class="py-20 lg:py-28 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="labEyebrow">Pruébalo en vivo</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="labTitle">
+            Escudo Anti-Estafas y Zona Segura.
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="labSubtitle">
+            Prueba un mensaje de estafa y mira cómo el Escudo 3D desintegra las partículas de amenaza en vivo y avisa al teléfono de María.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Anti-Scam Lab -->
+          <div class="lg:col-span-7 vision-glass rounded-[36px] p-7 sm:p-9 flex flex-col justify-between reveal">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="labBadge">
+                Escena 2 · Escudo 3D Reactivo
+              </span>
+              <h3 class="mt-2.5 text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="labCardTitle">Laboratorio Anti-Estafas</h3>
+              <p class="mt-1.5 text-sm text-slatebody" data-i18n="labCardDesc">
+                Prueba un mensaje y mira cómo el Escudo 3D frena los fragmentos de riesgo en el fondo antes de escalar al análisis con IA.
+              </p>
+
+              <!-- 3 Preset buttons -->
+              <div class="mt-4 flex flex-wrap gap-2">
+                <button type="button" onclick="fillScamPreset('otp')" class="px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetOtp">
+                  Código OTP
+                </button>
+                <button type="button" onclick="fillScamPreset('link')" class="px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetLink">
+                  Enlace sospechoso
+                </button>
+                <button type="button" onclick="fillScamPreset('family')" class="px-3.5 py-2 rounded-full bg-white hover:bg-emeraldcalm hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetFamily">
+                  Mensaje familiar
+                </button>
+              </div>
+
+              <div class="mt-4 space-y-3">
+                <textarea id="scam-lab-input" rows="3" data-i18n-placeholder="labPlaceholder" placeholder="Pega aquí un SMS o mensaje de WhatsApp para analizarlo..."
+                  class="w-full p-4 rounded-2xl bg-white/90 border border-black/10 text-sm text-ink focus:outline-none focus:border-cobalt resize-none"></textarea>
+
+                <button type="button" onclick="runScamLabAnalysis()" class="w-full sm:w-auto px-7 py-3 rounded-full bg-cobalt text-white font-bold text-sm shadow-lg shadow-cobalt/25 hover:bg-skysoft transition-all" data-i18n="labAnalyzeBtn">
+                  🛡️ Analizar mensaje
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-4 space-y-3">
+              <div id="scam-lab-verdict" class="hidden p-4 rounded-2xl bg-white border border-black/5 shadow-sm"></div>
+              <p class="text-[11px] text-slatebody" data-i18n="labDemoNote">
+                Nota: esta demostración en el navegador simula localmente el filtro por capas de la app.
+              </p>
+            </div>
+          </div>
+
+          <!-- Safe Zone Control -->
+          <div id="zona-segura" class="lg:col-span-5 vision-glass rounded-[36px] p-7 sm:p-9 flex flex-col justify-between reveal" data-scene-trigger="2">
+            <div class="space-y-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-skysoft/20 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="geoBadge">
+                Escena 3 · Diorama GPS 3D
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="geoTitle">Control de Zona Segura</h3>
+              <p class="text-sm text-slatebody leading-relaxed" data-i18n="geoDesc">
+                Alterna entre estar en casa y salir de la zona. El diorama 3D, el orbe y ambos teléfonos (Eduardo y María) se actualizan al instante.
+              </p>
+
+              <div class="p-1.5 rounded-2xl bg-ice border border-black/5 grid grid-cols-1 gap-1.5">
+                <button type="button" id="geo-btn-safe" onclick="setGeofenceSimulation(false)"
+                  class="py-3 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left" data-i18n="geoBtnSafe">
+                  ● En casa (Dentro de zona)
+                </button>
+                <button type="button" id="geo-btn-alert" onclick="setGeofenceSimulation(true)"
+                  class="py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left" data-i18n="geoBtnAlert">
+                  ⚠ Salió de zona (Simular alerta)
+                </button>
+              </div>
+            </div>
+
+            <div id="geo-caregiver-alert" class="mt-5 p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all">
+              <div class="flex items-center justify-between gap-2">
+                <span id="geo-alert-badge" class="text-[11px] font-extrabold text-emeraldcalm">✓ EN CASA · ZONA SEGURA ACTIVA</span>
+                <span class="text-[10px] text-slatebody font-medium" data-i18n="geoTimeNow">Ahora</span>
+              </div>
+              <p id="geo-alert-text" class="text-xs text-ink mt-1.5 leading-relaxed">
+                Eduardo se encuentra dentro del perímetro seguro de Casa. Familiares en modo alertas sin avisos pendientes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. TRANSPARENT PRICING SECTION ==================== -->
+    <section id="precios" data-scene-trigger="3" class="py-20 lg:py-28 pb-32 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="priceEyebrow">
+            Escena 4 · Conexión Dual (1 Núcleo + hasta 5 Familiares)
+          </span>
+          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="priceTitle">
+            Precios claros, por adulto mayor protegido
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="priceSubtitle">
+            Cada suscripción protege el teléfono de 1 adulto mayor con voz, GPS y Escudo Estafas. Sus familiares y cuidadores se conectan gratis en modo alertas y panel.
+          </p>
+        </div>
+
+        <!-- 3 Frosted Glass Pricing Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch pt-2">
+          <!-- Card 1: Featured -->
+          <div class="pricing-card pricing-card-featured reveal relative vision-glass-strong rounded-[32px] p-7 sm:p-8 flex flex-col justify-between lg:-translate-y-2">
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-cobalt to-skysoft text-white text-[11px] font-extrabold tracking-wide shadow-md whitespace-nowrap" data-i18n="card1MainPill">
+              Plan Principal
+            </div>
+            <div class="space-y-5 pt-1">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold" data-i18n="card1Badge">
+                  Plan por dispositivo protegido
+                </span>
+              </div>
+              <div>
+                <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="card1Title">Adulto Mayor Protegido</h3>
+                <div class="mt-3 flex items-baseline gap-1.5">
+                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink">$2.99</span>
+                  <span class="text-sm font-bold text-slatebody" data-i18n="perMonth">/ mes</span>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-sm text-ink font-medium">
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f1">Asistente por voz y chequeo diario simple</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f2">Escudo Estafas en tiempo real</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f3">Alertas GPS de Zona Segura</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f4">Botón SOS (mantener 2s) + acceso a 911</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f5">Interfaz bilingüe ES / EN sin anuncios</span></li>
+              </ul>
+            </div>
+            <button type="button" onclick="openAccessModal()" class="mt-7 w-full py-3.5 rounded-full bg-ink hover:bg-cobalt text-white font-bold text-sm transition-all shadow-md" data-i18n="card1Cta">
+              Solicitar acceso Beta
+            </button>
+          </div>
+
+          <!-- Card 2: Family & Caregivers -->
+          <div class="pricing-card reveal vision-glass-strong rounded-[32px] p-7 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-5">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-emeraldcalm/12 text-emeraldcalm text-[11px] font-extrabold" data-i18n="card2Badge">
+                  Hasta 5 por adulto mayor
+                </span>
+              </div>
+              <div>
+                <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="card2Title">Familiares y Cuidadores</h3>
+                <div class="mt-3 flex items-baseline gap-1.5">
+                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-emeraldcalm">$0</span>
+                  <span class="text-sm font-bold text-slatebody" data-i18n="card2Unit">incluidos</span>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-sm text-ink font-medium">
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f1">Hasta 5 familiares o cuidadores en modo vista y alertas</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f2">Alertas SOS, avisos de estafas y chequeos diarios</span></li>
+                <li class="flex items-start gap-2"><span class="text-slatebody font-bold">•</span><span data-i18n="c2f3">Sin costo adicional por cada adulto mayor protegido</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f4">Ideal para hijos, hermanos o cuidadores compartiendo el cuidado</span></li>
+              </ul>
+            </div>
+            <div class="mt-7 py-3 px-4 rounded-2xl bg-emeraldcalm/10 text-emeraldcalm text-xs font-extrabold text-center" data-i18n="card2Footer">
+              Incluidos con cada adulto mayor protegido
+            </div>
+          </div>
+
+          <!-- Card 3: Additional Senior -->
+          <div class="pricing-card reveal vision-glass-strong rounded-[32px] p-7 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-5">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-lavender/20 text-ink text-[11px] font-extrabold" data-i18n="card3Badge">
+                  Protección independiente
+                </span>
+              </div>
+              <div>
+                <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="card3Title">Adulto Mayor Adicional</h3>
+                <div class="mt-3 flex items-baseline gap-1.5">
+                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink">+$2.99</span>
+                  <span class="text-sm font-bold text-slatebody" data-i18n="perMonthEach">/ mes c/u</span>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-sm text-ink font-medium">
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f1">¿Quieres proteger a mamá y papá, o a tus abuelos en casas distintas?</span></li>
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f2">Añade otro dispositivo con su propio Escudo, voz y GPS</span></li>
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f3">Incluye sus propios hasta 5 familiares observadores</span></li>
+              </ul>
+            </div>
+            <button type="button" onclick="incrementCalculatorTo(2)" class="mt-7 w-full py-3.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink border border-black/10 font-bold text-sm transition-all shadow-sm" data-i18n="card3Cta">
+              Calcular para 2 o más
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Pricing Calculator (1 to 5 seniors) -->
+        <div id="calculadora-precios" class="max-w-4xl mx-auto reveal vision-glass-strong rounded-[36px] p-7 sm:p-10 space-y-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="flex-1 space-y-2">
+              <h3 class="text-xl sm:text-2xl font-display font-extrabold text-ink" data-i18n="calcTitle">
+                ¿Cuántos adultos mayores deseas proteger?
+              </h3>
+              <p id="calc-scenario" class="text-sm font-semibold text-cobalt">1 adulto mayor protegido</p>
+              <input id="calc-slider" type="range" min="1" max="5" step="1" value="1" oninput="setSeniorCount(Number(this.value))" class="gsai-slider max-w-xs" data-i18n-aria="calcSliderAria" aria-label="Cantidad de adultos mayores protegidos" />
+            </div>
+
+            <div class="inline-flex items-center gap-4 p-2 rounded-full bg-white shadow-sm border border-black/5 self-start md:self-auto">
+              <button type="button" id="calc-minus" onclick="changeSeniorCount(-1)" data-i18n-aria="calcMinusAria" aria-label="Disminuir"
+                class="w-10 h-10 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
+                −
+              </button>
+              <span id="calc-count" class="w-8 text-center font-display font-extrabold text-2xl text-ink">1</span>
+              <button type="button" id="calc-plus" onclick="changeSeniorCount(1)" data-i18n-aria="calcPlusAria" aria-label="Aumentar"
+                class="w-10 h-10 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
+                +
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcMonthlyLabel">Total mensual</p>
+              <p id="calc-total" class="mt-1.5 text-3xl font-display font-extrabold text-ink">$2.99<span class="text-sm font-bold text-slatebody">/mes</span></p>
+            </div>
+            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcAnnualLabel">Equivalente anual</p>
+              <p id="calc-annual" class="mt-1.5 text-3xl font-display font-extrabold text-cobalt">$35.88<span class="text-sm font-bold text-slatebody">/año</span></p>
+            </div>
+            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcFamilyLabel">Familiares incluidos</p>
+              <p id="calc-family" class="mt-1.5 text-2xl sm:text-[26px] font-display font-extrabold text-emeraldcalm leading-tight">Hasta 5 familiares gratis</p>
+              <p class="text-[11px] text-slatebody mt-1" data-i18n="calcFamilyNote">5 por cada adulto mayor</p>
+            </div>
+          </div>
+
+          <!-- Trust Line + Family WhatsApp Share CTA -->
+          <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <p class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emeraldcalm/10 text-emeraldcalm text-xs font-bold text-center" data-i18n="calcTrustLine">
+              ✓ Sin contratos · Cancela cuando quieras · Tus datos nunca se venden
+            </p>
+            <button type="button" onclick="sharePlanWhatsApp()"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-extrabold shadow-md shadow-[#25D366]/25 transition-all hover:-translate-y-0.5 active:scale-95">
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375h.578c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+              </svg>
+              <span data-i18n="calcShareWaBtn">Compartir este plan con mi familia</span>
+            </button>
+          </div>
+
+          <p class="text-[11px] text-slatebody text-center" data-i18n="priceFootnote">
+            Precios estimados de la aplicación móvil (impuestos o facturación de tienda pueden aplicar según la región; disponibilidad vía guardianseniorai.com).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. FOOTER ==================== -->
+    <footer class="border-t border-black/5 bg-white/60 backdrop-blur-md pt-10 pb-24 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto text-center space-y-4">
+        <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-slatebody">
+          <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
+          <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
+          <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
+          <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
+          <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="hover:text-cobalt transition-colors" data-i18n="footerTop">↑ Volver arriba</button>
+        </div>
+
+        <p class="text-xs text-slatebody max-w-2xl mx-auto leading-relaxed" data-i18n="medicalDisclaimer">
+          Solo apoyo familiar. No es un dispositivo médico ni sustituye la atención profesional o los servicios de emergencia como el 911.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+          <span class="text-[11px] text-slatebody/90 font-medium">© 2026 Guardian Senior AI • guardianseniorai.com</span>
+          <div class="lang-switch scale-90" data-lang="es" role="group" data-i18n-aria="langSwitchAria" aria-label="Selector de idioma">
+            <div class="lang-pill"></div>
+            <button type="button" onclick="setLanguage('es')" class="lang-btn text-white" data-lang-btn="es">ES</button>
+            <button type="button" onclick="setLanguage('en')" class="lang-btn text-slatebody" data-lang-btn="en">EN</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== SIMULATED SOS ALERT MODAL ==================== -->
+  <div id="sos-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/45 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-[32px] bg-white shadow-2xl p-7 text-center space-y-4">
+      <div class="w-16 h-16 mx-auto rounded-full bg-coral/15 text-coral flex items-center justify-center text-2xl font-extrabold">
+        SOS
+      </div>
+      <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="sosModalTitle">Alerta SOS Simulada</h3>
+      <p class="text-sm text-slatebody leading-relaxed" data-i18n="sosModalDesc">
+        En la app real, esto enviaría una alerta prioritaria con ubicación GPS a tus familiares conectados (María y hasta 4 cuidadores más).
+      </p>
+      <div class="p-3.5 rounded-2xl bg-porcelain text-xs font-semibold text-ink" data-i18n="sosModalSms">
+        SMS / Push de prueba enviado a María • Zona: Casa
+      </div>
+      <button type="button" onclick="closeSosModal()" class="w-full py-3 rounded-full bg-ink text-white font-bold text-sm hover:bg-cobalt transition-colors" data-i18n="sosModalClose">
+        Cancelar simulación
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== BETA ACCESS MODAL ==================== -->
+  <div id="access-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/40 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-[32px] bg-white shadow-2xl p-7 relative">
+      <button type="button" onclick="closeAccessModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-porcelain text-slatebody hover:text-ink font-bold">✕</button>
+
+      <div id="modal-form-step">
+        <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="betaTitle">Solicitar acceso Beta</h3>
+        <p class="text-sm text-slatebody mt-1.5" data-i18n="betaDesc">
+          Déjanos tu correo para recibir el enlace de prueba de Guardian Senior AI. Plan: $2.99/mes por adulto mayor protegido (hasta 5 familiares incluidos).
+        </p>
+
+        <form onsubmit="submitWaitlist(event)" class="mt-5 space-y-3">
+          <input id="waitlist-name" type="text" data-i18n-placeholder="betaNamePlaceholder" placeholder="Tu nombre (opcional)"
+            class="w-full px-4 py-3 rounded-2xl bg-porcelain border border-black/10 text-sm text-ink focus:outline-none focus:border-cobalt" />
+          <input id="waitlist-email" type="email" required data-i18n-placeholder="betaEmailPlaceholder" placeholder="tu@correo.com"
+            class="w-full px-4 py-3 rounded-2xl bg-porcelain border border-black/10 text-sm text-ink focus:outline-none focus:border-cobalt" />
+          <p id="waitlist-error" class="hidden text-xs font-semibold text-coral"></p>
+          <button id="waitlist-submit-btn" type="submit" class="w-full py-3.5 rounded-full bg-cobalt text-white font-bold text-sm hover:bg-skysoft transition-colors disabled:opacity-60" data-i18n="betaSubmit">
+            Enviar solicitud
+          </button>
+        </form>
+      </div>
+
+      <div id="modal-done-step" class="hidden text-center py-4 space-y-3">
+        <div class="w-14 h-14 mx-auto rounded-full bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center text-2xl font-bold">✓</div>
+        <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="betaDoneTitle">¡Solicitud registrada!</h3>
+        <p class="text-sm text-slatebody">
+          <span data-i18n="betaDonePrefix">Enviaremos las instrucciones de acceso a</span> <strong id="waitlist-confirm-email" class="text-ink"></strong>.
+        </p>
+        <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-2">
+          <a id="waitlist-mailto-fallback" href="#" class="hidden px-5 py-2.5 rounded-full bg-cobalt/10 hover:bg-cobalt hover:text-white text-cobalt text-xs font-bold transition-colors" data-i18n="betaMailtoBtn">
+            Confirmar por correo ahora
+          </a>
+          <button type="button" onclick="closeAccessModal()" class="px-6 py-2.5 rounded-full bg-ink text-white text-xs font-bold" data-i18n="betaClose">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING BILINGUAL SUPPORT AGENT WIDGET (ELENA) ==================== -->
+  <div id="support-agent-widget" class="fixed bottom-5 right-4 sm:right-6 z-50 flex flex-col items-end gap-3">
+    <!-- Chat Panel -->
+    <div id="agent-chat-panel" class="hidden w-[320px] sm:w-[348px] max-w-[92vw] rounded-[28px] vision-glass-strong shadow-vision-lg overflow-hidden flex-col border border-white">
+      <!-- Panel Header -->
+      <div class="px-4 py-3.5 bg-white/85 border-b border-black/5 flex items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="relative shrink-0">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x120/2563EB/FFFFFF?text=Elena';"
+              alt="Elena"
+              class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm" />
+            <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emeraldcalm ring-2 ring-white"></span>
+          </div>
+          <div class="leading-tight truncate">
+            <p class="text-xs font-extrabold text-ink truncate">Elena · Guardian Senior AI</p>
+            <p class="text-[10.5px] font-semibold text-emeraldcalm" data-i18n="agentSubtitle">Asistente de Soporte · En línea</p>
+          </div>
+        </div>
+        <button type="button" onclick="toggleAgentChat(false)" data-i18n-aria="agentCloseAria" aria-label="Cerrar chat"
+          class="w-8 h-8 rounded-full bg-porcelain hover:bg-ice text-slatebody hover:text-ink font-bold text-xs flex items-center justify-center transition-colors shrink-0">
+          ✕
+        </button>
+      </div>
+
+      <!-- Messages Feed -->
+      <div id="agent-messages" class="px-4 py-3.5 space-y-2.5 max-h-[260px] overflow-y-auto text-xs leading-relaxed">
+        <!-- Populated dynamically in active language -->
+      </div>
+
+      <!-- Quick Question Chips -->
+      <div class="px-3.5 pb-2.5 flex flex-wrap gap-1.5">
+        <button type="button" onclick="askAgentQuick('how')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip1">
+          ¿Cómo funciona?
+        </button>
+        <button type="button" onclick="askAgentQuick('family')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip2">
+          ¿Incluye familiares?
+        </button>
+        <button type="button" onclick="askAgentQuick('price')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip3">
+          ¿Cuánto cuesta?
+        </button>
+        <button type="button" onclick="askAgentQuick('download')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip4">
+          ¿Cómo descargar la app?
+        </button>
+      </div>
+
+      <!-- Message Input -->
+      <form onsubmit="handleAgentSubmit(event)" class="p-2.5 bg-white/85 border-t border-black/5 flex items-center gap-2">
+        <input id="agent-input" type="text" data-i18n-placeholder="agentInputPlaceholder" placeholder="Escribe tu pregunta..."
+          class="flex-1 px-3.5 py-2 rounded-full bg-porcelain border border-black/10 text-xs text-ink focus:outline-none focus:border-cobalt" />
+        <button type="submit" data-i18n-aria="agentSendAria" aria-label="Enviar"
+          class="w-9 h-9 rounded-full bg-cobalt hover:bg-ink text-white flex items-center justify-center transition-colors shadow-sm shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Greeting Tooltip + Compact Avatar Launcher -->
+    <div class="flex items-center gap-2.5">
+      <div id="agent-tooltip" class="vision-glass-strong rounded-full pl-3.5 pr-2 py-1.5 shadow-vision flex items-center gap-2">
+        <button type="button" onclick="toggleAgentChat(true)" class="text-xs font-bold text-ink hover:text-cobalt transition-colors whitespace-nowrap" data-i18n="agentTooltip">
+          ¿Tienes dudas? Pregúntame 👋
+        </button>
+        <button type="button" onclick="dismissAgentTooltip()" data-i18n-aria="agentDismissAria" aria-label="Ocultar saludo"
+          class="w-5 h-5 rounded-full hover:bg-black/5 text-slatebody text-[10px] font-bold flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+
+      <button type="button" onclick="toggleAgentChat()" data-i18n-aria="agentOpenAria" aria-label="Abrir chat con Elena"
+        class="relative w-14 h-14 rounded-full p-0.5 bg-white shadow-vision-lg ring-2 ring-white hover:scale-105 active:scale-95 transition-transform">
+        <img
+          src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80"
+          onerror="this.onerror=null;this.src='https://placehold.co/120x120/2563EB/FFFFFF?text=Elena';"
+          alt="Elena — Guardian Senior AI"
+          class="w-full h-full rounded-full object-cover" />
+        <span class="absolute bottom-0.5 right-0.5 w-3.5 h-3.5 rounded-full bg-emeraldcalm ring-2 ring-white"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== BILINGUAL I18N + SOUND ENGINE + THREE.JS + TWIN PHONES ==================== -->
+  <script>
+    // =========================================================================
+    // 0. LAUNCH CONFIGURATION (Conecta tu Formspree aquí en 1 sola línea)
+    // =========================================================================
+    // Crea una cuenta gratis en formspree.io y pega tu endpoint abajo, ej:
+    // const WAITLIST_ENDPOINT = 'https://formspree.io/f/tuCodigoAqui';
+    const WAITLIST_ENDPOINT = '';
+    const WAITLIST_EMAIL_FALLBACK = 'hola@guardianseniorai.com';
+
+    // =========================================================================
+    // 1. COMPLETE BILINGUAL DICTIONARY (ES / EN)
+    // =========================================================================
+    const I18N = {
+      es: {
+        pageTitle: 'Guardian Senior AI — Tranquilidad real para quien más quieres',
+        langSwitchAria: 'Selector de idioma',
+        soundToggleAria: 'Activar o silenciar sonido y voz',
+        soundOnLabel: 'Sonido y voz',
+        soundOffLabel: 'Silencio',
+        exploreHint: 'Arrastra en 360° para explorar la escultura 3D',
+        exploreExit: 'Volver a la web',
+        btnExplore3D: 'Explorar 3D (360°)',
+        dock0: '1. Orbe de Calma',
+        dock1: '2. Escudo Anti-Estafas',
+        dock2: '3. Zona Segura',
+        dock3: '4. Conexión Dual',
+        navApp: 'La App',
+        navShield: 'Escudo',
+        navSafeZone: 'Zona Segura',
+        navPricing: 'Precios',
+        navCta: 'Probar Demo',
+        heroBadge: 'Protección diseñada con calma • Sin anuncios',
+        heroTitle1: 'Tranquilidad real para',
+        heroTitle2: 'quien más quieres.',
+        heroSubtitle: 'Guardian Senior AI combina asistencia por voz, filtro anti-estafas en tiempo real, alertas de zona segura y un botón SOS inconfundible — creado para que los adultos mayores lo usen con gusto y sus familias estén informadas sin intrusión.',
+        heroCtaPrimary: 'Probar teléfonos gemelos en vivo',
+        heroCtaSecondary: 'Ver precios claros',
+        heroStat1: '✓ SOS de 2 segundos',
+        heroStat2: '✓ Hasta 5 familiares gratis',
+        heroStat3: '✓ Interfaz bilingüe ES / EN',
+        hero3dLabel: 'Escultura 3D en vivo',
+        hero3dDesc: 'Orbe iridiscente de calma renderizado con shader GLSL en Three.js.',
+        simEyebrow: 'La App · Teléfonos Gemelos en Vivo',
+        simTitle: 'Lo que toca Eduardo llega al instante a María.',
+        simSubtitle: 'Prueba tocar "Estoy muy bien hoy", hablar con el asistente de voz o mantener SOS (2s) en el teléfono de Eduardo y observa cómo vibra y se actualiza el panel familiar de María al instante.',
+        phoneTab1: '1. Inicio ("Hola, Eduardo")',
+        phoneTab2: '2. Bienvenida',
+        phoneTab3: '3. Escudo Estafas',
+        twinSeniorLabel: 'Teléfono del Adulto Mayor · Eduardo',
+        twinFamilyLabel: 'Panel Familiar · María (Hija · $0)',
+        syncBeamBadge: '⚡ Conexión en vivo',
+        syncBeamIdle: 'Toca algo en Eduardo ➔',
+        syncBeamSending: 'Enviando a María...',
+        syncBeamDone: '✓ Recibido por María',
+        famHeaderEyebrow: 'PANEL FAMILIAR · GRATIS',
+        famHeaderTitle: 'Hola, María',
+        famConnectedPill: '● Conectada',
+        famStatusCalm: 'Todo en calma · En casa',
+        famStatusAlert: '⚠ Fuera de Zona Segura',
+        famStatZoneLabel: 'Zona Segura',
+        famStatZoneSafe: '⌂ En casa',
+        famStatZoneOut: '⚠ Fuera de zona',
+        famStatShieldLabel: 'Escudo Estafas',
+        famStatShieldOn: '✓ Activo',
+        famFeedTitle: 'Actividad en tiempo real',
+        famFeedSlots: '1 de 5 familiares',
+        famFooterNote: 'Sincronizado con Eduardo',
+        famFooterTestBtn: 'Probar chequeo',
+        famInitial1Badge: 'CHEQUEO DIARIO',
+        famInitial1Time: '08:30 AM',
+        famInitial1Text: 'Eduardo confirmó: "Estoy muy bien hoy".',
+        famInitial2Badge: 'ESCUDO ESTAFAS',
+        famInitial2Time: 'hace 12 min',
+        famInitial2Text: 'Mensaje sospechoso de código OTP bloqueado automáticamente.',
+        famLiveCheckinBadge: 'CHEQUEO RECIBIDO',
+        famLiveCheckinText: 'Eduardo tocó: "Estoy muy bien hoy" ♥',
+        famLiveSosBadge: '🚨 ALERTA SOS (2s)',
+        famLiveSosText: 'Eduardo activó SOS con ubicación GPS · Casa.',
+        famLiveScamHighBadge: '🛡️ ESTAFA BLOQUEADA',
+        famLiveScamHighText: 'El Escudo frenó un mensaje de alto riesgo en el teléfono de Eduardo.',
+        famLiveScamSusBadge: '⚠ MENSAJE SOSPECHOSO',
+        famLiveScamSusText: 'Se marcó un enlace sospechoso para revisión en el teléfono de Eduardo.',
+        famLiveGeoOutBadge: '⚠ ZONA SEGURA',
+        famLiveGeoOutText: 'Eduardo salió de su perímetro habitual de Casa.',
+        famLiveGeoInBadge: '✓ ZONA SEGURA',
+        famLiveGeoInText: 'Eduardo regresó dentro del perímetro seguro de Casa.',
+        famLiveNotifyBadge: 'AVISO FAMILIAR',
+        famLiveNotifyText: 'Eduardo te envió un toque rápido para avisarte que está disponible.',
+        famLive911Badge: 'ACCESO 911',
+        famLive911Text: 'Eduardo abrió el acceso directo de emergencia 911 (simulación).',
+        famLiveNow: 'Ahora',
+        appDate: 'Miércoles, 23 de diciembre',
+        appSettingsAria: 'Configuración',
+        appGreeting: 'Hola, Eduardo',
+        appSubgreeting: 'Tu tranquilidad está activa',
+        orbCalmTitle: 'TODO EN<br />CALMA',
+        orbCalmSub1: 'Zona segura activa',
+        orbCalmSub2: '0 riesgos detectados',
+        orbAlertTitle: 'FUERA DE<br />ZONA',
+        orbAlertSub1: 'Fuera de zona habitual',
+        orbAlertSub2: 'Aviso enviado a familia',
+        voiceBtnTitle: 'PRESIONA PARA HABLAR',
+        voiceBtnSub: 'Toca y escucha la voz real',
+        voiceListeningTitle: 'TE ESCUCHO...',
+        voiceListeningSub: 'Habla con calma',
+        voiceSpeakingTitle: 'RESPONDIENDO...',
+        voiceSpeakingSub: 'Voz amable activada',
+        voiceReply: '<strong>Guardian AI:</strong> "¡Hola Eduardo! Todo está en calma y tu familia está conectada. ¿Quieres revisar un mensaje o avisar a María?"',
+        voiceSpokenText: 'Hola Eduardo. Todo está en calma y tu familia está conectada. ¿Quieres revisar un mensaje o avisar a María?',
+        checkinCardTitle: '¿Cómo estás hoy?',
+        checkinBtnLabel: '✓ Estoy muy bien hoy',
+        checkinSentLabel: '✓ Aviso enviado a María',
+        checkinToast: '¡Qué alegría! Avisamos a María al instante.',
+        miniSafeTitle: 'ZONA SEGURA',
+        miniMapHome: '⌂ En casa',
+        miniMapOut: '⚠ Fuera de zona',
+        miniScamTitle: 'ESCUDO ESTAFAS',
+        miniScamFilter: 'FILTRO INSTANTÁNEO',
+        miniScamSub: 'Mensajes y llamadas seguras',
+        miniWatchTitle: 'RELOJ INTELIGENTE',
+        miniWatchSub: 'SOS y bienestar en tu muñeca',
+        comingSoonBadge: 'PRONTO',
+        comingSoonPill: 'Próximamente',
+        barCall911: 'Llamar 911',
+        barSos: 'SOS · MANTENER (2s)',
+        barSosHolding: 'MANTÉN 2s...',
+        barSosDone: '✓ SOS ENVIADO',
+        barNotify: 'Avisar familia',
+        toast911: 'Marcación rápida al 911 lista (simulación segura).',
+        toastNotifyFamily: 'Aviso enviado a María y tus familiares conectados.',
+        toastHold2s: 'Mantén presionado 2 segundos para activar el SOS.',
+        toastReportSos: 'Reporte SOS enviado al panel familiar de María.',
+        welcomeAdFree: '✓ 100% sin anuncios',
+        welcomeStep: 'Bienvenida • Paso 1 de 2',
+        welcomeQuestion: '¿Quién usará este teléfono?',
+        roleSeniorTitle: 'Soy el Adulto Mayor',
+        roleSeniorDesc: 'Una vista ultra-simple con cuatro botones grandes y claros.',
+        roleFamilyTitle: 'Soy Familiar / Cuidador',
+        roleFamilyDesc: 'Panel completo con alertas, información de salud y herramientas de cuidado.',
+        roleSeniorFeedback: '<strong>Adulto Mayor ($2.99/mes):</strong> Vista simple con orbe TODO EN CALMA, voz, GPS y Escudo Estafas.',
+        roleFamilyFeedback: '<strong>Familiar / Cuidador ($0 incluidos, hasta 5):</strong> Panel de alertas en tiempo real como el de María.',
+        medicalDisclaimer: 'Solo apoyo familiar. No es un dispositivo médico ni sustituye la atención profesional o los servicios de emergencia como el 911.',
+        scamHeaderTitle: 'ESCUDO ESTAFAS',
+        scamHeaderSub: 'Protección activa en tiempo real',
+        scamActiveTitle: 'PROTECCIÓN ACTIVA',
+        scamActiveDesc: 'Tu teléfono está protegido contra fraudes y engaños.',
+        scamScanTitle: 'PEGAR TEXTO O SUBIR CAPTURA',
+        scamScanSub: 'Análisis inmediato con IA',
+        scamRecentTitle: 'Detecciones recientes',
+        scamDet1Badge: 'ESTAFA BLOQUEADA',
+        scamDet1Time: 'hace 12 min',
+        scamDet1Text: 'Mensaje sospechoso bloqueado: intentaba pedir código OTP. Aviso enviado a María.',
+        scamDet2Badge: 'SOSPECHOSO',
+        scamDet2Time: 'hace 2 h',
+        scamDet2Text: 'Enlace de banco no oficial revisado y marcado como sospechoso.',
+        scamWhatTitle: 'Qué hace el escudo:',
+        scamWhat1: 'Detecta enlaces falsos',
+        scamWhat2: 'Detecta urgencias falsas',
+        scamWhat3: 'Avisa a tu familia al instante',
+        scamFooter1: 'Escudo Activo',
+        scamFooter2: 'Hablar con Asistente',
+        scamFooter3: 'SOS Reportar SOS',
+        simCard1Title: '✓ Chequeo diario en 1 toque',
+        simCard1Desc: 'Al tocar "Estoy muy bien hoy", sus familiares reciben confirmación al instante.',
+        simCard2Title: '🛡️ Reglas locales + IA',
+        simCard2Desc: 'Filtra patrones comunes al instante y usa IA cuando el mensaje requiere análisis adicional.',
+        simCard3Title: '🎙️ Voz amable + SOS seguro',
+        simCard3Desc: 'Respuestas habladas claras y botón SOS de 2 segundos para evitar activaciones accidentales.',
+        simCard4Title: '⌚ Reloj Inteligente',
+        simCard4Desc: 'Conexión con smartwatch para alertas SOS y tranquilidad directo desde la muñeca, muy pronto disponible.',
+        labEyebrow: 'Pruébalo en vivo',
+        labTitle: 'Escudo Anti-Estafas y Zona Segura.',
+        labSubtitle: 'Prueba un mensaje de estafa y mira cómo el Escudo 3D desintegra las partículas de amenaza en vivo y avisa al teléfono de María.',
+        labBadge: 'Escena 2 · Escudo 3D Reactivo',
+        labCardTitle: 'Laboratorio Anti-Estafas',
+        labCardDesc: 'Prueba un mensaje y mira cómo el Escudo 3D frena los fragmentos de riesgo en el fondo antes de escalar al análisis con IA.',
+        presetOtp: 'Código OTP',
+        presetLink: 'Enlace sospechoso',
+        presetFamily: 'Mensaje familiar',
+        labPlaceholder: 'Pega aquí un SMS o mensaje de WhatsApp para analizarlo...',
+        labAnalyzeBtn: '🛡️ Analizar mensaje',
+        labDemoNote: 'Nota: esta demostración en el navegador simula localmente el filtro por capas de la app.',
+        presetTextOtp: 'ALERTA BANCO: Detectamos un cargo sospechoso. Envíe su código OTP de 6 dígitos ahora mismo o su cuenta será suspendida.',
+        presetTextLink: 'Aviso de paquetería: su entrega está retenida. Pague $2.50 de tarifa en http://bit.ly/entrega-urgente para verificar su dirección.',
+        presetTextFamily: 'Hola papá, ¿cómo amaneciste? Nos vemos el domingo para almorzar juntos en casa. Te quiero mucho.',
+        verdictHighBadge: 'Riesgo Alto — Estafa Bloqueada',
+        verdictHighSub: 'Escudo 3D activado · Aviso a María',
+        verdictHighReason: 'Se detectaron señales típicas de fraude (solicitud de código OTP, presión de urgencia o enlace acortado sospechoso).',
+        verdictHighAction: 'Acción recomendada: no respondas ni compartas códigos. Confirma con un familiar antes de actuar.',
+        verdictSusBadge: 'Sospechoso — Verificar',
+        verdictSusSub: 'Escalado a revisión',
+        verdictSusReason: 'El mensaje incluye términos sensibles (banco, enlace o solicitud de verificación).',
+        verdictSusAction: 'Acción recomendada: verifica el remitente por un medio oficial antes de abrir cualquier enlace.',
+        verdictSafeBadge: 'Aparenta Seguro',
+        verdictSafeSub: 'Sin patrones locales de fraude',
+        verdictSafeReason: 'No se detectaron enlaces sospechosos, solicitudes de códigos ni urgencia artificial.',
+        verdictSafeAction: 'Acción recomendada: puedes responder con tranquilidad.',
+        geoBadge: 'Escena 3 · Diorama GPS 3D',
+        geoTitle: 'Control de Zona Segura',
+        geoDesc: 'Alterna entre estar en casa y salir de la zona. El diorama 3D, el orbe y ambos teléfonos (Eduardo y María) se actualizan al instante.',
+        geoBtnSafe: '● En casa (Dentro de zona)',
+        geoBtnAlert: '⚠ Salió de zona (Simular alerta)',
+        geoTimeNow: 'Ahora',
+        geoSafeBadge: '✓ EN CASA · ZONA SEGURA ACTIVA',
+        geoSafeText: 'Eduardo se encuentra dentro del perímetro seguro de Casa. Familiares en modo alertas sin avisos pendientes.',
+        geoAlertBadge: '⚠ ALERTA · FUERA DE ZONA SEGURA',
+        geoAlertText: 'Aviso enviado al panel de María: Eduardo salió de su zona segura habitual.',
+        priceEyebrow: 'Escena 4 · Conexión Dual (1 Núcleo + hasta 5 Familiares)',
+        priceTitle: 'Precios claros, por adulto mayor protegido',
+        priceSubtitle: 'Cada suscripción protege el teléfono de 1 adulto mayor con voz, GPS y Escudo Estafas. Sus familiares y cuidadores se conectan gratis en modo alertas y panel.',
+        card1MainPill: 'Plan Principal',
+        card1Badge: 'Plan por dispositivo protegido',
+        card1Title: 'Adulto Mayor Protegido',
+        perMonth: '/ mes',
+        perMonthEach: '/ mes c/u',
+        unitMo: '/mes',
+        unitYr: '/año',
+        c1f1: 'Asistente por voz y chequeo diario simple',
+        c1f2: 'Escudo Estafas en tiempo real',
+        c1f3: 'Alertas GPS de Zona Segura',
+        c1f4: 'Botón SOS (mantener 2s) + acceso a 911',
+        c1f5: 'Interfaz bilingüe ES / EN sin anuncios',
+        card1Cta: 'Solicitar acceso Beta',
+        card2Badge: 'Hasta 5 por adulto mayor',
+        card2Title: 'Familiares y Cuidadores',
+        card2Unit: 'incluidos',
+        c2f1: 'Hasta 5 familiares o cuidadores en modo vista y alertas',
+        c2f2: 'Alertas SOS, avisos de estafas y chequeos diarios',
+        c2f3: 'Sin costo adicional por cada adulto mayor protegido',
+        c2f4: 'Ideal para hijos, hermanos o cuidadores compartiendo el cuidado',
+        card2Footer: 'Incluidos con cada adulto mayor protegido',
+        card3Badge: 'Protección independiente',
+        card3Title: 'Adulto Mayor Adicional',
+        c3f1: '¿Quieres proteger a mamá y papá, o a tus abuelos en casas distintas?',
+        c3f2: 'Añade otro dispositivo con su propio Escudo, voz y GPS',
+        c3f3: 'Incluye sus propios hasta 5 familiares observadores',
+        card3Cta: 'Calcular para 2 o más',
+        calcTitle: '¿Cuántos adultos mayores deseas proteger?',
+        calcSliderAria: 'Cantidad de adultos mayores protegidos',
+        calcMinusAria: 'Disminuir',
+        calcPlusAria: 'Aumentar',
+        calcMonthlyLabel: 'Total mensual',
+        calcAnnualLabel: 'Equivalente anual',
+        calcFamilyLabel: 'Familiares incluidos',
+        calcFamilyNote: '5 por cada adulto mayor',
+        calcFamilyFmt: (n) => `Hasta ${n} familiares gratis`,
+        calcScenario: (n) => {
+          if (n === 1) return '1 adulto mayor protegido';
+          if (n === 2) return '2 adultos mayores protegidos (ej. mamá y papá)';
+          return `${n} adultos mayores protegidos`;
+        },
+        calcTrustLine: '✓ Sin contratos · Cancela cuando quieras · Tus datos nunca se venden',
+        calcShareWaBtn: 'Compartir este plan con mi familia',
+        calcShareWaMsg: (n, mo, fam) =>
+          `Hola familia 👋 Miren esta app para cuidar a nuestros mayores: Guardian Senior AI. Para ${n === 1 ? '1 adulto mayor' : `${n} adultos mayores`} sale en $${mo}/mes e incluye hasta ${fam} familiares gratis para recibir alertas SOS, Escudo Anti-Estafas y Zona Segura GPS. Échenle un ojo aquí: https://guardianseniorai.com`,
+        priceFootnote: 'Precios estimados de la aplicación móvil (impuestos o facturación de tienda pueden aplicar según la región; disponibilidad vía guardianseniorai.com).',
+        footerTop: '↑ Volver arriba',
+        sosModalTitle: 'Alerta SOS Simulada',
+        sosModalDesc: 'En la app real, esto enviaría una alerta prioritaria con ubicación GPS a tus familiares conectados (María y hasta 4 cuidadores más).',
+        sosModalSms: 'SMS / Push de prueba enviado a María • Zona: Casa',
+        sosModalClose: 'Cancelar simulación',
+        betaTitle: 'Solicitar acceso Beta',
+        betaDesc: 'Déjanos tu correo para recibir el enlace de prueba de Guardian Senior AI. Plan: $2.99/mes por adulto mayor protegido (hasta 5 familiares incluidos).',
+        betaNamePlaceholder: 'Tu nombre (opcional)',
+        betaEmailPlaceholder: 'tu@correo.com',
+        betaSubmit: 'Enviar solicitud',
+        betaSending: 'Enviando...',
+        betaError: 'No pudimos enviar la solicitud en este momento. Intenta de nuevo o usa el botón de correo.',
+        betaDoneTitle: '¡Solicitud registrada!',
+        betaDonePrefix: 'Enviaremos las instrucciones de acceso a',
+        betaMailtoBtn: 'Confirmar por correo ahora',
+        betaClose: 'Cerrar',
+        agentSubtitle: 'Asistente de Soporte · En línea',
+        agentTooltip: '¿Tienes dudas? Pregúntame 👋',
+        agentWelcome: '¡Hola! Soy Elena 👋 ¿Tienes alguna duda sobre cómo funciona el Escudo Estafas, la Zona Segura GPS o el plan de $2.99/mes?',
+        agentChip1: '¿Cómo funciona?',
+        agentChip2: '¿Incluye familiares?',
+        agentChip3: '¿Cuánto cuesta?',
+        agentChip4: '¿Cómo descargar la app?',
+        agentInputPlaceholder: 'Escribe tu pregunta...',
+        agentCloseAria: 'Cerrar chat',
+        agentSendAria: 'Enviar',
+        agentDismissAria: 'Ocultar saludo',
+        agentOpenAria: 'Abrir chat con Elena',
+        agentReplyHow: 'Guardian Senior AI protege al adulto mayor con un botón de voz simple, Escudo Estafas en tiempo real, alertas de Zona Segura por GPS y un botón SOS (mantener 2 segundos). Todo sin anuncios.',
+        agentReplyFamily: '¡Sí! Cada adulto mayor protegido ($2.99/mes) incluye hasta 5 familiares o cuidadores gratis en modo alertas y panel para recibir avisos de SOS, estafas y chequeos diarios.',
+        agentReplyPrice: 'Cuesta solo $2.99/mes por cada adulto mayor protegido e incluye hasta 5 familiares gratis. Sin contratos y puedes cancelar cuando quieras.',
+        agentReplyDownload: 'Estamos finalizando el acceso Beta para Android. Puedes tocar "Solicitar acceso Beta" arriba y te enviaremos el enlace directo de descarga en guardianseniorai.com.',
+        agentReplyWatch: '¡Sí! La conexión con Reloj Inteligente (Smartwatch) ya está en camino y llegará muy pronto a Guardian Senior AI para alertas SOS y tranquilidad directo desde la muñeca.',
+        agentReplyFallback: '¡Buena pregunta! Guardian Senior AI cuesta $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis) e incluye Escudo Estafas, Zona Segura GPS y botón SOS de 2s. ¿Quieres que te ayude con el acceso Beta?',
+      },
+      en: {
+        pageTitle: 'Guardian Senior AI — Real peace of mind for those you love most',
+        langSwitchAria: 'Language switcher',
+        soundToggleAria: 'Toggle sound and voice',
+        soundOnLabel: 'Sound & voice',
+        soundOffLabel: 'Muted',
+        exploreHint: 'Drag 360° to explore the 3D sculpture',
+        exploreExit: 'Back to page',
+        btnExplore3D: 'Explore 3D (360°)',
+        dock0: '1. Calm Orb',
+        dock1: '2. 3D Scam Shield',
+        dock2: '3. Safe Zone',
+        dock3: '4. Dual Connection',
+        navApp: 'The App',
+        navShield: 'Shield',
+        navSafeZone: 'Safe Zone',
+        navPricing: 'Pricing',
+        navCta: 'Try Demo',
+        heroBadge: 'Protection designed for calm • Ad-free',
+        heroTitle1: 'Real peace of mind for',
+        heroTitle2: 'those you love most.',
+        heroSubtitle: 'Guardian Senior AI combines calm voice assistance, real-time scam shielding, safe zone alerts, and an unmistakable SOS button — built so seniors actually enjoy using it and families stay informed without intrusion.',
+        heroCtaPrimary: 'Try live twin phones',
+        heroCtaSecondary: 'See clear pricing',
+        heroStat1: '✓ 2s SOS button',
+        heroStat2: '✓ Up to 5 family free',
+        heroStat3: '✓ Bilingual ES / EN UI',
+        hero3dLabel: 'Live 3D Sculpture',
+        hero3dDesc: 'Iridescent calm halo rendered with a custom GLSL shader in Three.js.',
+        simEyebrow: 'The App · Live Twin Phones',
+        simTitle: 'What Eduardo taps reaches María instantly.',
+        simSubtitle: 'Try tapping "I\'m doing great today", talking to the voice assistant, or holding SOS (2s) on Eduardo\'s phone and watch María\'s family dashboard update in real time.',
+        phoneTab1: '1. Home ("Hello, Eduardo")',
+        phoneTab2: '2. Welcome',
+        phoneTab3: '3. Scam Shield',
+        twinSeniorLabel: 'Senior Phone · Eduardo',
+        twinFamilyLabel: 'Family Dashboard · María (Daughter · $0)',
+        syncBeamBadge: '⚡ Live sync',
+        syncBeamIdle: 'Tap on Eduardo ➔',
+        syncBeamSending: 'Sending to María...',
+        syncBeamDone: '✓ Received by María',
+        famHeaderEyebrow: 'FAMILY DASHBOARD · FREE',
+        famHeaderTitle: 'Hello, María',
+        famConnectedPill: '● Connected',
+        famStatusCalm: 'All calm · At home',
+        famStatusAlert: '⚠ Outside Safe Zone',
+        famStatZoneLabel: 'Safe Zone',
+        famStatZoneSafe: '⌂ At home',
+        famStatZoneOut: '⚠ Outside zone',
+        famStatShieldLabel: 'Scam Shield',
+        famStatShieldOn: '✓ Active',
+        famFeedTitle: 'Live activity feed',
+        famFeedSlots: '1 of 5 family',
+        famFooterNote: 'Synced with Eduardo',
+        famFooterTestBtn: 'Test check-in',
+        famInitial1Badge: 'DAILY CHECK-IN',
+        famInitial1Time: '08:30 AM',
+        famInitial1Text: 'Eduardo confirmed: "I\'m doing great today".',
+        famInitial2Badge: 'SCAM SHIELD',
+        famInitial2Time: '12 min ago',
+        famInitial2Text: 'Suspicious OTP code message blocked automatically.',
+        famLiveCheckinBadge: 'CHECK-IN RECEIVED',
+        famLiveCheckinText: 'Eduardo tapped: "I\'m doing great today" ♥',
+        famLiveSosBadge: '🚨 SOS ALERT (2s)',
+        famLiveSosText: 'Eduardo triggered SOS with live GPS · Home.',
+        famLiveScamHighBadge: '🛡️ SCAM BLOCKED',
+        famLiveScamHighText: 'The Shield blocked a high-risk scam on Eduardo\'s phone.',
+        famLiveScamSusBadge: '⚠ SUSPICIOUS MESSAGE',
+        famLiveScamSusText: 'A suspicious link was flagged for review on Eduardo\'s phone.',
+        famLiveGeoOutBadge: '⚠ SAFE ZONE',
+        famLiveGeoOutText: 'Eduardo left his usual Home perimeter.',
+        famLiveGeoInBadge: '✓ SAFE ZONE',
+        famLiveGeoInText: 'Eduardo returned inside the safe Home perimeter.',
+        famLiveNotifyBadge: 'FAMILY PING',
+        famLiveNotifyText: 'Eduardo sent a quick ping to let you know he\'s available.',
+        famLive911Badge: '911 SHORTCUT',
+        famLive911Text: 'Eduardo opened the 911 emergency shortcut (simulation).',
+        famLiveNow: 'Now',
+        appDate: 'Wednesday, December 23',
+        appSettingsAria: 'Settings',
+        appGreeting: 'Hello, Eduardo',
+        appSubgreeting: 'Your peace of mind is active',
+        orbCalmTitle: 'ALL<br />CALM',
+        orbCalmSub1: 'Safe zone active',
+        orbCalmSub2: '0 risks detected',
+        orbAlertTitle: 'OUTSIDE<br />ZONE',
+        orbAlertSub1: 'Outside usual zone',
+        orbAlertSub2: 'Family notified',
+        voiceBtnTitle: 'PRESS TO TALK',
+        voiceBtnSub: 'Tap to hear real voice',
+        voiceListeningTitle: 'LISTENING...',
+        voiceListeningSub: 'Speak calmly',
+        voiceSpeakingTitle: 'SPEAKING...',
+        voiceSpeakingSub: 'Warm voice active',
+        voiceReply: '<strong>Guardian AI:</strong> "Hello Eduardo! Everything is calm and your family is connected. Would you like to check a message or ping María?"',
+        voiceSpokenText: 'Hello Eduardo! Everything is calm and your family is connected. Would you like to check a message or ping Maria?',
+        checkinCardTitle: 'How are you today?',
+        checkinBtnLabel: "✓ I'm doing great today",
+        checkinSentLabel: '✓ Sent to María',
+        checkinToast: 'Wonderful! María received your check-in.',
+        miniSafeTitle: 'SAFE ZONE',
+        miniMapHome: '⌂ At home',
+        miniMapOut: '⚠ Outside zone',
+        miniScamTitle: 'SCAM SHIELD',
+        miniScamFilter: 'INSTANT FILTER',
+        miniScamSub: 'Safe texts & calls',
+        miniWatchTitle: 'SMARTWATCH',
+        miniWatchSub: 'SOS & wellness on your wrist',
+        comingSoonBadge: 'SOON',
+        comingSoonPill: 'Coming Soon',
+        barCall911: 'Call 911',
+        barSos: 'SOS · HOLD (2s)',
+        barSosHolding: 'HOLD 2s...',
+        barSosDone: '✓ SOS SENT',
+        barNotify: 'Notify family',
+        toast911: 'Quick 911 dial ready (safe simulation).',
+        toastNotifyFamily: 'Check-in sent to María and your connected family.',
+        toastHold2s: 'Hold for 2 seconds to trigger SOS.',
+        toastReportSos: 'SOS report sent to María\'s family dashboard.',
+        welcomeAdFree: '✓ 100% ad-free',
+        welcomeStep: 'Welcome • Step 1 of 2',
+        welcomeQuestion: 'Who will use this phone?',
+        roleSeniorTitle: 'I am the Senior',
+        roleSeniorDesc: 'An ultra-simple view with four large, clear buttons.',
+        roleFamilyTitle: 'I am Family / Caregiver',
+        roleFamilyDesc: 'Full dashboard with alerts, health info, and caregiving tools.',
+        roleSeniorFeedback: '<strong>Senior ($2.99/mo):</strong> Simple view with ALL CALM orb, voice, GPS, and Scam Shield.',
+        roleFamilyFeedback: '<strong>Family / Caregiver ($0 included, up to 5):</strong> Real-time alerts dashboard like María\'s.',
+        medicalDisclaimer: 'Family support only. Not a medical device and does not replace professional care or emergency services like 911.',
+        scamHeaderTitle: 'SCAM SHIELD',
+        scamHeaderSub: 'Active real-time protection',
+        scamActiveTitle: 'PROTECTION ACTIVE',
+        scamActiveDesc: 'Your phone is protected against fraud and scams.',
+        scamScanTitle: 'PASTE TEXT OR UPLOAD SCREENSHOT',
+        scamScanSub: 'Instant AI analysis',
+        scamRecentTitle: 'Recent detections',
+        scamDet1Badge: 'SCAM BLOCKED',
+        scamDet1Time: '12 min ago',
+        scamDet1Text: 'Suspicious message blocked: tried to ask for an OTP code. Alert sent to María.',
+        scamDet2Badge: 'SUSPICIOUS',
+        scamDet2Time: '2 hr ago',
+        scamDet2Text: 'Unofficial bank link reviewed and flagged as suspicious.',
+        scamWhatTitle: 'What the shield does:',
+        scamWhat1: 'Detects fake links',
+        scamWhat2: 'Detects fake urgency',
+        scamWhat3: 'Alerts your family instantly',
+        scamFooter1: 'Shield Active',
+        scamFooter2: 'Talk to Assistant',
+        scamFooter3: 'SOS Report SOS',
+        simCard1Title: '✓ 1-tap daily check-in',
+        simCard1Desc: 'Tapping "I\'m doing great today" reassures connected family members instantly.',
+        simCard2Title: '🛡️ Local rules + AI',
+        simCard2Desc: 'Filters common scam patterns locally and escalates tricky messages for AI review.',
+        simCard3Title: '🎙️ Warm voice + safe SOS',
+        simCard3Desc: 'Clear spoken guidance and a 2-second hold SOS button to prevent accidental alarms.',
+        simCard4Title: '⌚ Smartwatch',
+        simCard4Desc: 'Smartwatch integration for quick SOS alerts and peace of mind right from the wrist — coming very soon.',
+        labEyebrow: 'Try it live',
+        labTitle: 'Scam Shield & Safe Zone.',
+        labSubtitle: 'Test a scam message and watch the 3D Shield shatter threat particles live while alerting María\'s phone.',
+        labBadge: 'Scene 2 · Reactive 3D Shield',
+        labCardTitle: 'Anti-Scam Lab',
+        labCardDesc: 'Test any message and watch the 3D Shield deflect threat shards in the background before escalating to AI analysis.',
+        presetOtp: 'OTP Code',
+        presetLink: 'Suspicious Link',
+        presetFamily: 'Family Message',
+        labPlaceholder: 'Paste an SMS or WhatsApp message here to analyze...',
+        labAnalyzeBtn: '🛡️ Analyze message',
+        labDemoNote: 'Note: this browser demo simulates the app\'s layered filter locally.',
+        presetTextOtp: 'BANK ALERT: We detected a suspicious charge. Reply with your 6-digit OTP code immediately or your account will be suspended.',
+        presetTextLink: 'Courier notice: your package is on hold. Pay a $2.50 fee at http://bit.ly/urgent-delivery to verify your address.',
+        presetTextFamily: 'Hi Dad, how are you doing today? See you on Sunday for lunch at home. Love you!',
+        verdictHighBadge: 'High Risk — Scam Blocked',
+        verdictHighSub: '3D Shield triggered · María alerted',
+        verdictHighReason: 'Detected classic scam signals (OTP code request, urgent pressure, or suspicious shortened link).',
+        verdictHighAction: 'Recommended action: do not reply or share codes. Check with a family member first.',
+        verdictSusBadge: 'Suspicious — Verify',
+        verdictSusSub: 'Escalated for review',
+        verdictSusReason: 'Message contains sensitive terms (bank, link, or verification request).',
+        verdictSusAction: 'Recommended action: verify the sender through an official channel before tapping any link.',
+        verdictSafeBadge: 'Appears Safe',
+        verdictSafeSub: 'No local scam patterns',
+        verdictSafeReason: 'No suspicious links, code requests, or artificial urgency detected.',
+        verdictSafeAction: 'Recommended action: safe to reply normally.',
+        geoBadge: 'Scene 3 · 3D GPS Diorama',
+        geoTitle: 'Safe Zone Control',
+        geoDesc: 'Switch between being at home and leaving the zone. The 3D diorama, calm orb, and both phones (Eduardo & María) update instantly.',
+        geoBtnSafe: '● At home (Inside zone)',
+        geoBtnAlert: '⚠ Left safe zone (Simulate alert)',
+        geoTimeNow: 'Now',
+        geoSafeBadge: '✓ AT HOME · SAFE ZONE ACTIVE',
+        geoSafeText: 'Eduardo is inside the safe perimeter of Home. Family observers have no pending alerts.',
+        geoAlertBadge: '⚠ ALERT · OUTSIDE SAFE ZONE',
+        geoAlertText: 'Alert sent to María\'s dashboard: Eduardo left his safe zone.',
+        priceEyebrow: 'Scene 4 · Dual Connection (1 Core + up to 5 Family)',
+        priceTitle: 'Clear pricing, per protected senior',
+        priceSubtitle: 'Each subscription protects 1 senior phone with voice, GPS, and Scam Shield. Family and caregivers connect free in view/alert mode.',
+        card1MainPill: 'Main Plan',
+        card1Badge: 'Per protected device',
+        card1Title: 'Protected Senior',
+        perMonth: '/ mo',
+        perMonthEach: '/ mo each',
+        unitMo: '/mo',
+        unitYr: '/yr',
+        c1f1: 'Calm voice assistant & daily check-in',
+        c1f2: 'Real-time Scam Shield',
+        c1f3: 'Safe Zone GPS alerts',
+        c1f4: '2-second hold SOS button + 911 shortcut',
+        c1f5: 'Bilingual ES / EN interface, ad-free',
+        card1Cta: 'Request Beta access',
+        card2Badge: 'Up to 5 per protected senior',
+        card2Title: 'Family & Caregivers',
+        card2Unit: 'included',
+        c2f1: 'Up to 5 family or caregivers in view/alert mode',
+        c2f2: 'SOS alerts, scam warnings & daily check-ins',
+        c2f3: 'Zero extra charge per protected senior',
+        c2f4: 'Ideal for adult children, siblings, and caregivers',
+        card2Footer: 'Included with every protected senior',
+        card3Badge: 'Dedicated protection',
+        card3Title: 'Additional Senior',
+        c3f1: 'Want to protect both Mom and Dad, or grandparents in separate homes?',
+        c3f2: 'Add another dedicated device with its own Shield, voice & GPS',
+        c3f3: 'Includes its own up to 5 family observers',
+        card3Cta: 'Calculate for 2 or more',
+        calcTitle: 'How many seniors would you like to protect?',
+        calcSliderAria: 'Number of protected seniors',
+        calcMinusAria: 'Decrease',
+        calcPlusAria: 'Increase',
+        calcMonthlyLabel: 'Total monthly',
+        calcAnnualLabel: 'Annual equivalent',
+        calcFamilyLabel: 'Included family slots',
+        calcFamilyNote: '5 per protected senior',
+        calcFamilyFmt: (n) => `Up to ${n} family free`,
+        calcScenario: (n) => {
+          if (n === 1) return '1 protected senior';
+          if (n === 2) return '2 protected seniors (e.g. Mom & Dad)';
+          return `${n} protected seniors`;
+        },
+        calcTrustLine: '✓ No contracts · Cancel anytime · Your data is never sold',
+        calcShareWaBtn: 'Share this plan on WhatsApp',
+        calcShareWaMsg: (n, mo, fam) =>
+          `Hey family 👋 Take a look at Guardian Senior AI to keep our parents safe: for ${n === 1 ? '1 senior' : `${n} seniors`}, it's just $${mo}/mo and includes up to ${fam} family members free for SOS alerts, Scam Shield, and Safe Zone GPS. Check it out: https://guardianseniorai.com`,
+        priceFootnote: 'Estimated mobile app pricing (taxes/store billing may apply by region; launch availability via guardianseniorai.com).',
+        footerTop: '↑ Back to top',
+        sosModalTitle: 'Simulated SOS Alert',
+        sosModalDesc: 'In the real app, this sends a priority alert with live GPS location to your connected family (María and up to 4 other caregivers).',
+        sosModalSms: 'Sample SMS / Push sent to María • Zone: Home',
+        sosModalClose: 'Cancel simulation',
+        betaTitle: 'Request Beta Access',
+        betaDesc: 'Leave your email to receive the Guardian Senior AI test link. Plan: $2.99/mo per protected senior (up to 5 family observers included).',
+        betaNamePlaceholder: 'Your name (optional)',
+        betaEmailPlaceholder: 'you@email.com',
+        betaSubmit: 'Send request',
+        betaSending: 'Sending...',
+        betaError: 'Could not send your request right now. Please try again or use the email button.',
+        betaDoneTitle: 'Request received!',
+        betaDonePrefix: 'We will send access instructions to',
+        betaMailtoBtn: 'Confirm via email now',
+        betaClose: 'Close',
+        agentSubtitle: 'Support Assistant · Online',
+        agentTooltip: 'Have questions? Ask me 👋',
+        agentWelcome: "Hi! I'm Elena 👋 Have any questions about how the Scam Shield, Safe Zone GPS, or the $2.99/mo family plan works?",
+        agentChip1: 'How does it work?',
+        agentChip2: 'Are family members included?',
+        agentChip3: 'How much does it cost?',
+        agentChip4: 'How do I download?',
+        agentInputPlaceholder: 'Type your question...',
+        agentCloseAria: 'Close chat',
+        agentSendAria: 'Send',
+        agentDismissAria: 'Dismiss greeting',
+        agentOpenAria: 'Open chat with Elena',
+        agentReplyHow: 'Guardian Senior AI protects seniors with a calm voice button, real-time Scam Shield, Safe Zone GPS alerts, and a 2-second hold SOS button — all 100% ad-free.',
+        agentReplyFamily: 'Yes! Every protected senior ($2.99/mo) includes up to 5 free family or caregiver accounts in view/alert mode for SOS, scam warnings, and daily check-ins.',
+        agentReplyPrice: "It's $2.99/mo per protected senior, including up to 5 free family accounts. No contracts and you can cancel anytime.",
+        agentReplyDownload: 'We are wrapping up Android Beta access. Click "Request Beta access" above and we will send your download link via guardianseniorai.com.',
+        agentReplyWatch: 'Yes! Smartwatch integration is on the way and coming very soon to Guardian Senior AI for quick SOS alerts and peace of mind right from the wrist.',
+        agentReplyFallback: 'Great question! Guardian Senior AI is $2.99/mo per protected senior (up to 5 family free) with Scam Shield, Safe Zone GPS, and 2s SOS. Would you like to request Beta access?',
+      },
+    };
+
+    let currentLang = 'es';
+    let lastScamResultState = null;
+    let lastVoiceReplyVisible = false;
+    let lastRoleSelected = null;
+
+    function tr(key) {
+      return (I18N[currentLang] && I18N[currentLang][key] !== undefined)
+        ? I18N[currentLang][key]
+        : (I18N.es[key] || key);
+    }
+
+    // =========================================================================
+    // 2. SUBTLE TACTILE SOUND ENGINE (WEB AUDIO API) + REAL BILINGUAL VOICE
+    // =========================================================================
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!soundEnabled) return null;
+      try {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return null;
+          audioCtx = new Ctx();
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return audioCtx;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function playTone(freq, duration, type = 'sine', volume = 0.06, delay = 0) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      try {
+        const now = ctx.currentTime + delay;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(volume, now + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + duration + 0.02);
+      } catch (_) {}
+    }
+
+    const SoundFX = {
+      checkin() {
+        playTone(523.25, 0.22, 'sine', 0.055, 0);
+        playTone(659.25, 0.26, 'sine', 0.055, 0.09);
+        playTone(783.99, 0.36, 'triangle', 0.045, 0.18);
+      },
+      syncPing() {
+        playTone(880, 0.14, 'sine', 0.04, 0);
+        playTone(1174.66, 0.18, 'sine', 0.035, 0.07);
+      },
+      shieldBlock() {
+        playTone(320, 0.12, 'triangle', 0.06, 0);
+        playTone(540, 0.22, 'sine', 0.055, 0.08);
+        playTone(920, 0.26, 'sine', 0.04, 0.16);
+      },
+      shieldSafe() {
+        playTone(587.33, 0.2, 'sine', 0.045, 0);
+        playTone(880, 0.28, 'sine', 0.04, 0.1);
+      },
+      sosTick(pct) {
+        const freq = 340 + pct * 3.2;
+        playTone(freq, 0.07, 'sine', 0.04, 0);
+      },
+      sosAlert() {
+        playTone(740, 0.18, 'triangle', 0.075, 0);
+        playTone(987.77, 0.22, 'triangle', 0.075, 0.16);
+        playTone(740, 0.24, 'triangle', 0.07, 0.34);
+      },
+      voiceStart() {
+        playTone(440, 0.1, 'sine', 0.04, 0);
+        playTone(587.33, 0.12, 'sine', 0.04, 0.06);
+      },
+    };
+
+    function speakBilingual(text, onEnd) {
+      if (!soundEnabled || typeof window.speechSynthesis === 'undefined') {
+        if (onEnd) onEnd();
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = currentLang === 'en' ? 'en-US' : 'es-MX';
+        utter.rate = 1.0;
+        utter.pitch = 1.06;
+
+        const voices = window.speechSynthesis.getVoices() || [];
+        const prefix = currentLang === 'en' ? 'en' : 'es';
+        const preferred = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(prefix) && /google|samantha|paulina|monica|natural|premium/i.test(v.name))
+          || voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(prefix));
+        if (preferred) utter.voice = preferred;
+
+        if (onEnd) {
+          utter.onend = onEnd;
+          utter.onerror = onEnd;
+        }
+        window.speechSynthesis.speak(utter);
+      } catch (_) {
+        if (onEnd) onEnd();
+      }
+    }
+
+    function updateSoundButtonUI() {
+      const icon = document.getElementById('sound-toggle-icon');
+      const label = document.getElementById('sound-toggle-label');
+      if (icon) icon.textContent = soundEnabled ? '🔊' : '🔇';
+      if (label) label.textContent = soundEnabled ? tr('soundOnLabel') : tr('soundOffLabel');
+    }
+
+    window.toggleSoundEnabled = function () {
+      soundEnabled = !soundEnabled;
+      if (!soundEnabled && typeof window.speechSynthesis !== 'undefined') {
+        try { window.speechSynthesis.cancel(); } catch (_) {}
+      } else if (soundEnabled) {
+        SoundFX.syncPing();
+      }
+      updateSoundButtonUI();
+    };
+
+    // =========================================================================
+    // 3. TWIN PHONE SYNC ENGINE (EDUARDO -> MARÍA LIVE FEED)
+    // =========================================================================
+    const familyFeedItems = [
+      { badgeKey: 'famInitial1Badge', timeKey: 'famInitial1Time', textKey: 'famInitial1Text', tone: 'emerald' },
+      { badgeKey: 'famInitial2Badge', timeKey: 'famInitial2Time', textKey: 'famInitial2Text', tone: 'coral' },
+    ];
+    let familyPushTimer = null;
+    let familyGlowTimer = null;
+
+    function renderFamilyFeed() {
+      const container = document.getElementById('family-live-feed');
+      if (!container) return;
+      const toneStyles = {
+        emerald: 'bg-emeraldcalm/12 text-emeraldcalm',
+        coral: 'bg-coral/15 text-coral',
+        amber: 'bg-amber-500/15 text-amber-700',
+        cobalt: 'bg-cobalt/12 text-cobalt',
+      };
+      container.innerHTML = familyFeedItems.slice(0, 4).map((item, idx) => `
+        <div class="p-2.5 rounded-2xl bg-white shadow-sm border border-black/5 space-y-1 ${idx === 0 && item.isFresh ? 'feed-item-new' : ''}">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2 py-0.5 rounded-full text-[8.5px] font-extrabold ${toneStyles[item.tone] || toneStyles.cobalt}">${tr(item.badgeKey)}</span>
+            <span class="text-[8.5px] text-slatebody font-medium">${tr(item.timeKey)}</span>
+          </div>
+          <p class="text-[10px] text-ink leading-snug font-medium">${tr(item.textKey)}</p>
+        </div>
+      `).join('');
+    }
+
+    function syncEventToMaria(badgeKey, textKey, tone = 'emerald', icon = '✓') {
+      const beamH = document.getElementById('sync-beam-h');
+      const beamV = document.getElementById('sync-beam-v');
+      const micro = document.getElementById('sync-status-micro');
+      const familyChassis = document.getElementById('family-phone-chassis');
+      const pushBanner = document.getElementById('family-push-banner');
+      const pushIcon = document.getElementById('family-push-icon');
+      const pushTitle = document.getElementById('family-push-title');
+      const pushBody = document.getElementById('family-push-body');
+
+      if (micro) micro.textContent = tr('syncBeamSending');
+
+      if (beamH) {
+        beamH.classList.remove('sync-beam-pulse-h');
+        void beamH.offsetWidth;
+        beamH.classList.add('sync-beam-pulse-h');
+      }
+      if (beamV) {
+        beamV.classList.remove('sync-beam-pulse-v');
+        void beamV.offsetWidth;
+        beamV.classList.add('sync-beam-pulse-v');
+      }
+
+      setTimeout(() => {
+        familyFeedItems.forEach((it) => { it.isFresh = false; });
+        familyFeedItems.unshift({ badgeKey, timeKey: 'famLiveNow', textKey, tone, isFresh: true });
+        if (familyFeedItems.length > 5) familyFeedItems.pop();
+        renderFamilyFeed();
+
+        SoundFX.syncPing();
+
+        if (familyChassis) {
+          familyChassis.classList.remove('sync-glow-emerald', 'sync-glow-coral', 'sync-glow-amber', 'sync-glow-cobalt');
+          familyChassis.classList.add(`sync-glow-${tone}`);
+          clearTimeout(familyGlowTimer);
+          familyGlowTimer = setTimeout(() => {
+            familyChassis.classList.remove('sync-glow-emerald', 'sync-glow-coral', 'sync-glow-amber', 'sync-glow-cobalt');
+          }, 1500);
+        }
+
+        if (pushBanner && pushIcon && pushTitle && pushBody) {
+          pushIcon.textContent = icon;
+          pushTitle.textContent = tr(badgeKey);
+          pushBody.textContent = tr(textKey);
+          pushBanner.classList.remove('hidden');
+          clearTimeout(familyPushTimer);
+          familyPushTimer = setTimeout(() => pushBanner.classList.add('hidden'), 3200);
+        }
+
+        if (micro) {
+          micro.textContent = tr('syncBeamDone');
+          setTimeout(() => { micro.textContent = tr('syncBeamIdle'); }, 2400);
+        }
+      }, 360);
+    }
+
+    // =========================================================================
+    // 4. LANGUAGE SWITCHER
+    // =========================================================================
+    window.setLanguage = function (lang) {
+      currentLang = lang === 'en' ? 'en' : 'es';
+      try { localStorage.setItem('gsai_lang', currentLang); } catch (_) {}
+
+      document.documentElement.lang = currentLang;
+      document.title = tr('pageTitle');
+
+      document.querySelectorAll('.lang-switch').forEach((sw) => {
+        sw.dataset.lang = currentLang;
+        sw.querySelectorAll('.lang-btn').forEach((btn) => {
+          const active = btn.dataset.langBtn === currentLang;
+          btn.className = active ? 'lang-btn text-white' : 'lang-btn text-slatebody';
+        });
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.dataset.i18n;
+        if (I18N[currentLang][k] !== undefined && typeof I18N[currentLang][k] === 'string') {
+          el.textContent = I18N[currentLang][k];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+        el.placeholder = tr(el.dataset.i18nPlaceholder);
+      });
+
+      document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+        el.setAttribute('aria-label', tr(el.dataset.i18nAria));
+      });
+
+      const vReply = document.getElementById('phone-voice-reply');
+      if (vReply && lastVoiceReplyVisible) {
+        vReply.innerHTML = tr('voiceReply');
+      }
+
+      if (lastRoleSelected) {
+        const box = document.getElementById('role-demo-feedback');
+        if (box) box.innerHTML = lastRoleSelected === 'senior' ? tr('roleSeniorFeedback') : tr('roleFamilyFeedback');
+      }
+
+      updateSoundButtonUI();
+      applyGeofenceVisualText(geofenceAlertState);
+      renderFamilyFeed();
+
+      if (lastScamResultState) {
+        renderScamVerdict(lastScamResultState);
+      }
+
+      updatePricingCalculator();
+      syncAgentWelcomeLanguage();
+    };
+
+    // =========================================================================
+    // 5. THREE.JS SPATIAL 3D ENGINE (4 SCULPTURES + REACTIVE SHIELD PARTICLES)
+    // =========================================================================
+    let activeSceneIdx = 0;
+    let manualSceneOverride = false;
+    let manualOverrideTimer = null;
+    let exploreMode = false;
+    let geofenceAlertState = false;
+    let shieldAlertPulse = 0;
+
+    let threeState = null;
+
+    function initSpatial3D() {
+      const canvas = document.getElementById('webgl-stage');
+      const fallback = document.getElementById('fallback-2d-bg');
+      if (!canvas || typeof THREE === 'undefined') {
+        if (fallback) fallback.style.display = 'block';
+        return;
+      }
+
+      let renderer;
+      try {
+        renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+      } catch (_) {
+        if (fallback) fallback.style.display = 'block';
+        return;
+      }
+
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 100);
+      camera.position.set(0, 0.2, 8.6);
+
+      scene.add(new THREE.AmbientLight(0xffffff, 0.95));
+      const keyLight = new THREE.DirectionalLight(0xe0f2fe, 1.35);
+      keyLight.position.set(5, 7, 6);
+      scene.add(keyLight);
+      const rimLight = new THREE.DirectionalLight(0xc4b5fd, 0.9);
+      rimLight.position.set(-6, -3, 4);
+      scene.add(rimLight);
+      const fillLight = new THREE.PointLight(0x6ee7b7, 0.75, 25);
+      fillLight.position.set(0, -4, 4);
+      scene.add(fillLight);
+
+      const stageRoot = new THREE.Group();
+      scene.add(stageRoot);
+
+      // --- Sculpture 0: Iridescent Calm Orb (GLSL Shader) ---
+      const orbGroup = new THREE.Group();
+      const orbUniforms = {
+        uTime: { value: 0 },
+        uAlert: { value: 0 },
+      };
+      const orbMat = new THREE.ShaderMaterial({
+        uniforms: orbUniforms,
+        transparent: true,
+        vertexShader: `
+          uniform float uTime;
+          varying vec3 vNormal;
+          varying vec3 vViewPos;
+          void main() {
+            vec3 pos = position;
+            float wave = sin(pos.x * 2.2 + uTime * 1.1) * cos(pos.y * 2.2 - uTime * 0.9) * 0.08;
+            pos += normal * wave;
+            vec4 mvPosition = modelViewMatrix * vec4(pos, 1.0);
+            vNormal = normalize(normalMatrix * normal);
+            vViewPos = -mvPosition.xyz;
+            gl_Position = projectionMatrix * mvPosition;
+          }
+        `,
+        fragmentShader: `
+          uniform float uTime;
+          uniform float uAlert;
+          varying vec3 vNormal;
+          varying vec3 vViewPos;
+          void main() {
+            vec3 n = normalize(vNormal);
+            vec3 v = normalize(vViewPos);
+            float fresnel = pow(1.0 - max(dot(n, v), 0.0), 2.4);
+            vec3 c1 = vec3(0.65, 0.55, 0.98);
+            vec3 c2 = vec3(0.22, 0.74, 0.97);
+            vec3 c3 = vec3(0.43, 0.91, 0.72);
+            vec3 alertCol = vec3(0.96, 0.62, 0.16);
+            float t = 0.5 + 0.5 * sin(uTime * 0.7 + n.x * 2.5 + n.y * 2.0);
+            vec3 calmCol = mix(mix(c1, c2, t), c3, 0.5 + 0.5 * cos(uTime * 0.5 + n.z * 2.0));
+            vec3 base = mix(calmCol, alertCol, uAlert);
+            vec3 finalCol = mix(vec3(0.96, 0.98, 1.0), base, 0.55 + fresnel * 0.45);
+            gl_FragColor = vec4(finalCol, 0.88);
+          }
+        `,
+      });
+      const orbCore = new THREE.Mesh(new THREE.IcosahedronGeometry(1.55, 5), orbMat);
+      orbGroup.add(orbCore);
+
+      const haloRing = new THREE.Mesh(
+        new THREE.TorusGeometry(2.18, 0.045, 24, 120),
+        new THREE.MeshPhysicalMaterial({ color: 0x38bdf8, roughness: 0.15, metalness: 0.1, transparent: true, opacity: 0.7 })
+      );
+      haloRing.rotation.x = Math.PI * 0.38;
+      orbGroup.add(haloRing);
+
+      const haloRing2 = new THREE.Mesh(
+        new THREE.TorusGeometry(2.55, 0.025, 20, 100),
+        new THREE.MeshPhysicalMaterial({ color: 0xa78bfa, roughness: 0.2, metalness: 0.1, transparent: true, opacity: 0.5 })
+      );
+      haloRing2.rotation.y = Math.PI * 0.3;
+      haloRing2.rotation.x = -Math.PI * 0.25;
+      orbGroup.add(haloRing2);
+      stageRoot.add(orbGroup);
+
+      // --- Sculpture 1: Reactive 3D Anti-Scam Shield + Attack Particles ---
+      const shieldGroup = new THREE.Group();
+      const shieldShape = new THREE.Shape();
+      shieldShape.moveTo(0, 1.85);
+      shieldShape.bezierCurveTo(0.95, 1.65, 1.55, 1.35, 1.55, 0.65);
+      shieldShape.bezierCurveTo(1.55, -0.55, 0.75, -1.45, 0, -1.9);
+      shieldShape.bezierCurveTo(-0.75, -1.45, -1.55, -0.55, -1.55, 0.65);
+      shieldShape.bezierCurveTo(-1.55, 1.35, -0.95, 1.65, 0, 1.85);
+
+      const shieldGeo = new THREE.ExtrudeGeometry(shieldShape, {
+        depth: 0.32,
+        bevelEnabled: true,
+        bevelThickness: 0.16,
+        bevelSize: 0.12,
+        bevelSegments: 5,
+      });
+      shieldGeo.center();
+      const shieldMat = new THREE.MeshPhysicalMaterial({
+        color: 0x2563eb,
+        emissive: 0x0f172a,
+        emissiveIntensity: 0.08,
+        roughness: 0.16,
+        metalness: 0.15,
+        transparent: true,
+        opacity: 0.88,
+      });
+      const shieldMesh = new THREE.Mesh(shieldGeo, shieldMat);
+      shieldGroup.add(shieldMesh);
+
+      const shieldAura = new THREE.Mesh(
+        new THREE.TorusGeometry(2.35, 0.04, 18, 96),
+        new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.45 })
+      );
+      shieldGroup.add(shieldAura);
+
+      const shockwaveMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0, side: THREE.DoubleSide });
+      const shockwaveRing = new THREE.Mesh(new THREE.RingGeometry(1.4, 1.68, 48), shockwaveMat);
+      shockwaveRing.position.z = 0.4;
+      shieldGroup.add(shockwaveRing);
+
+      const shardGeo = new THREE.OctahedronGeometry(0.14, 0);
+      const shieldParticles = [];
+      for (let i = 0; i < 24; i++) {
+        const pMat = new THREE.MeshPhysicalMaterial({
+          color: 0xef5a60,
+          emissive: 0xef5a60,
+          emissiveIntensity: 0.35,
+          roughness: 0.25,
+          transparent: true,
+          opacity: 0,
+        });
+        const mesh = new THREE.Mesh(shardGeo, pMat);
+        mesh.visible = false;
+        shieldGroup.add(mesh);
+        shieldParticles.push({
+          mesh,
+          mat: pMat,
+          vel: new THREE.Vector3(),
+          state: 'idle',
+          life: 0,
+        });
+      }
+      stageRoot.add(shieldGroup);
+
+      // --- Sculpture 2: Safe Zone GPS 3D Diorama ---
+      const geoGroup = new THREE.Group();
+      const baseDisc = new THREE.Mesh(
+        new THREE.CylinderGeometry(2.35, 2.5, 0.18, 64),
+        new THREE.MeshPhysicalMaterial({ color: 0xe2e8f0, roughness: 0.35, metalness: 0.05, transparent: true, opacity: 0.85 })
+      );
+      baseDisc.position.y = -0.8;
+      geoGroup.add(baseDisc);
+
+      const safeRingMat = new THREE.MeshBasicMaterial({ color: 0x0f9d68, transparent: true, opacity: 0.55, side: THREE.DoubleSide });
+      const safeRing = new THREE.Mesh(new THREE.RingGeometry(1.45, 1.68, 64), safeRingMat);
+      safeRing.rotation.x = -Math.PI / 2;
+      safeRing.position.y = -0.68;
+      geoGroup.add(safeRing);
+
+      const safePulseMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.35, side: THREE.DoubleSide });
+      const safePulseRing = new THREE.Mesh(new THREE.RingGeometry(1.72, 1.85, 64), safePulseMat);
+      safePulseRing.rotation.x = -Math.PI / 2;
+      safePulseRing.position.y = -0.67;
+      geoGroup.add(safePulseRing);
+
+      const homeBase = new THREE.Mesh(
+        new THREE.BoxGeometry(0.72, 0.6, 0.72),
+        new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.25 })
+      );
+      homeBase.position.y = -0.38;
+      geoGroup.add(homeBase);
+
+      const homeRoof = new THREE.Mesh(
+        new THREE.ConeGeometry(0.62, 0.48, 4),
+        new THREE.MeshPhysicalMaterial({ color: 0x2563eb, roughness: 0.2 })
+      );
+      homeRoof.position.y = 0.14;
+      homeRoof.rotation.y = Math.PI / 4;
+      geoGroup.add(homeRoof);
+
+      const pinMat = new THREE.MeshPhysicalMaterial({ color: 0x0f9d68, roughness: 0.2, metalness: 0.1 });
+      const seniorPin = new THREE.Mesh(new THREE.SphereGeometry(0.24, 24, 24), pinMat);
+      seniorPin.position.set(0.45, 0.1, 0.35);
+      geoGroup.add(seniorPin);
+
+      geoGroup.rotation.x = 0.26;
+      stageRoot.add(geoGroup);
+
+      // --- Sculpture 3: Dual Connection (1 Senior Core + 5 Family Nodes) ---
+      const dualGroup = new THREE.Group();
+      const coreNode = new THREE.Mesh(
+        new THREE.SphereGeometry(0.75, 36, 36),
+        new THREE.MeshPhysicalMaterial({ color: 0x0f9d68, roughness: 0.18, metalness: 0.1, transparent: true, opacity: 0.9 })
+      );
+      dualGroup.add(coreNode);
+
+      const lineMat = new THREE.LineBasicMaterial({ color: 0x2563eb, transparent: true, opacity: 0.35 });
+      for (let i = 0; i < 5; i++) {
+        const angle = (i / 5) * Math.PI * 2;
+        const radius = 2.2;
+        const nx = Math.cos(angle) * radius;
+        const ny = Math.sin(angle * 1.5) * 0.65;
+        const nz = Math.sin(angle) * radius;
+
+        const node = new THREE.Mesh(
+          new THREE.SphereGeometry(0.28, 24, 24),
+          new THREE.MeshPhysicalMaterial({
+            color: i % 2 === 0 ? 0x2563eb : 0x38bdf8,
+            roughness: 0.2,
+            metalness: 0.1,
+            transparent: true,
+            opacity: 0.92,
+          })
+        );
+        node.position.set(nx, ny, nz);
+        dualGroup.add(node);
+
+        const lineGeo = new THREE.BufferGeometry().setFromPoints([
+          new THREE.Vector3(0, 0, 0),
+          new THREE.Vector3(nx, ny, nz),
+        ]);
+        dualGroup.add(new THREE.Line(lineGeo, lineMat));
+      }
+      stageRoot.add(dualGroup);
+
+      const sculptures = [orbGroup, shieldGroup, geoGroup, dualGroup];
+      sculptures.forEach((g, idx) => {
+        g.scale.setScalar(idx === 0 ? 1 : 0.001);
+        g.visible = idx === 0;
+      });
+
+      let pointerX = 0;
+      let pointerY = 0;
+      let dragging = false;
+      let prevX = 0;
+      let prevY = 0;
+      let orbitRotY = 0;
+      let orbitRotX = 0;
+      let shockwaveProgress = 1;
+
+      window.addEventListener('mousemove', (e) => {
+        pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
+        pointerY = (e.clientY / window.innerHeight - 0.5) * 2;
+      });
+
+      canvas.addEventListener('pointerdown', (e) => {
+        if (!exploreMode) return;
+        dragging = true;
+        prevX = e.clientX;
+        prevY = e.clientY;
+        canvas.setPointerCapture?.(e.pointerId);
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!exploreMode || !dragging) return;
+        orbitRotY += (e.clientX - prevX) * 0.008;
+        orbitRotX = Math.max(-0.9, Math.min(0.9, orbitRotX + (e.clientY - prevY) * 0.006));
+        prevX = e.clientX;
+        prevY = e.clientY;
+      });
+      const endDrag = () => { dragging = false; };
+      canvas.addEventListener('pointerup', endDrag);
+      canvas.addEventListener('pointercancel', endDrag);
+
+      window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      function spawnShieldImpact(level) {
+        const isThreat = level === 'high' || level === 'sus';
+        const shardHex = level === 'high' ? 0xef5a60 : level === 'sus' ? 0xf59e0b : 0x0f9d68;
+        shockwaveMat.color.setHex(isThreat ? 0x38bdf8 : 0x6ee7b7);
+        shockwaveProgress = 0;
+
+        shieldParticles.forEach((p, idx) => {
+          const angle = (idx / shieldParticles.length) * Math.PI * 2 + (Math.random() - 0.5) * 0.35;
+          const dist = 4.2 + Math.random() * 1.4;
+          p.mesh.position.set(
+            Math.cos(angle) * dist,
+            Math.sin(angle) * dist * 0.78,
+            isThreat ? 1.5 + Math.random() * 1.4 : -1.2 + Math.random() * 2.4
+          );
+          p.mesh.scale.setScalar(isThreat ? 0.9 + Math.random() * 0.6 : 0.65);
+          p.mat.color.setHex(shardHex);
+          p.mat.emissive.setHex(shardHex);
+          p.mat.opacity = 0.95;
+          p.mesh.visible = true;
+          p.life = 1.0;
+
+          if (isThreat) {
+            p.state = 'incoming';
+            const dir = new THREE.Vector3(-p.mesh.position.x, -p.mesh.position.y, 0.3 - p.mesh.position.z).normalize();
+            p.vel.copy(dir.multiplyScalar(7.5 + Math.random() * 2.5));
+          } else {
+            p.state = 'pass';
+            p.vel.set(-p.mesh.position.x * 0.85, -p.mesh.position.y * 0.85 + 0.5, 0.6);
+          }
+        });
+      }
+
+      threeState = {
+        sculptures,
+        orbUniforms,
+        shieldMat,
+        safeRingMat,
+        safePulseMat,
+        safePulseRing,
+        pinMat,
+        seniorPin,
+        haloRing,
+        haloRing2,
+        shieldAura,
+        dualGroup,
+        stageRoot,
+        spawnShieldImpact,
+      };
+
+      const clock = new THREE.Clock();
+      function animate() {
+        requestAnimationFrame(animate);
+        const dt = Math.min(clock.getDelta(), 0.05);
+        const t = clock.getElapsedTime();
+
+        orbUniforms.uTime.value = t;
+        orbUniforms.uAlert.value += ((geofenceAlertState ? 1 : 0) - orbUniforms.uAlert.value) * Math.min(1, dt * 4);
+
+        sculptures.forEach((g, idx) => {
+          const targetScale = idx === activeSceneIdx ? 1 : 0.001;
+          const next = g.scale.x + (targetScale - g.scale.x) * Math.min(1, dt * 6);
+          g.scale.setScalar(next);
+          g.visible = next > 0.02;
+        });
+
+        const targetPosX = (!exploreMode && window.innerWidth >= 1024 && activeSceneIdx === 0) ? 2.15 : 0;
+        stageRoot.position.x += (targetPosX - stageRoot.position.x) * Math.min(1, dt * 4);
+
+        if (exploreMode) {
+          stageRoot.rotation.y += (orbitRotY - stageRoot.rotation.y) * Math.min(1, dt * 8);
+          stageRoot.rotation.x += (orbitRotX - stageRoot.rotation.x) * Math.min(1, dt * 8);
+        } else {
+          stageRoot.rotation.y += (pointerX * 0.25 - stageRoot.rotation.y) * Math.min(1, dt * 3);
+          stageRoot.rotation.x += (pointerY * 0.15 - stageRoot.rotation.x) * Math.min(1, dt * 3);
+        }
+
+        haloRing.rotation.z = t * 0.35;
+        haloRing2.rotation.z = -t * 0.25;
+        shieldGroup.rotation.y = Math.sin(t * 0.7) * 0.3;
+        shieldAura.rotation.z = t * 0.5;
+
+        if (shieldAlertPulse > 0) {
+          shieldAlertPulse = Math.max(0, shieldAlertPulse - dt * 0.85);
+          shieldMat.emissiveIntensity = 0.08 + shieldAlertPulse * 0.65;
+        }
+
+        if (shockwaveProgress < 1) {
+          shockwaveProgress = Math.min(1, shockwaveProgress + dt * 1.45);
+          shockwaveRing.scale.setScalar(0.7 + shockwaveProgress * 2.1);
+          shockwaveMat.opacity = (1 - shockwaveProgress) * 0.65;
+        } else {
+          shockwaveMat.opacity = 0;
+        }
+
+        shieldParticles.forEach((p) => {
+          if (p.state === 'idle') return;
+          p.mesh.position.addScaledVector(p.vel, dt);
+          p.mesh.rotation.x += dt * 4;
+          p.mesh.rotation.y += dt * 3;
+
+          if (p.state === 'incoming') {
+            const d = p.mesh.position.length();
+            if (d < 1.55) {
+              p.state = 'shattered';
+              const out = p.mesh.position.clone().normalize();
+              out.x += (Math.random() - 0.5) * 0.9;
+              out.y += (Math.random() - 0.5) * 0.9;
+              out.z += 0.6;
+              p.vel.copy(out.normalize().multiplyScalar(4.2 + Math.random() * 2.2));
+              p.mat.color.setHex(0x38bdf8);
+              p.mat.emissive.setHex(0x6ee7b7);
+              p.life = 0.85;
+            }
+          } else if (p.state === 'shattered' || p.state === 'pass') {
+            p.life -= dt * 1.1;
+            p.mat.opacity = Math.max(0, p.life);
+            p.mesh.scale.setScalar(Math.max(0.05, p.life * 0.75));
+            if (p.life <= 0) {
+              p.state = 'idle';
+              p.mesh.visible = false;
+            }
+          }
+        });
+
+        const targetPinX = geofenceAlertState ? 2.05 : 0.45;
+        const targetPinZ = geofenceAlertState ? 1.25 : 0.35;
+        seniorPin.position.x += (targetPinX - seniorPin.position.x) * Math.min(1, dt * 4);
+        seniorPin.position.z += (targetPinZ - seniorPin.position.z) * Math.min(1, dt * 4);
+        seniorPin.position.y = 0.1 + Math.sin(t * 2.5) * 0.08;
+        const pulseScale = 1 + (Math.sin(t * 2.2) * 0.5 + 0.5) * 0.14;
+        safePulseRing.scale.setScalar(pulseScale);
+
+        dualGroup.rotation.y = t * 0.28;
+
+        renderer.render(scene, camera);
+      }
+      animate();
+    }
+
+    function setActiveScene(idx) {
+      activeSceneIdx = Math.max(0, Math.min(3, idx));
+      document.querySelectorAll('.dock-btn').forEach((btn) => {
+        const isCurrent = Number(btn.dataset.scene) === activeSceneIdx;
+        btn.className = isCurrent
+          ? 'dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all bg-ink text-white'
+          : 'dock-btn whitespace-nowrap px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition-all text-slatebody hover:text-ink';
+      });
+    }
+
+    window.setManualScene = function (idx) {
+      manualSceneOverride = true;
+      setActiveScene(idx);
+      clearTimeout(manualOverrideTimer);
+      manualOverrideTimer = setTimeout(() => { manualSceneOverride = false; }, 5000);
+    };
+
+    window.toggleExplore3D = function (enable) {
+      exploreMode = Boolean(enable);
+      document.body.classList.toggle('explore-3d-active', exploreMode);
+      const canvas = document.getElementById('webgl-stage');
+      const exitBar = document.getElementById('explore-exit-bar');
+      const dock = document.getElementById('spatial-dock');
+      if (canvas) canvas.classList.toggle('interactive-3d', exploreMode);
+      if (exitBar) {
+        exitBar.classList.toggle('hidden', !exploreMode);
+        exitBar.classList.toggle('flex', exploreMode);
+      }
+      if (exploreMode && dock) {
+        dock.classList.remove('dock-hidden');
+      }
+    };
+
+    // =========================================================================
+    // 6. INTERACTIVE TWIN PHONE ACTIONS (VOICE, CHECK-IN, SOS, NOTIFY)
+    // =========================================================================
+    let phoneToastTimer = null;
+
+    window.showPhoneToast = function (msg) {
+      const toast = document.getElementById('phone-toast');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(phoneToastTimer);
+      phoneToastTimer = setTimeout(() => toast.classList.add('hidden'), 2800);
+    };
+
+    window.switchPhoneScreen = function (name) {
+      const screens = ['home', 'welcome', 'scam'];
+      screens.forEach((s) => {
+        const panel = document.getElementById(`screen-${s}`);
+        const tab = document.getElementById(`phone-tab-${s}`);
+        const active = s === name;
+        if (panel) panel.classList.toggle('hidden', !active);
+        if (tab) {
+          tab.className = active
+            ? 'px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all'
+            : 'px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all';
+        }
+      });
+    };
+
+    window.triggerPhoneVoice = function () {
+      const btn = document.getElementById('phone-voice-btn');
+      const title = document.getElementById('phone-voice-title');
+      const sub = document.getElementById('phone-voice-sub');
+      const reply = document.getElementById('phone-voice-reply');
+      if (!btn || !title || !sub || !reply) return;
+
+      SoundFX.voiceStart();
+      btn.classList.add('listening');
+      title.textContent = tr('voiceListeningTitle');
+      sub.textContent = tr('voiceListeningSub');
+
+      setTimeout(() => {
+        reply.innerHTML = tr('voiceReply');
+        reply.classList.remove('hidden');
+        lastVoiceReplyVisible = true;
+        title.textContent = tr('voiceSpeakingTitle');
+        sub.textContent = tr('voiceSpeakingSub');
+
+        speakBilingual(tr('voiceSpokenText'), () => {
+          btn.classList.remove('listening');
+          title.textContent = tr('voiceBtnTitle');
+          sub.textContent = tr('voiceBtnSub');
+        });
+      }, 950);
+    };
+
+    window.triggerDailyCheckin = function () {
+      SoundFX.checkin();
+      const label = document.getElementById('checkin-label');
+      if (label) label.textContent = tr('checkinSentLabel');
+      showPhoneToast(tr('checkinToast'));
+      syncEventToMaria('famLiveCheckinBadge', 'famLiveCheckinText', 'emerald', '♥');
+      setTimeout(() => {
+        if (label) label.textContent = tr('checkinBtnLabel');
+      }, 3200);
+    };
+
+    window.triggerNotifyFamily = function () {
+      showPhoneToast(tr('toastNotifyFamily'));
+      syncEventToMaria('famLiveNotifyBadge', 'famLiveNotifyText', 'cobalt', '👋');
+    };
+
+    window.triggerCall911 = function () {
+      showPhoneToast(tr('toast911'));
+      syncEventToMaria('famLive911Badge', 'famLive911Text', 'amber', '📞');
+    };
+
+    window.triggerReportSos = function () {
+      SoundFX.sosAlert();
+      showPhoneToast(tr('toastReportSos'));
+      syncEventToMaria('famLiveSosBadge', 'famLiveSosText', 'coral', '🚨');
+    };
+
+    window.selectRoleDemo = function (role) {
+      lastRoleSelected = role;
+      const box = document.getElementById('role-demo-feedback');
+      if (!box) return;
+      box.innerHTML = role === 'senior' ? tr('roleSeniorFeedback') : tr('roleFamilyFeedback');
+      box.classList.remove('hidden');
+    };
+
+    function initPhoneInteractions() {
+      const stage = document.getElementById('phone-stage');
+      const chassis = document.getElementById('phone-chassis');
+      if (stage && chassis) {
+        stage.addEventListener('mousemove', (e) => {
+          const r = stage.getBoundingClientRect();
+          const dx = (e.clientX - r.left) / r.width - 0.5;
+          const dy = (e.clientY - r.top) / r.height - 0.5;
+          chassis.style.transform = `rotateY(${dx * 10}deg) rotateX(${-dy * 8}deg)`;
+        });
+        stage.addEventListener('mouseleave', () => {
+          chassis.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        });
+      }
+
+      const sosBtn = document.getElementById('phone-sos-btn');
+      const sosFill = document.getElementById('phone-sos-fill');
+      const sosText = document.getElementById('phone-sos-text');
+      if (!sosBtn || !sosFill || !sosText) return;
+
+      let holdStart = 0;
+      let holdFrame = null;
+      let triggered = false;
+      let lastTickStep = -1;
+      const HOLD_MS = 2000;
+
+      const cancelHold = () => {
+        if (holdFrame) cancelAnimationFrame(holdFrame);
+        holdFrame = null;
+        if (!triggered && holdStart > 0 && Date.now() - holdStart < HOLD_MS) {
+          showPhoneToast(tr('toastHold2s'));
+        }
+        holdStart = 0;
+        lastTickStep = -1;
+        sosFill.style.width = '0%';
+        sosText.textContent = tr('barSos');
+      };
+
+      const startHold = (e) => {
+        e.preventDefault();
+        triggered = false;
+        holdStart = Date.now();
+        lastTickStep = -1;
+        sosText.textContent = tr('barSosHolding');
+
+        const step = () => {
+          const elapsed = Date.now() - holdStart;
+          const pct = Math.min(100, (elapsed / HOLD_MS) * 100);
+          sosFill.style.width = `${pct}%`;
+
+          const tickStep = Math.floor(pct / 25);
+          if (tickStep > lastTickStep && pct < 100) {
+            lastTickStep = tickStep;
+            SoundFX.sosTick(pct);
+          }
+
+          if (elapsed >= HOLD_MS) {
+            triggered = true;
+            sosText.textContent = tr('barSosDone');
+            SoundFX.sosAlert();
+            syncEventToMaria('famLiveSosBadge', 'famLiveSosText', 'coral', '🚨');
+            openSosModal();
+            setTimeout(() => {
+              sosFill.style.width = '0%';
+              sosText.textContent = tr('barSos');
+            }, 900);
+            holdStart = 0;
+            holdFrame = null;
+            return;
+          }
+          holdFrame = requestAnimationFrame(step);
+        };
+        holdFrame = requestAnimationFrame(step);
+      };
+
+      sosBtn.addEventListener('pointerdown', startHold);
+      sosBtn.addEventListener('pointerup', cancelHold);
+      sosBtn.addEventListener('pointerleave', cancelHold);
+      sosBtn.addEventListener('pointercancel', cancelHold);
+    }
+
+    // =========================================================================
+    // 7. ANTI-SCAM LAB & SAFE ZONE SIMULATION
+    // =========================================================================
+    window.focusScamLab = function () {
+      setManualScene(1);
+      setTimeout(() => document.getElementById('scam-lab-input')?.focus(), 350);
+    };
+
+    window.fillScamPreset = function (type) {
+      const input = document.getElementById('scam-lab-input');
+      if (!input) return;
+      const map = { otp: 'presetTextOtp', link: 'presetTextLink', family: 'presetTextFamily' };
+      input.value = tr(map[type] || 'presetTextOtp');
+      runScamLabAnalysis();
+    };
+
+    function renderScamVerdict(level) {
+      const box = document.getElementById('scam-lab-verdict');
+      if (!box) return;
+      const styles = {
+        high: {
+          pill: 'bg-coral/15 text-coral',
+          badge: tr('verdictHighBadge'),
+          sub: tr('verdictHighSub'),
+          reason: tr('verdictHighReason'),
+          action: tr('verdictHighAction'),
+        },
+        sus: {
+          pill: 'bg-amber-500/15 text-amber-700',
+          badge: tr('verdictSusBadge'),
+          sub: tr('verdictSusSub'),
+          reason: tr('verdictSusReason'),
+          action: tr('verdictSusAction'),
+        },
+        safe: {
+          pill: 'bg-emeraldcalm/15 text-emeraldcalm',
+          badge: tr('verdictSafeBadge'),
+          sub: tr('verdictSafeSub'),
+          reason: tr('verdictSafeReason'),
+          action: tr('verdictSafeAction'),
+        },
+      };
+      const cfg = styles[level] || styles.safe;
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold ${cfg.pill}">${cfg.badge}</span>
+          <span class="text-[11px] font-semibold text-slatebody">${cfg.sub}</span>
+        </div>
+        <p class="mt-2 text-xs text-ink leading-relaxed">${cfg.reason}</p>
+        <p class="mt-1.5 text-xs font-bold text-ink">${cfg.action}</p>
+      `;
+      box.classList.remove('hidden');
+    }
+
+    window.runScamLabAnalysis = function () {
+      const input = document.getElementById('scam-lab-input');
+      const text = (input?.value || '').trim().toLowerCase();
+      if (!text) return;
+
+      setManualScene(1);
+      const highRx = /(otp|código|codigo|suspendid|bit\.ly|tinyurl|urgente|urgent|suspended|pin|clave|password|tarifa|fee)/i;
+      const susRx = /(banco|bank|http|www\.|enlace|link|verificar|verify|cuenta|account|premio|prize)/i;
+
+      let level = 'safe';
+      if (highRx.test(text)) level = 'high';
+      else if (susRx.test(text)) level = 'sus';
+
+      lastScamResultState = level;
+      renderScamVerdict(level);
+
+      if (threeState && threeState.shieldMat) {
+        const colorHex = level === 'high' ? 0xef5a60 : level === 'sus' ? 0xf59e0b : 0x0f9d68;
+        threeState.shieldMat.color.setHex(colorHex);
+        shieldAlertPulse = 1;
+        threeState.spawnShieldImpact(level);
+      }
+
+      if (level === 'high') {
+        SoundFX.shieldBlock();
+        syncEventToMaria('famLiveScamHighBadge', 'famLiveScamHighText', 'coral', '🛡️');
+      } else if (level === 'sus') {
+        SoundFX.shieldBlock();
+        syncEventToMaria('famLiveScamSusBadge', 'famLiveScamSusText', 'amber', '⚠');
+      } else {
+        SoundFX.shieldSafe();
+      }
+    };
+
+    function applyGeofenceVisualText(isAlert) {
+      const btnSafe = document.getElementById('geo-btn-safe');
+      const btnAlert = document.getElementById('geo-btn-alert');
+      const card = document.getElementById('geo-caregiver-alert');
+      const badge = document.getElementById('geo-alert-badge');
+      const text = document.getElementById('geo-alert-text');
+
+      if (btnSafe && btnAlert) {
+        btnSafe.className = !isAlert
+          ? 'py-3 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left'
+          : 'py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left';
+        btnAlert.className = isAlert
+          ? 'py-3 px-4 rounded-xl bg-amber-500 text-white font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left'
+          : 'py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left';
+      }
+
+      if (card && badge && text) {
+        card.className = isAlert
+          ? 'mt-5 p-4 rounded-2xl bg-amber-500/12 border border-amber-500/35 transition-all'
+          : 'mt-5 p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all';
+        badge.className = isAlert
+          ? 'text-[11px] font-extrabold text-amber-700'
+          : 'text-[11px] font-extrabold text-emeraldcalm';
+        badge.textContent = isAlert ? tr('geoAlertBadge') : tr('geoSafeBadge');
+        text.textContent = isAlert ? tr('geoAlertText') : tr('geoSafeText');
+      }
+
+      const orbWrap = document.getElementById('phone-orb-wrap');
+      const orbDot = document.getElementById('phone-orb-dot');
+      const orbTitle = document.getElementById('phone-orb-title');
+      const orbSub1 = document.getElementById('phone-orb-sub1');
+      const orbSub2 = document.getElementById('phone-orb-sub2');
+      if (orbWrap) orbWrap.classList.toggle('alert-mode', isAlert);
+      if (orbDot) orbDot.className = isAlert ? 'w-2.5 h-2.5 rounded-full bg-amber-500' : 'w-2.5 h-2.5 rounded-full bg-emeraldcalm';
+      if (orbTitle) orbTitle.innerHTML = isAlert ? tr('orbAlertTitle') : tr('orbCalmTitle');
+      if (orbSub1) orbSub1.textContent = isAlert ? tr('orbAlertSub1') : tr('orbCalmSub1');
+      if (orbSub2) orbSub2.textContent = isAlert ? tr('orbAlertSub2') : tr('orbCalmSub2');
+
+      const mapCircle = document.getElementById('mini-map-circle');
+      const mapDot = document.getElementById('mini-map-dot');
+      const mapBadge = document.getElementById('mini-map-badge');
+      if (mapCircle) {
+        mapCircle.className = isAlert
+          ? 'w-11 h-11 rounded-full bg-amber-500/20 border border-amber-500/60 flex items-center justify-center transition-colors'
+          : 'w-11 h-11 rounded-full bg-cobalt/15 border border-cobalt/50 flex items-center justify-center transition-colors';
+      }
+      if (mapDot) {
+        mapDot.className = isAlert
+          ? 'w-2.5 h-2.5 rounded-full bg-amber-500 border-2 border-white shadow transition-colors'
+          : 'w-2.5 h-2.5 rounded-full bg-cobalt border-2 border-white shadow transition-colors';
+      }
+      if (mapBadge) {
+        mapBadge.className = isAlert
+          ? 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-amber-700 transition-colors'
+          : 'absolute bottom-1 left-1.5 px-1.5 py-0.5 rounded-md bg-white/95 text-[8.5px] font-bold text-cobalt transition-colors';
+        mapBadge.textContent = isAlert ? tr('miniMapOut') : tr('miniMapHome');
+      }
+
+      const famCard = document.getElementById('family-status-card');
+      const famAvatar = document.getElementById('family-avatar-ring');
+      const famStatusSub = document.getElementById('family-status-sub');
+      const famZoneVal = document.getElementById('family-zone-val');
+      if (famCard) {
+        famCard.className = isAlert
+          ? 'p-3.5 rounded-3xl bg-white shadow-sm border border-amber-500/45 space-y-2.5 transition-all'
+          : 'p-3.5 rounded-3xl bg-white shadow-sm border border-emeraldcalm/25 space-y-2.5 transition-all';
+      }
+      if (famAvatar) {
+        famAvatar.className = isAlert
+          ? 'w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center font-extrabold text-sm'
+          : 'w-10 h-10 rounded-2xl bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center font-extrabold text-sm';
+      }
+      if (famStatusSub) {
+        famStatusSub.className = isAlert ? 'text-[10px] font-bold text-amber-700' : 'text-[10px] font-bold text-emeraldcalm';
+        famStatusSub.textContent = isAlert ? tr('famStatusAlert') : tr('famStatusCalm');
+      }
+      if (famZoneVal) {
+        famZoneVal.className = isAlert ? 'text-[10.5px] font-extrabold text-amber-700 mt-0.5' : 'text-[10.5px] font-extrabold text-ink mt-0.5';
+        famZoneVal.textContent = isAlert ? tr('famStatZoneOut') : tr('famStatZoneSafe');
+      }
+
+      if (threeState) {
+        const ringCol = isAlert ? 0xf59e0b : 0x0f9d68;
+        threeState.safeRingMat.color.setHex(ringCol);
+        threeState.pinMat.color.setHex(ringCol);
+      }
+    }
+
+    window.setGeofenceSimulation = function (isAlert) {
+      geofenceAlertState = Boolean(isAlert);
+      setManualScene(2);
+      applyGeofenceVisualText(geofenceAlertState);
+      if (geofenceAlertState) {
+        SoundFX.shieldBlock();
+        syncEventToMaria('famLiveGeoOutBadge', 'famLiveGeoOutText', 'amber', '⚠');
+      } else {
+        SoundFX.shieldSafe();
+        syncEventToMaria('famLiveGeoInBadge', 'famLiveGeoInText', 'emerald', '✓');
+      }
+    };
+
+    // =========================================================================
+    // 8. INTERACTIVE PRICING CALCULATOR (1 TO 5 SENIORS) + WHATSAPP SHARE
+    // =========================================================================
+    let seniorCount = 1;
+    const PRICE_PER_SENIOR = 2.99;
+
+    function updatePricingCalculator() {
+      const countEl = document.getElementById('calc-count');
+      const sliderEl = document.getElementById('calc-slider');
+      const scenarioEl = document.getElementById('calc-scenario');
+      const totalEl = document.getElementById('calc-total');
+      const annualEl = document.getElementById('calc-annual');
+      const familyEl = document.getElementById('calc-family');
+
+      const monthly = (seniorCount * PRICE_PER_SENIOR).toFixed(2);
+      const annual = (seniorCount * PRICE_PER_SENIOR * 12).toFixed(2);
+      const maxFamily = seniorCount * 5;
+
+      if (countEl) countEl.textContent = String(seniorCount);
+      if (sliderEl) sliderEl.value = String(seniorCount);
+      if (scenarioEl) scenarioEl.textContent = I18N[currentLang].calcScenario(seniorCount);
+      if (totalEl) totalEl.innerHTML = `$${monthly}<span class="text-sm font-bold text-slatebody">${tr('unitMo')}</span>`;
+      if (annualEl) annualEl.innerHTML = `$${annual}<span class="text-sm font-bold text-slatebody">${tr('unitYr')}</span>`;
+      if (familyEl) familyEl.textContent = I18N[currentLang].calcFamilyFmt(maxFamily);
+    }
+
+    window.setSeniorCount = function (val) {
+      seniorCount = Math.max(1, Math.min(5, Number(val) || 1));
+      updatePricingCalculator();
+    };
+
+    window.changeSeniorCount = function (delta) {
+      setSeniorCount(seniorCount + delta);
+    };
+
+    window.incrementCalculatorTo = function (target) {
+      setSeniorCount(target);
+      document.getElementById('calculadora-precios')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+
+    window.sharePlanWhatsApp = function () {
+      const monthly = (seniorCount * PRICE_PER_SENIOR).toFixed(2);
+      const maxFamily = seniorCount * 5;
+      const msg = I18N[currentLang].calcShareWaMsg(seniorCount, monthly, maxFamily);
+      SoundFX.syncPing();
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    };
+
+    // =========================================================================
+    // 9. MODALS, WAITLIST SUBMISSION, SUPPORT AGENT CHAT (ELENA) & OBSERVERS
+    // =========================================================================
+    let agentChatOpen = false;
+
+    function syncAgentWelcomeLanguage() {
+      const feed = document.getElementById('agent-messages');
+      if (!feed) return;
+      const welcomeEl = feed.querySelector('[data-agent-welcome="true"]');
+      if (welcomeEl) {
+        welcomeEl.textContent = tr('agentWelcome');
+      } else if (feed.children.length === 0) {
+        appendAgentMessage(tr('agentWelcome'), 'bot', true);
+      }
+    }
+
+    function appendAgentMessage(text, sender, isWelcome = false) {
+      const feed = document.getElementById('agent-messages');
+      if (!feed) return;
+      const wrap = document.createElement('div');
+      wrap.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+      const bubble = document.createElement('div');
+      bubble.className = sender === 'user'
+        ? 'max-w-[85%] px-3.5 py-2.5 rounded-2xl rounded-br-sm bg-cobalt text-white font-medium shadow-sm'
+        : 'max-w-[88%] px-3.5 py-2.5 rounded-2xl rounded-bl-sm bg-white text-ink border border-black/5 shadow-sm';
+      if (isWelcome) bubble.dataset.agentWelcome = 'true';
+      bubble.textContent = text;
+      wrap.appendChild(bubble);
+      feed.appendChild(wrap);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    window.toggleAgentChat = function (forceState) {
+      agentChatOpen = typeof forceState === 'boolean' ? forceState : !agentChatOpen;
+      const panel = document.getElementById('agent-chat-panel');
+      const tooltip = document.getElementById('agent-tooltip');
+      panel.classList.toggle('hidden', !agentChatOpen);
+      panel.classList.toggle('flex', agentChatOpen);
+      if (agentChatOpen && tooltip) tooltip.classList.add('hidden');
+      if (agentChatOpen) {
+        syncAgentWelcomeLanguage();
+        setTimeout(() => document.getElementById('agent-input')?.focus(), 120);
+      }
+    };
+
+    window.dismissAgentTooltip = function () {
+      const tooltip = document.getElementById('agent-tooltip');
+      if (tooltip) tooltip.classList.add('hidden');
+    };
+
+    window.askAgentQuick = function (topic) {
+      const qMap = { how: 'agentChip1', family: 'agentChip2', price: 'agentChip3', download: 'agentChip4' };
+      const aMap = { how: 'agentReplyHow', family: 'agentReplyFamily', price: 'agentReplyPrice', download: 'agentReplyDownload' };
+      appendAgentMessage(tr(qMap[topic]), 'user');
+      setTimeout(() => {
+        appendAgentMessage(tr(aMap[topic]), 'bot');
+        SoundFX.syncPing();
+      }, 260);
+    };
+
+    window.handleAgentSubmit = function (e) {
+      e.preventDefault();
+      const input = document.getElementById('agent-input');
+      const text = (input.value || '').trim();
+      if (!text) return;
+      appendAgentMessage(text, 'user');
+      input.value = '';
+
+      const lower = text.toLowerCase();
+      let replyKey = 'agentReplyFallback';
+      if (/(reloj|smartwatch|watch|pulsera|muñeca|wrist)/.test(lower)) {
+        replyKey = 'agentReplyWatch';
+      } else if (/(precio|cuesta|costo|cuánto|cuanto|plan|price|cost|much|2\.99)/.test(lower)) {
+        replyKey = 'agentReplyPrice';
+      } else if (/(familiar|cuidador|gratis|incluye|family|caregiver|free|5)/.test(lower)) {
+        replyKey = 'agentReplyFamily';
+      } else if (/(descarg|apk|beta|android|download|install|instalar)/.test(lower)) {
+        replyKey = 'agentReplyDownload';
+      } else if (/(funciona|escudo|estafa|gps|sos|zona|work|shield|scam|safe)/.test(lower)) {
+        replyKey = 'agentReplyHow';
+      }
+      setTimeout(() => {
+        appendAgentMessage(tr(replyKey), 'bot');
+        SoundFX.syncPing();
+      }, 320);
+    };
+
+    window.openSosModal = function () {
+      const m = document.getElementById('sos-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    };
+    window.closeSosModal = function () {
+      const m = document.getElementById('sos-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    };
+    window.openAccessModal = function () {
+      document.getElementById('modal-form-step').classList.remove('hidden');
+      document.getElementById('modal-done-step').classList.add('hidden');
+      document.getElementById('waitlist-error')?.classList.add('hidden');
+      const m = document.getElementById('access-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    };
+    window.closeAccessModal = function () {
+      const m = document.getElementById('access-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+    };
+
+    window.submitWaitlist = async function (e) {
+      e.preventDefault();
+      const nameInput = document.getElementById('waitlist-name');
+      const emailInput = document.getElementById('waitlist-email');
+      const submitBtn = document.getElementById('waitlist-submit-btn');
+      const errorEl = document.getElementById('waitlist-error');
+      const mailtoEl = document.getElementById('waitlist-mailto-fallback');
+
+      const name = (nameInput?.value || '').trim();
+      const email = (emailInput?.value || '').trim();
+      if (!email) return;
+
+      const payload = {
+        name: name || 'Sin nombre',
+        email,
+        seniors: seniorCount,
+        estimatedMonthly: `$${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo`,
+        language: currentLang,
+        source: 'guardianseniorai.com',
+      };
+
+      errorEl?.classList.add('hidden');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = tr('betaSending');
+      }
+
+      let sentToEndpoint = false;
+      if (WAITLIST_ENDPOINT) {
+        try {
+          const res = await fetch(WAITLIST_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          sentToEndpoint = true;
+        } catch (_) {
+          if (errorEl) {
+            errorEl.textContent = tr('betaError');
+            errorEl.classList.remove('hidden');
+          }
+        }
+      } else {
+        try {
+          const saved = JSON.parse(localStorage.getItem('gsai_waitlist') || '[]');
+          saved.push({ ...payload, date: new Date().toISOString() });
+          localStorage.setItem('gsai_waitlist', JSON.stringify(saved));
+        } catch (_) {}
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = tr('betaSubmit');
+      }
+
+      document.getElementById('waitlist-confirm-email').textContent = email;
+
+      if (mailtoEl) {
+        if (!sentToEndpoint) {
+          const subject = currentLang === 'en'
+            ? 'Beta Access Request — Guardian Senior AI'
+            : 'Solicitud de acceso Beta — Guardian Senior AI';
+          const body = currentLang === 'en'
+            ? `Hi! I'd like Beta access to Guardian Senior AI.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo)`
+            : `¡Hola! Quiero acceso Beta a Guardian Senior AI.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mes)`;
+          mailtoEl.href = `mailto:${WAITLIST_EMAIL_FALLBACK}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          mailtoEl.classList.remove('hidden');
+        } else {
+          mailtoEl.classList.add('hidden');
+        }
+      }
+
+      document.getElementById('modal-form-step').classList.add('hidden');
+      document.getElementById('modal-done-step').classList.remove('hidden');
+      if (nameInput) nameInput.value = '';
+      if (emailInput) emailInput.value = '';
+      SoundFX.checkin();
+    };
+
+    function initObservers() {
+      const revObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) { entry.target.classList.add('visible'); revObs.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+
+      const sceneObs = new IntersectionObserver((entries) => {
+        if (manualSceneOverride || exploreMode) return;
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const idx = Number(entry.target.dataset.sceneTrigger);
+            if (!Number.isNaN(idx)) setActiveScene(idx);
+          }
+        });
+      }, { threshold: 0.35 });
+      document.querySelectorAll('[data-scene-trigger]').forEach((sec) => sceneObs.observe(sec));
+
+      const pricingSection = document.getElementById('precios');
+      const spatialDock = document.getElementById('spatial-dock');
+      if (pricingSection && spatialDock) {
+        const dockObs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            spatialDock.classList.toggle('dock-hidden', entry.isIntersecting);
+          });
+        }, { threshold: 0.2 });
+        dockObs.observe(pricingSection);
+      }
+    }
+
+    window.onload = function () {
+      let saved = 'es';
+      try { saved = localStorage.getItem('gsai_lang') || 'es'; } catch (_) {}
+      setLanguage(saved);
+      initSpatial3D();
+      initPhoneInteractions();
+      initObservers();
+    };
+  </script>
+</body>
+</html>
