@@ -179,7 +179,7 @@
       <section class="vision-glass rounded-[28px] p-6 sm:p-8 space-y-3">
         <h2 class="text-xl font-extrabold text-ink">4. Acceso a notificaciones y Escudo Anti-Estafas</h2>
         <p class="text-sm sm:text-base text-slatebody leading-relaxed">
-          Cuando el usuario activa voluntariamente el permiso de Acceso a notificaciones (<code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">NotificationListenerService</code>), la app inspecciona en tiempo real el texto de notificaciones entrantes de SMS, RCS y mensajería <strong>únicamente para detectar y advertir sobre posibles estafas financieras o robo de códigos OTP</strong>.
+          Cuando el usuario activa voluntariamente el permiso de Acceso a notificaciones (<code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">NotificationListenerService</code>), la app inspecciona en tiempo real el texto de notificaciones entrantes de SMS, RCS, correo electrónico, mensajería y avisos de llamadas marcadas como posible spam por el sistema operativo <strong>únicamente para detectar y advertir sobre posibles estafas financieras o robo de códigos OTP</strong> (sin acceder nunca al audio de llamadas ni al historial telefónico).
         </p>
         <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slatebody leading-relaxed">
           <li><strong>Protección automática de códigos:</strong> Cualquier secuencia de 4 o más dígitos (como códigos de verificación bancaria o PINs) se oculta y reemplaza automáticamente por <code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">[protegido]</code> antes de cualquier análisis.</li>
@@ -277,7 +277,7 @@
       <section class="vision-glass rounded-[28px] p-6 sm:p-8 space-y-3">
         <h2 class="text-xl font-extrabold text-ink">4. Notification Access &amp; Scam Shield</h2>
         <p class="text-sm sm:text-base text-slatebody leading-relaxed">
-          When the user voluntarily enables Notification Access (<code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">NotificationListenerService</code>), the app inspects incoming SMS, RCS, and messaging notification text in real time <strong>solely to warn against financial scams or OTP code theft</strong>.
+          When the user voluntarily enables Notification Access (<code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">NotificationListenerService</code>), the app inspects incoming SMS, RCS, email, messaging, and system-flagged spam call notification text in real time <strong>solely to warn against financial scams or OTP code theft</strong> (without ever accessing call audio or call logs).
         </p>
         <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slatebody leading-relaxed">
           <li><strong>Automatic code redaction:</strong> Sequences of 4 or more digits (such as banking OTPs or PINs) are automatically redacted as <code class="text-xs bg-black/5 px-1.5 py-0.5 rounded">[protegido]</code> prior to any analysis.</li>
