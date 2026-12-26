@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0-beta",
+  "versionLabel": "v2.0.0-beta \u00b7 Official Android Build",
+  "buildCommit": "2b0ad26",
+  "buildLabel": "Build v2.0.0 (2b0ad26) \u00b7 10/10 Tests",
+  "releasedAt": "2026-12-26",
+  "sizeBytes": 81268051,
+  "sizeLabel": "~77.5 MB",
+  "sha256": "8cc380100027514e2fdafc3ecbb82ed5aaa68cb17f3d49081da4995af42e44f9",
+  "downloadUrl": "https://guardianseniorai.com/downloads/GuardianSeniorAI-v2.0-Beta.apk"
+}

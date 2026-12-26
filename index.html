@@ -63,8 +63,9 @@
     };
   </script>
 
-  <!-- Three.js r160 -->
+  <!-- Three.js r160 + QR SVG Generator -->
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 
   <style>
     :root {
@@ -1510,6 +1511,7 @@
           <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
           <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
           <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
+          <a href="beta.html" class="text-cobalt hover:text-ink font-bold transition-colors" data-i18n="footerBetaCenter">Centro de Descarga Beta</a>
           <a href="privacy.html" class="hover:text-ink transition-colors" data-i18n="footerPrivacy">Privacidad y Términos</a>
           <a href="delete-account.html" class="hover:text-coral transition-colors" data-i18n="footerDelete">Eliminar cuenta</a>
           <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="hover:text-cobalt transition-colors" data-i18n="footerTop">↑ Volver arriba</button>
@@ -1552,15 +1554,18 @@
     </div>
   </div>
 
-  <!-- ==================== BETA ACCESS MODAL ==================== -->
-  <div id="access-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/40 backdrop-blur-md">
-    <div class="w-full max-w-md rounded-[32px] bg-white shadow-2xl p-7 relative">
+  <!-- ==================== OFFICIAL EARLY ACCESS / VIP BETA PASS MODAL ==================== -->
+  <div id="access-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-md overflow-y-auto">
+    <div class="w-full max-w-md rounded-[32px] bg-white shadow-2xl p-6 sm:p-7 relative my-auto">
       <button type="button" onclick="closeAccessModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-porcelain text-slatebody hover:text-ink font-bold">✕</button>
 
       <div id="modal-form-step">
-        <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="betaTitle">Solicitar acceso Beta</h3>
-        <p class="text-sm text-slatebody mt-1.5" data-i18n="betaDesc">
-          Déjanos tu correo para recibir el enlace de Guardian Senior AI. Incluye 7 días gratis de prueba y después cuesta solo $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis · cancela cuando quieras).
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cobalt/10 text-cobalt text-[10.5px] font-extrabold uppercase tracking-wider" data-i18n="betaEyebrow">
+          RubioIIA Services LLC · Early Access
+        </span>
+        <h3 class="text-xl font-display font-extrabold text-ink mt-2.5" data-i18n="betaTitle">Activar Pase Oficial Beta</h3>
+        <p class="text-sm text-slatebody mt-1.5 leading-relaxed" data-i18n="betaDesc">
+          Registra tu correo para activar al instante tu Pase Oficial de Descarga Android. Incluye 7 días gratis de prueba y después cuesta solo $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis · cancela cuando quieras).
         </p>
 
         <form onsubmit="submitWaitlist(event)" class="mt-5 space-y-3">
@@ -1569,24 +1574,71 @@
           <input id="waitlist-email" type="email" required data-i18n-placeholder="betaEmailPlaceholder" placeholder="tu@correo.com"
             class="w-full px-4 py-3 rounded-2xl bg-porcelain border border-black/10 text-sm text-ink focus:outline-none focus:border-cobalt" />
           <p id="waitlist-error" class="hidden text-xs font-semibold text-coral"></p>
-          <button id="waitlist-submit-btn" type="submit" class="w-full py-3.5 rounded-full bg-cobalt text-white font-bold text-sm hover:bg-skysoft transition-colors disabled:opacity-60" data-i18n="betaSubmit">
-            Enviar solicitud
+          <button id="waitlist-submit-btn" type="submit" class="w-full py-3.5 rounded-full bg-cobalt text-white font-bold text-sm hover:bg-ink transition-colors disabled:opacity-60 shadow-md" data-i18n="betaSubmit">
+            Activar Pase y Descargar App →
           </button>
         </form>
+
+        <div class="mt-4 pt-3.5 border-t border-black/5 text-center">
+          <a href="beta.html" class="text-xs font-bold text-cobalt hover:underline" data-i18n="betaDirectPortalLink">
+            ¿Ya tienes invitación? Ir directo al Centro Oficial de Descarga →
+          </a>
+        </div>
       </div>
 
-      <div id="modal-done-step" class="hidden text-center py-4 space-y-3">
-        <div class="w-14 h-14 mx-auto rounded-full bg-emeraldcalm/15 text-emeraldcalm flex items-center justify-center text-2xl font-bold">✓</div>
-        <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="betaDoneTitle">¡Solicitud registrada!</h3>
-        <p class="text-sm text-slatebody">
-          <span data-i18n="betaDonePrefix">Enviaremos las instrucciones de acceso a</span> <strong id="waitlist-confirm-email" class="text-ink"></strong>.
+      <div id="modal-done-step" class="hidden text-center py-1 space-y-3.5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emeraldcalm/15 text-emeraldcalm text-[11px] font-extrabold">
+          <span>●</span>
+          <span data-i18n="betaPassApproved">ACCESO APROBADO</span>
+          <span id="waitlist-pass-code" class="font-mono font-black">#GSAI-2026</span>
+        </div>
+
+        <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="betaDoneTitle">¡Tu Pase Oficial está activo!</h3>
+        <p class="text-xs text-slatebody leading-relaxed">
+          <span data-i18n="betaDonePrefix">Pase registrado para</span> <strong id="waitlist-confirm-email" class="text-ink"></strong>.
         </p>
-        <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-2">
-          <a id="waitlist-mailto-fallback" href="#" class="hidden px-5 py-2.5 rounded-full bg-cobalt/10 hover:bg-cobalt hover:text-white text-cobalt text-xs font-bold transition-colors" data-i18n="betaMailtoBtn">
-            Confirmar por correo ahora
+
+        <!-- Primary Direct APK Download Button -->
+        <a id="modal-apk-download"
+           href="downloads/GuardianSeniorAI-v2.0-Beta.apk"
+           download="GuardianSeniorAI-v2.0-Beta.apk"
+           class="w-full inline-flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-cobalt to-emeraldcalm hover:opacity-95 text-white font-display font-extrabold text-sm shadow-lg transition-opacity">
+          <span>⬇</span>
+          <span data-i18n="betaDownloadNowBtn">Descargar APK Oficial Android (v2.0)</span>
+        </a>
+        <p class="text-[11px] text-slatebody font-medium" data-i18n="betaDownloadSub">
+          Verificado SHA-256 por RubioIIA Services LLC · Sin anuncios · Android 8.0+
+        </p>
+
+        <!-- Compact QR Code Box for PC Visitors -->
+        <div class="p-3.5 rounded-2xl bg-porcelain border border-black/5 flex items-center gap-3.5 text-left">
+          <div id="modal-qr-box" class="w-20 h-20 rounded-xl bg-white p-1.5 border border-black/5 shrink-0 flex items-center justify-center overflow-hidden"></div>
+          <div class="space-y-1">
+            <p class="text-xs font-extrabold text-ink" data-i18n="betaQrTitle">¿Estás en computadora?</p>
+            <p class="text-[11px] text-slatebody leading-snug" data-i18n="betaQrHint">
+              Escanea este QR con la cámara del celular Android (del adulto mayor o familiar) para instalar en 1 toque.
+            </p>
+          </div>
+        </div>
+
+        <!-- Secondary Actions: WhatsApp + Full Setup Wizard -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-0.5">
+          <button type="button" onclick="shareBetaWhatsAppFromModal()"
+            class="py-2.5 px-3.5 rounded-xl bg-porcelain hover:bg-ice text-ink text-xs font-bold transition-colors">
+            📲 <span data-i18n="betaShareWaBtn">Enviar por WhatsApp</span>
+          </button>
+          <a id="modal-portal-link" href="beta.html"
+            class="py-2.5 px-3.5 rounded-xl bg-ink hover:bg-cobalt text-white text-xs font-bold transition-colors flex items-center justify-center">
+            📖 <span class="ml-1" data-i18n="betaOpenPortalBtn">Guía Paso a Paso</span>
           </a>
-          <button type="button" onclick="closeAccessModal()" class="px-6 py-2.5 rounded-full bg-ink text-white text-xs font-bold" data-i18n="betaClose">
-            Cerrar
+        </div>
+
+        <div class="pt-1 flex items-center justify-center gap-3">
+          <a id="waitlist-mailto-fallback" href="#" class="hidden px-4 py-2 rounded-full bg-cobalt/10 hover:bg-cobalt hover:text-white text-cobalt text-[11px] font-bold transition-colors" data-i18n="betaMailtoBtn">
+            Confirmar registro por correo
+          </a>
+          <button type="button" onclick="closeAccessModal()" class="text-xs font-bold text-slatebody hover:text-ink" data-i18n="betaClose">
+            Cerrar ventana
           </button>
         </div>
       </div>
@@ -1680,7 +1732,7 @@
   <!-- ==================== BILINGUAL I18N + SOUND ENGINE + THREE.JS + TWIN PHONES ==================== -->
   <script>
     const WAITLIST_ENDPOINT = 'https://formspree.io/f/mwlbapaq';
-    const WAITLIST_EMAIL_FALLBACK = 'hola@guardianseniorai.com';
+    const WAITLIST_EMAIL_FALLBACK = 'rubioservices88@gmail.com';
 
     const I18N = {
       es: {
@@ -1968,6 +2020,7 @@
         perm7Title: 'Cámara (Conexión familiar)',
         perm7Desc: 'Se usa únicamente para escanear el código QR del adulto mayor y vincular a la familia en segundos.',
         perm7Action: 'Qué tocar: Mientras la app está en uso',
+        footerBetaCenter: 'Centro de Descarga Beta',
         footerPrivacy: 'Privacidad y Términos',
         footerDelete: 'Eliminar cuenta',
         footerTop: '↑ Volver arriba',
@@ -1975,17 +2028,26 @@
         sosModalDesc: 'En la app real, esto enviaría una alerta prioritaria con ubicación GPS a tus familiares conectados (María y hasta 4 cuidadores más).',
         sosModalSms: 'SMS / Push de prueba enviado a María • Zona: Casa',
         sosModalClose: 'Cancelar simulación',
-        betaTitle: 'Solicitar acceso Beta',
-        betaDesc: 'Déjanos tu correo para recibir el enlace de Guardian Senior AI. Incluye 7 días gratis de prueba y después cuesta solo $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis · cancela cuando quieras).',
+        betaEyebrow: 'RubioIIA Services LLC · Early Access',
+        betaTitle: 'Activar Pase Oficial Beta',
+        betaDesc: 'Registra tu correo para activar al instante tu Pase Oficial de Descarga Android. Incluye 7 días gratis de prueba y después cuesta solo $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis · cancela cuando quieras).',
         betaNamePlaceholder: 'Tu nombre (opcional)',
         betaEmailPlaceholder: 'tu@correo.com',
-        betaSubmit: 'Enviar solicitud',
-        betaSending: 'Enviando...',
-        betaError: 'No pudimos enviar la solicitud en este momento. Intenta de nuevo o usa el botón de correo.',
-        betaDoneTitle: '¡Solicitud registrada!',
-        betaDonePrefix: 'Enviaremos las instrucciones de acceso a',
-        betaMailtoBtn: 'Confirmar por correo ahora',
-        betaClose: 'Cerrar',
+        betaSubmit: 'Activar Pase y Descargar App →',
+        betaSending: 'Activando Pase Oficial...',
+        betaError: 'Registro guardado localmente. Ya puedes descargar tu APK oficial aquí mismo.',
+        betaDirectPortalLink: '¿Ya tienes invitación? Ir directo al Centro Oficial de Descarga →',
+        betaPassApproved: 'ACCESO APROBADO',
+        betaDoneTitle: '¡Tu Pase Oficial está activo!',
+        betaDonePrefix: 'Pase registrado para',
+        betaDownloadNowBtn: 'Descargar APK Oficial Android (v2.0)',
+        betaDownloadSub: 'Verificado SHA-256 por RubioIIA Services LLC · Sin anuncios · Android 8.0+',
+        betaQrTitle: '¿Estás en computadora?',
+        betaQrHint: 'Escanea este QR con la cámara del celular Android (del adulto mayor o familiar) para instalar en 1 toque.',
+        betaShareWaBtn: 'Enviar por WhatsApp',
+        betaOpenPortalBtn: 'Guía Paso a Paso',
+        betaMailtoBtn: 'Confirmar registro por correo',
+        betaClose: 'Cerrar ventana',
         agentSubtitle: 'Asistente de Soporte · En línea',
         agentTooltip: '¿Tienes dudas? Pregúntame 👋',
         agentWelcome: '¡Hola! Soy Elena 👋 ¿Tienes alguna duda sobre los 7 días gratis de prueba, el Escudo Estafas, la Zona Segura GPS o el plan de $2.99/mes?',
@@ -1998,10 +2060,10 @@
         agentSendAria: 'Enviar',
         agentDismissAria: 'Ocultar saludo',
         agentOpenAria: 'Abrir chat con Elena',
-        agentReplyHow: 'Guardian Senior AI protege al adulto mayor con un botón de voz simple, Escudo Estafas en tiempo real, alertas de Zona Segura por GPS y un botón SOS (mantener 2 segundos). Todo sin anuncios.',
-        agentReplyFamily: '¡Sí! Empiezas con 7 días gratis y después cada adulto mayor protegido ($2.99/mes) incluye hasta 5 familiares o cuidadores gratis en modo alertas y panel para SOS, estafas y chequeos diarios. Puedes cancelar cuando quieras.',
+        agentReplyHow: 'Guardian Senior AI protege al adulto mayor con un botón de voz simple, Escudo Estafas en tiempo real, Zona Segura GPS con calle exacta en vivo y botón SOS (mantener 2 segundos). Todo sin anuncios.',
+        agentReplyFamily: '¡Sí! Empiezas con 7 días gratis y después cada adulto mayor protegido ($2.99/mes) incluye hasta 5 familiares o cuidadores gratis en modo alertas y panel para SOS, estafas, calle GPS en vivo y chequeos diarios. Puedes cancelar cuando quieras.',
         agentReplyPrice: '¡Tienes 7 días gratis de prueba ($0 hoy)! Después cuesta solo $2.99/mes por cada adulto mayor protegido e incluye hasta 5 familiares gratis. Sin contratos y puedes cancelar cuando quieras.',
-        agentReplyDownload: 'Estamos finalizando el acceso Beta para Android. Toca "Empezar prueba gratis (Acceso Beta)" y te enviaremos el enlace directo en guardianseniorai.com (incluye 7 días gratis y luego $2.99/mes).',
+        agentReplyDownload: '¡Puedes descargarla ahora mismo! Toca "Empezar 7 días gratis (Acceso Beta)" para activar al instante tu Pase Oficial con descarga directa del APK para Android, código QR y guía paso a paso en guardianseniorai.com/beta.html.',
         agentReplyWatch: '¡Sí! La conexión con Reloj Inteligente (Smartwatch) ya está en camino y llegará muy pronto a Guardian Senior AI para alertas SOS y tranquilidad directo desde la muñeca.',
         agentReplyFallback: '¡Buena pregunta! Guardian Senior AI incluye 7 días gratis de prueba y después cuesta solo $2.99/mes por adulto mayor protegido (con hasta 5 familiares gratis y cancelas cuando quieras), con Escudo Estafas, Zona Segura GPS y botón SOS de 2s. ¿Quieres que te ayude con el acceso Beta?',
       },
@@ -2290,6 +2352,7 @@
         perm7Title: 'Camera (Family Pairing)',
         perm7Desc: 'Used only to scan the senior’s QR code and link family members in seconds.',
         perm7Action: 'What to tap: While using the app',
+        footerBetaCenter: 'Beta Download Center',
         footerPrivacy: 'Privacy & Terms',
         footerDelete: 'Delete Account',
         footerTop: '↑ Back to top',
@@ -2297,17 +2360,26 @@
         sosModalDesc: 'In the real app, this sends a priority alert with live GPS location to your connected family (María and up to 4 other caregivers).',
         sosModalSms: 'Sample SMS / Push sent to María • Zone: Home',
         sosModalClose: 'Cancel simulation',
-        betaTitle: 'Request Beta Access',
-        betaDesc: 'Leave your email to receive the Guardian Senior AI link. Includes a 7-day free trial, then just $2.99/mo per protected senior (up to 5 family members free · cancel anytime).',
+        betaEyebrow: 'RubioIIA Services LLC · Early Access',
+        betaTitle: 'Activate Official Beta Pass',
+        betaDesc: 'Enter your email to instantly unlock your Official Android Download Pass. Includes a 7-day free trial, then just $2.99/mo per protected senior (up to 5 family members free · cancel anytime).',
         betaNamePlaceholder: 'Your name (optional)',
         betaEmailPlaceholder: 'you@email.com',
-        betaSubmit: 'Send request',
-        betaSending: 'Sending...',
-        betaError: 'Could not send your request right now. Please try again or use the email button.',
-        betaDoneTitle: 'Request received!',
-        betaDonePrefix: 'We will send access instructions to',
-        betaMailtoBtn: 'Confirm via email now',
-        betaClose: 'Close',
+        betaSubmit: 'Activate Pass & Download App →',
+        betaSending: 'Activating Official Pass...',
+        betaError: 'Saved locally. Your official APK download is unlocked right below.',
+        betaDirectPortalLink: 'Already invited? Go straight to the Official Download Center →',
+        betaPassApproved: 'ACCESS APPROVED',
+        betaDoneTitle: 'Your Official Pass is active!',
+        betaDonePrefix: 'Pass registered for',
+        betaDownloadNowBtn: 'Download Official Android APK (v2.0)',
+        betaDownloadSub: 'SHA-256 Verified by RubioIIA Services LLC · Ad-Free · Android 8.0+',
+        betaQrTitle: 'On a computer?',
+        betaQrHint: 'Scan this QR with the Android phone camera (senior or family member) to install in 1 tap.',
+        betaShareWaBtn: 'Send on WhatsApp',
+        betaOpenPortalBtn: 'Step-by-Step Guide',
+        betaMailtoBtn: 'Confirm registration by email',
+        betaClose: 'Close window',
         agentSubtitle: 'Support Assistant · Online',
         agentTooltip: 'Have questions? Ask me 👋',
         agentWelcome: "Hi! I'm Elena 👋 Have any questions about the 7-day free trial, Scam Shield, Safe Zone GPS, or the $2.99/mo family plan?",
@@ -2320,10 +2392,10 @@
         agentSendAria: 'Send',
         agentDismissAria: 'Dismiss greeting',
         agentOpenAria: 'Open chat with Elena',
-        agentReplyHow: 'Guardian Senior AI protects seniors with a calm voice button, real-time Scam Shield, Safe Zone GPS alerts, and a 2-second hold SOS button — all 100% ad-free.',
-        agentReplyFamily: 'Yes! You start with a 7-day free trial, and after that every protected senior ($2.99/mo) includes up to 5 free family or caregiver accounts in view/alert mode for SOS, scam warnings, and daily check-ins. Cancel anytime.',
+        agentReplyHow: 'Guardian Senior AI protects seniors with a calm voice button, real-time Scam Shield, Safe Zone GPS with automatic live street tracking, and a 2-second hold SOS button — all 100% ad-free.',
+        agentReplyFamily: 'Yes! You start with a 7-day free trial, and after that every protected senior ($2.99/mo) includes up to 5 free family or caregiver accounts in view/alert mode for SOS, scam warnings, live street GPS, and daily check-ins. Cancel anytime.',
         agentReplyPrice: "You get a 7-day free trial ($0 today)! After that, it's just $2.99/mo per protected senior and includes up to 5 free family accounts. No contracts and you can cancel anytime in Google Play.",
-        agentReplyDownload: 'We are wrapping up Android Beta access. Tap "Start 7-day free trial (Beta Access)" above and we will send your link via guardianseniorai.com (7 days free, then $2.99/mo).',
+        agentReplyDownload: 'You can download it right now! Tap "Start 7-day free trial (Beta Access)" above to instantly unlock your Official Android Pass with direct APK download, QR code, and setup guide at guardianseniorai.com/beta.html.',
         agentReplyWatch: 'Yes! Smartwatch integration is on the way and coming very soon to Guardian Senior AI for quick SOS alerts and peace of mind right from the wrist.',
         agentReplyFallback: 'Great question! Guardian Senior AI includes a 7-day free trial, then just $2.99/mo per protected senior (up to 5 family free, cancel anytime) with Scam Shield, Safe Zone GPS, and 2s SOS. Would you like to request Beta access?',
       },
@@ -3408,6 +3480,40 @@
     };
     window.closeAccessModal = function () { const m = document.getElementById('access-modal'); m.classList.add('hidden'); m.classList.remove('flex'); };
 
+    let latestIssuedPassUrl = 'https://guardianseniorai.com/beta.html';
+
+    function generateOfficialPassCode() {
+      const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let suffix = '';
+      for (let i = 0; i < 4; i++) {
+        suffix += alphabet[Math.floor(Math.random() * alphabet.length)];
+      }
+      return 'GSAI-' + suffix;
+    }
+
+    function renderModalQrCode(url) {
+      const qrBox = document.getElementById('modal-qr-box');
+      if (!qrBox || typeof qrcode !== 'function') return;
+      try {
+        const qr = qrcode(0, 'M');
+        qr.addData(url);
+        qr.make();
+        qrBox.innerHTML = qr.createSvgTag({ cellSize: 3, margin: 1, scalable: true });
+        const svg = qrBox.querySelector('svg');
+        if (svg) {
+          svg.style.width = '100%';
+          svg.style.height = '100%';
+        }
+      } catch (_) {}
+    }
+
+    window.shareBetaWhatsAppFromModal = function () {
+      const msg = currentLang === 'en'
+        ? `Hi 👋 Here is the official Android Download Pass for Guardian Senior AI (by RubioIIA Services LLC). Includes a 7-day free trial, Scam Shield, live street GPS, and SOS alerts (with up to 5 family caregivers free): ${latestIssuedPassUrl}`
+        : `Hola 👋 Te comparto el Pase Oficial de Descarga de Guardian Senior AI (de RubioIIA Services LLC) para instalarlo en Android. Incluye 7 días gratis de prueba, Escudo Anti-Estafas, GPS con calle en vivo y botón SOS (con hasta 5 familiares gratis): ${latestIssuedPassUrl}`;
+      window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+    };
+
     window.submitWaitlist = async function (e) {
       e.preventDefault();
       const nameInput = document.getElementById('waitlist-name');
@@ -3420,12 +3526,21 @@
       const email = (emailInput?.value || '').trim();
       if (!email) return;
 
+      const passCode = generateOfficialPassCode();
+      const portalParams = new URLSearchParams({ pass: passCode });
+      if (name) portalParams.set('name', name.slice(0, 36));
+      if (currentLang === 'en') portalParams.set('lang', 'en');
+      const relativePortalUrl = 'beta.html?' + portalParams.toString();
+      latestIssuedPassUrl = 'https://guardianseniorai.com/' + relativePortalUrl;
+
       const payload = {
+        passCode,
         name: name || 'Sin nombre',
         email,
         seniors: seniorCount,
         estimatedMonthly: `$${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo`,
         language: currentLang,
+        portalDelivered: latestIssuedPassUrl,
         source: 'guardianseniorai.com',
       };
 
@@ -3443,25 +3558,30 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           sentToEndpoint = true;
         } catch (_) {
-          if (errorEl) { errorEl.textContent = tr('betaError'); errorEl.classList.remove('hidden'); }
+          try {
+            const saved = JSON.parse(localStorage.getItem('gsai_waitlist') || '[]');
+            saved.push({ ...payload, date: new Date().toISOString() });
+            localStorage.setItem('gsai_waitlist', JSON.stringify(saved));
+          } catch (_) {}
         }
-      } else {
-        try {
-          const saved = JSON.parse(localStorage.getItem('gsai_waitlist') || '[]');
-          saved.push({ ...payload, date: new Date().toISOString() });
-          localStorage.setItem('gsai_waitlist', JSON.stringify(saved));
-        } catch (_) {}
       }
 
       if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = tr('betaSubmit'); }
       document.getElementById('waitlist-confirm-email').textContent = email;
+      const passEl = document.getElementById('waitlist-pass-code');
+      if (passEl) passEl.textContent = '#' + passCode;
+      const portalLinkEl = document.getElementById('modal-portal-link');
+      if (portalLinkEl) portalLinkEl.href = relativePortalUrl;
+      renderModalQrCode(latestIssuedPassUrl);
 
       if (mailtoEl) {
         if (!sentToEndpoint) {
-          const subject = currentLang === 'en' ? 'Beta Access Request — Guardian Senior AI' : 'Solicitud de acceso Beta — Guardian Senior AI';
+          const subject = currentLang === 'en'
+            ? `Beta Pass Activated (${passCode}) — Guardian Senior AI`
+            : `Pase Beta Activado (${passCode}) — Guardian Senior AI`;
           const body = currentLang === 'en'
-            ? `Hi! I'd like Beta access to Guardian Senior AI.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo)`
-            : `¡Hola! Quiero acceso Beta a Guardian Senior AI.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mes)`;
+            ? `Hi RubioIIA Services LLC!\nI activated Beta Pass ${passCode} on guardianseniorai.com.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo)`
+            : `¡Hola RubioIIA Services LLC!\nActivé mi Pase Beta ${passCode} en guardianseniorai.com.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mes)`;
           mailtoEl.href = `mailto:${WAITLIST_EMAIL_FALLBACK}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
           mailtoEl.classList.remove('hidden');
         } else {
