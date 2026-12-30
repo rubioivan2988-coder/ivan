@@ -1,0 +1,210 @@
+/*
+ * Guardian Senior AI — Estilos Compartidos, Accesibilidad y Componentes Interactivos
+ * RubioIIA Services LLC (South Carolina, USA)
+ */
+
+:root {
+  --gsai-ink: #0F172A;
+  --gsai-slate: #475569;
+  --gsai-cobalt: #1D4ED8;
+  --gsai-cobalt-bright: #2563EB;
+  --gsai-emerald: #0B875B;
+  --gsai-amber: #B45309;
+  --gsai-coral: #DC2626;
+  --gsai-surface: rgba(255, 255, 255, 0.88);
+  --gsai-border: rgba(15, 23, 42, 0.1);
+}
+
+/* Accesibilidad: enlace para saltar al contenido principal y foco visible claro */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 9999px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 16px;
+  outline: 3px solid #38BDF8;
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #2563EB !important;
+  outline-offset: 2px !important;
+}
+
+/* Contraste mejorado y botones táctiles grandes (mínimo 44px recomendado para adultos mayores) */
+.touch-pill {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-slatebody {
+  color: #42526B !important;
+}
+
+/* Barra rápida de exploración por módulos */
+.module-jump-bar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.module-jump-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Semáforos del Centro de Tranquilidad Familiar ("¿Cómo está mi familiar hoy?") */
+.status-card-green {
+  background: rgba(255, 255, 255, 0.93);
+  border: 1.5px solid rgba(15, 157, 104, 0.34);
+}
+.status-card-yellow {
+  background: rgba(255, 251, 235, 0.95);
+  border: 1.5px solid rgba(217, 119, 6, 0.42);
+}
+.status-card-red {
+  background: rgba(254, 242, 242, 0.96);
+  border: 1.5px solid rgba(220, 38, 38, 0.45);
+}
+.status-card-none {
+  background: rgba(248, 250, 252, 0.92);
+  border: 1.5px dashed rgba(100, 116, 139, 0.42);
+}
+
+.status-dot-green { background-color: #0F9D68; }
+.status-dot-yellow { background-color: #D97706; }
+.status-dot-red { background-color: #DC2626; }
+.status-dot-none { background-color: #64748B; }
+
+/* Pestañas accesibles del explorador de módulos de salud */
+.suite-tab-btn {
+  min-height: 46px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.16s ease, box-shadow 0.2s ease;
+}
+.suite-tab-btn[aria-selected="true"] {
+  background: #0F172A;
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.25);
+}
+.suite-tab-btn[aria-selected="false"] {
+  background: rgba(255, 255, 255, 0.85);
+  color: #334155;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+.suite-tab-btn[aria-selected="false"]:hover {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+
+/* Juego de Memoria (Encontrar Parejas) */
+.memory-card-btn {
+  min-height: 76px;
+  border-radius: 20px;
+  font-size: 1.65rem;
+  font-weight: 800;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  user-select: none;
+}
+.memory-card-btn[data-state="hidden"] {
+  background: linear-gradient(145deg, #1E293B, #0F172A);
+  color: #FFFFFF;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+.memory-card-btn[data-state="revealed"] {
+  background: #EFF6FF;
+  color: #0F172A;
+  border: 2px solid #2563EB;
+  transform: scale(1.03);
+}
+.memory-card-btn[data-state="matched"] {
+  background: #ECFDF5;
+  color: #065F46;
+  border: 2px solid #0F9D68;
+}
+
+/* Mini Sopa de Letras accesible */
+.word-cell-btn {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  border: 1.5px solid rgba(15, 23, 42, 0.12);
+  background: #FFFFFF;
+  color: #0F172A;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.word-cell-btn.found {
+  background: #0F9D68;
+  color: #FFFFFF;
+  border-color: #0F9D68;
+}
+.word-cell-btn.selected {
+  background: #DBEAFE;
+  border-color: #2563EB;
+  color: #1E3A8A;
+}
+
+/* Acordeón de Preguntas Frecuentes (FAQ) */
+details.faq-item {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 24px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+details.faq-item[open] {
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: 0 16px 40px -16px rgba(15, 23, 42, 0.1);
+}
+details.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 54px;
+}
+details.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+details.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Optimización en teléfonos Android económicos y modo movimiento reducido */
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll !important;
+  }
+  .vision-glass,
+  .vision-glass-strong {
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Móvil: elevar el asistente Elena para que no tape el dock de módulos 3D inferior */
+@media (max-width: 639px) {
+  #support-agent-widget { bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); }
+}

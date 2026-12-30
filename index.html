@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guardian Senior AI — Tranquilidad real para quien más quieres</title>
-  <meta name="description" content="Protección inteligente para adultos mayores sin anuncios: asistente por voz, Escudo Anti-Estafas en tiempo real, Zona Segura GPS y botón SOS de 2 segundos. 7 días gratis de prueba, luego $2.99/mes con hasta 5 familiares gratis. Cancela cuando quieras." />
+  <title>Guardian Senior AI — Más independencia para ellos. Más tranquilidad para quienes los aman.</title>
+  <meta name="description" content="Aplicación Android de apoyo familiar por RubioIIA Services LLC: botón SOS de 2s, Zona Segura GPS (50–500 m), Escudo Antiestafas, Centro de Medicamentos, Ficha y Calendario Médico, Bienestar diario, Asistente por voz y Juegos de Memoria. Sin anuncios." />
   <meta name="theme-color" content="#F4F7FB" />
+  <meta name="author" content="RubioIIA Services LLC" />
   <link rel="canonical" href="https://guardianseniorai.com/" />
 
   <!-- Favicon SVG -->
@@ -14,23 +15,50 @@
   <!-- Open Graph / WhatsApp / Facebook Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://guardianseniorai.com/" />
-  <meta property="og:site_name" content="Guardian Senior AI" />
-  <meta property="og:title" content="Guardian Senior AI — Tranquilidad real para quien más quieres" />
-  <meta property="og:description" content="Prueba 7 días gratis ($0 hoy), luego solo $2.99/mes por adulto mayor + hasta 5 familiares gratis. Cancela cuando quieras." />
+  <meta property="og:site_name" content="Guardian Senior AI · RubioIIA Services LLC" />
+  <meta property="og:title" content="Guardian Senior AI — Más independencia para ellos. Más tranquilidad para quienes los aman." />
+  <meta property="og:description" content="Seguridad SOS (2s), medicamentos, ubicación GPS con Zona Segura, bienestar diario, asistente por voz y protección frente a posibles estafas en un solo lugar. 7 días de prueba gratis." />
   <meta property="og:image" content="https://guardianseniorai.com/og-preview.png" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:locale:alternate" content="en_US" />
 
   <!-- Twitter / X Preview -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Guardian Senior AI — Tranquilidad real para quien más quieres" />
-  <meta name="twitter:description" content="7 días gratis de prueba, luego $2.99/mes + hasta 5 familiares gratis. Escudo Anti-Estafas, Zona Segura GPS y SOS (2s). Cancela cuando quieras." />
+  <meta name="twitter:title" content="Guardian Senior AI — Más independencia para ellos. Más tranquilidad para quienes los aman." />
+  <meta name="twitter:description" content="Apoyo familiar para adultos mayores en Android: SOS (2s), Medicamentos, Zona Segura GPS, Bienestar, Voz e IA Antiestafas por RubioIIA Services LLC." />
   <meta name="twitter:image" content="https://guardianseniorai.com/og-preview.png" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Guardian Senior AI",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "LifestyleApplication",
+    "description": "Aplicación de apoyo familiar que reúne seguridad SOS, medicamentos, ubicación GPS con zonas seguras, bienestar diario, acompañamiento por voz y protección frente a posibles estafas.",
+    "url": "https://guardianseniorai.com/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "RubioIIA Services LLC",
+      "url": "https://rubioiia-services.netlify.app",
+      "email": "rubioservices88@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "SC",
+        "addressCountry": "US"
+      }
+    }
+  }
+  </script>
 
   <!-- Google Fonts: Inter & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Shared Accessible & Interactive Component Styles -->
+  <link rel="stylesheet" href="styles.css" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -62,6 +90,9 @@
       },
     };
   </script>
+
+  <!-- Centralized Commercial & Release Configuration -->
+  <script src="site-config.js"></script>
 
   <!-- Three.js r160 + QR SVG Generator -->
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
@@ -473,6 +504,9 @@
     </button>
   </div>
 
+  <!-- Accessible Skip-to-Content Link -->
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Saltar al contenido principal</a>
+
   <!-- ==================== MAIN UI LAYER ==================== -->
   <div id="ui-layer">
 
@@ -481,25 +515,31 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-2">
         <a href="#hero" class="flex items-center gap-2 group shrink-0">
           <div class="w-9 h-9 rounded-2xl bg-white shadow-sm border border-black/5 flex items-center justify-center group-hover:scale-105 transition-transform">
-            <svg class="w-5 h-5 text-ink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <svg class="w-5 h-5 text-ink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z" />
             </svg>
           </div>
-          <span class="font-display font-extrabold text-ink tracking-tight text-sm sm:text-[15px]">Guardian Senior AI</span>
+          <div class="leading-tight">
+            <span class="font-display font-extrabold text-ink tracking-tight text-sm sm:text-[15px] block">Guardian Senior AI</span>
+            <span class="hidden sm:block text-[10px] font-bold text-slatebody">RubioIIA Services LLC</span>
+          </div>
         </a>
 
-        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slatebody">
-          <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
-          <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
-          <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
-          <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
-          <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
+        <nav aria-label="Navegación principal" class="hidden xl:flex items-center gap-5 text-xs font-bold text-slatebody">
+          <a href="#la-app" class="hover:text-ink transition-colors py-2" data-i18n="navApp">La App</a>
+          <a href="#panel-familiar" class="hover:text-ink transition-colors py-2" data-i18n="navPeace">¿Cómo está hoy?</a>
+          <a href="#escudo" class="hover:text-ink transition-colors py-2" data-i18n="navShield">SOS y Escudo</a>
+          <a href="#medicamentos" class="hover:text-ink transition-colors py-2" data-i18n="navMeds">Medicamentos</a>
+          <a href="#salud-bienestar" class="hover:text-ink transition-colors py-2" data-i18n="navHealth">Salud e IA</a>
+          <a href="#vida-cotidiana" class="hover:text-ink transition-colors py-2" data-i18n="navDaily">Memoria y Hogar</a>
+          <a href="#precios" class="hover:text-ink transition-colors py-2" data-i18n="navPricing">Precios</a>
+          <a href="beta.html" class="text-cobalt hover:text-ink transition-colors py-2" data-i18n="navBeta">Descarga Beta</a>
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-2.5">
           <!-- Sound & Voice Toggle -->
           <button type="button" id="sound-toggle-btn" onclick="toggleSoundEnabled()" data-i18n-aria="soundToggleAria" aria-label="Activar o silenciar sonido y voz"
-            class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-white/85 hover:bg-white text-ink border border-black/8 text-[11px] font-bold transition-all shadow-sm">
+            class="touch-pill gap-1.5 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white text-ink border border-black/10 text-[11px] font-bold transition-all shadow-sm">
             <span id="sound-toggle-icon" aria-hidden="true">🔊</span>
             <span id="sound-toggle-label" class="hidden sm:inline" data-i18n="soundOnLabel">Sonido y voz</span>
           </button>
@@ -511,56 +551,83 @@
             <button type="button" onclick="setLanguage('en')" class="lang-btn text-slatebody" data-lang-btn="en">EN</button>
           </div>
 
-          <button type="button" onclick="toggleExplore3D(true)" class="hidden xl:inline-flex px-3.5 py-2 rounded-full bg-white/85 hover:bg-white text-ink border border-black/5 text-xs font-bold transition-all shadow-sm" data-i18n="btnExplore3D">
+          <button type="button" onclick="toggleExplore3D(true)" class="hidden 2xl:inline-flex touch-pill px-3.5 py-2 rounded-full bg-white/90 hover:bg-white text-ink border border-black/5 text-xs font-bold transition-all shadow-sm" data-i18n="btnExplore3D">
             Explorar 3D (360°)
           </button>
-          <a href="#la-app" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-ink text-white text-xs sm:text-sm font-bold hover:bg-cobalt transition-colors shadow-sm" data-i18n="navCta">
-            Probar Demo
+          <a href="beta.html" class="hidden sm:inline-flex touch-pill px-4 py-2 rounded-full bg-ink text-white text-xs font-bold hover:bg-cobalt transition-colors shadow-sm" data-i18n="navCta">
+            Acceso Beta
           </a>
+        </div>
+      </div>
+
+      <!-- Accessible Quick Module Bar for Mobile & Tablet -->
+      <div class="xl:hidden border-t border-black/5 bg-white/65 px-3 py-1.5 overflow-x-auto module-jump-bar">
+        <div class="flex items-center gap-2 text-[11px] font-extrabold text-ink whitespace-nowrap">
+          <a href="#la-app" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navApp">La App</a>
+          <a href="#panel-familiar" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navPeace">¿Cómo está hoy?</a>
+          <a href="#escudo" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navShield">SOS y Escudo</a>
+          <a href="#zona-segura" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navSafeZone">Zona Segura</a>
+          <a href="#medicamentos" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navMeds">Medicamentos</a>
+          <a href="#salud-bienestar" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navHealth">Salud e IA</a>
+          <a href="#vida-cotidiana" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navDaily">Memoria y Hogar</a>
+          <a href="#precios" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navPricing">Precios</a>
+          <a href="#permisos" class="px-3 py-1 rounded-full bg-white/90 border border-black/5" data-i18n="navPermissions">Permisos</a>
+          <a href="beta.html" class="px-3 py-1 rounded-full bg-cobalt text-white" data-i18n="navBeta">Descarga Beta</a>
         </div>
       </div>
     </header>
 
-    <!-- ==================== 2. SPATIAL 3D HERO ==================== -->
-    <section id="hero" data-scene-trigger="0" class="min-h-screen pt-28 pb-24 px-5 sm:px-8 flex items-center">
+    <main id="main-content">
+    <!-- ==================== 2. SPATIAL 3D HERO (MENSAJE PRINCIPAL DE LA MARCA) ==================== -->
+    <section id="hero" data-scene-trigger="0" class="min-h-screen pt-32 xl:pt-28 pb-20 px-5 sm:px-8 flex items-center">
       <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+        <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full vision-glass text-[11px] sm:text-xs font-bold text-ink">
             <span class="w-2 h-2 rounded-full bg-emeraldcalm animate-pulse"></span>
-            <span data-i18n="heroBadge">7 días gratis de prueba • Sin anuncios • Cancela cuando quieras</span>
+            <span data-i18n="heroBadge">RubioIIA Services LLC (South Carolina, USA) • 7 días de prueba gratis • Sin anuncios</span>
           </div>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-[58px] font-display font-extrabold tracking-tight text-ink leading-[1.06]">
-            <span data-i18n="heroTitle1">Tranquilidad real para</span><br />
-            <span class="bg-gradient-to-r from-cobalt via-skysoft to-emeraldcalm bg-clip-text text-transparent" data-i18n="heroTitle2">quien más quieres.</span>
+          <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-display font-extrabold tracking-tight text-ink leading-[1.08]">
+            <span data-i18n="heroTitle1">Más independencia para ellos.</span><br />
+            <span class="text-cobalt" data-i18n="heroTitle2">Más tranquilidad para quienes los aman.</span>
           </h1>
 
-          <p class="text-base sm:text-lg text-slatebody leading-relaxed max-w-xl mx-auto lg:mx-0" data-i18n="heroSubtitle">
-            Guardian Senior AI combina asistencia por voz, filtro anti-estafas en tiempo real, alertas de zona segura y un botón SOS inconfundible — creado para que los adultos mayores lo usen con gusto y sus familias estén informadas sin intrusión.
+          <p class="text-base sm:text-lg text-ink/90 font-medium leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="heroSubtitle">
+            Una aplicación de apoyo familiar para Android que reúne seguridad SOS, medicamentos, ubicación GPS con zonas seguras, bienestar diario, acompañamiento inteligente por voz y protección frente a posibles estafas en un mismo lugar.
           </p>
 
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
-            <a href="#la-app" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-ink text-white font-bold text-sm shadow-vision hover:bg-cobalt hover:-translate-y-0.5 transition-all" data-i18n="heroCtaPrimary">
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="heroPurpose">
+            Nuestro propósito es ayudar a los adultos mayores a conservar su independencia y mantener a sus familias conectadas, respetando siempre su privacidad y sus decisiones.
+          </p>
+
+          <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+            <a href="#la-app" class="touch-pill w-full sm:w-auto px-7 py-3.5 rounded-full bg-ink text-white font-bold text-sm shadow-vision hover:bg-cobalt hover:-translate-y-0.5 transition-all" data-i18n="heroCtaPrimary">
               Probar teléfonos gemelos en vivo
             </a>
-            <a href="#precios" class="w-full sm:w-auto px-7 py-3.5 rounded-full vision-glass text-ink font-bold text-sm hover:bg-white transition-all" data-i18n="heroCtaSecondary">
-              7 días gratis · luego $2.99/mes
+            <a href="beta.html" class="touch-pill w-full sm:w-auto px-6 py-3.5 rounded-full bg-cobalt text-white font-bold text-sm shadow-vision hover:bg-ink transition-all" data-i18n="heroCtaBeta">
+              Centro Oficial Beta Android
+            </a>
+            <a id="google-play-store-btn" href="#precios" aria-disabled="true" class="touch-pill w-full sm:w-auto px-5 py-3.5 rounded-full vision-glass-strong text-ink font-bold text-xs sm:text-sm border border-black/10 opacity-85 transition-all">
+              <span>▶</span>
+              <span class="ml-1.5" data-i18n="heroGooglePlayBtn">Google Play (Próximamente)</span>
             </a>
           </div>
 
-          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs font-semibold text-slatebody">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emeraldcalm/15 text-emeraldcalm font-extrabold border border-emeraldcalm/25" data-i18n="heroStatTrial">🎁 7 días gratis (luego $2.99/mes)</span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat1">✓ SOS de 2 segundos</span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat2">✓ Hasta 5 familiares gratis</span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 border border-white" data-i18n="heroStat3">✓ Cancela cuando quieras</span>
+          <p id="google-play-store-note" class="text-xs font-semibold text-slatebody"></p>
+
+          <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs font-semibold text-ink">
+            <a href="#precios" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emeraldcalm/15 text-emeraldcalm font-extrabold border border-emeraldcalm/25 hover:bg-emeraldcalm/20 transition-colors" data-i18n="heroStatTrial">🎁 7 días gratis · luego $2.99/mes</a>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/85 border border-black/5" data-i18n="heroStat1">✓ SOS manteniendo 2s + 911</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/85 border border-black/5" data-i18n="heroStat2">✓ Hasta 5 familiares incluidos</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/85 border border-black/5" data-i18n="heroStat3">✓ Cancela cuando quieras</span>
           </div>
         </div>
 
-        <div class="lg:col-span-6 hidden lg:flex flex-col items-end justify-end min-h-[420px]">
-          <div class="vision-glass rounded-3xl px-5 py-3.5 max-w-xs text-right">
+        <div class="lg:col-span-5 hidden lg:flex flex-col items-end justify-end min-h-[400px]">
+          <div class="vision-glass-strong rounded-3xl px-5 py-4 max-w-xs text-right space-y-2">
             <p class="text-[11px] font-bold uppercase tracking-wider text-cobalt" data-i18n="hero3dLabel">Escultura 3D en vivo</p>
-            <p class="text-xs text-slatebody mt-1" data-i18n="hero3dDesc">Orbe iridiscente de calma renderizado con shader GLSL en Three.js.</p>
-            <button type="button" onclick="toggleExplore3D(true)" class="mt-2.5 px-3.5 py-1.5 rounded-full bg-ink text-white text-[11px] font-bold hover:bg-cobalt transition-colors" data-i18n="btnExplore3D">
+            <p class="text-xs text-slatebody" data-i18n="hero3dDesc">Orbe iridiscente de tranquilidad renderizado en Three.js con modo accesible sin WebGL.</p>
+            <button type="button" onclick="toggleExplore3D(true)" class="touch-pill px-4 py-1.5 rounded-full bg-ink text-white text-xs font-bold hover:bg-cobalt transition-colors" data-i18n="btnExplore3D">
               Explorar 3D (360°)
             </button>
           </div>
@@ -569,30 +636,34 @@
     </section>
 
     <!-- ==================== 3. TWIN 3D SMARTPHONE SIMULATOR (EDUARDO <-> MARÍA) ==================== -->
-    <section id="la-app" data-scene-trigger="0" class="py-20 lg:py-28 px-5 sm:px-8">
+    <section id="la-app" data-scene-trigger="0" class="py-16 lg:py-24 px-5 sm:px-8">
       <div class="max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="simEyebrow">La App · Teléfonos Gemelos en Vivo</span>
+        <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="simEyebrow">La App · Teléfonos Gemelos Sincronizados</span>
           <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="simTitle">
             Lo que toca Eduardo llega al instante a María.
           </h2>
           <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="simSubtitle">
-            Prueba tocar "Estoy muy bien hoy", hablar con el asistente de voz o mantener SOS (2s) en el teléfono de Eduardo y observa cómo vibra y se actualiza el panel familiar de María al instante.
+            Prueba tocar "Estoy muy bien hoy", confirmar una medicina, hablar con el asistente de voz o mantener SOS (2s) en el teléfono de Eduardo y observa cómo se actualiza el panel familiar de María.
           </p>
 
-          <!-- 3 Screen Selector Tabs for Eduardo's Phone -->
-          <div class="mt-7 inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-full vision-glass">
+          <!-- 4 Screen Selector Tabs for Eduardo's Phone -->
+          <div class="mt-7 inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-3xl sm:rounded-full vision-glass">
             <button type="button" onclick="switchPhoneScreen('home')" id="phone-tab-home"
-              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all" data-i18n="phoneTab1">
+              class="touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all" data-i18n="phoneTab1">
               1. Inicio ("Hola, Eduardo")
             </button>
             <button type="button" onclick="switchPhoneScreen('welcome')" id="phone-tab-welcome"
-              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab2">
+              class="touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab2">
               2. Bienvenida
             </button>
             <button type="button" onclick="switchPhoneScreen('scam')" id="phone-tab-scam"
-              class="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab3">
+              class="touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab3">
               3. Escudo Estafas
+            </button>
+            <button type="button" onclick="switchPhoneScreen('meds')" id="phone-tab-meds"
+              class="touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all" data-i18n="phoneTab4">
+              4. Medicinas
             </button>
           </div>
         </div>
@@ -889,6 +960,34 @@
                     </div>
                   </div>
 
+                  <!-- ================= SCREEN 4: MEDICATIONS (SYNCED WITH MARÍA) ================= -->
+                  <div id="screen-meds" class="hidden flex-1 flex flex-col justify-between overflow-hidden">
+                    <div class="px-4 pt-2 pb-3 overflow-y-auto space-y-2.5">
+                      <div class="flex items-center gap-2.5">
+                        <button type="button" onclick="switchPhoneScreen('home')" class="w-8 h-8 rounded-full bg-white shadow-sm border border-black/5 flex items-center justify-center text-ink font-bold">←</button>
+                        <div>
+                          <p class="text-xs font-extrabold text-ink" data-i18n="phoneMedsTitle">MIS MEDICAMENTOS</p>
+                          <p class="text-[10px] text-slatebody" data-i18n="phoneMedsSub">Datos de ejemplo · Sincroniza con María</p>
+                        </div>
+                      </div>
+
+                      <div id="phone-meds-list" class="space-y-2"></div>
+
+                      <a href="#medicamentos" class="block p-2.5 rounded-2xl bg-cobalt/10 border border-cobalt/20 text-center text-[10.5px] font-extrabold text-cobalt hover:bg-cobalt hover:text-white transition-colors" data-i18n="phoneMedsOpenFull">
+                        Ir al Centro de Medicamentos completo ↓
+                      </a>
+
+                      <p class="text-[9.5px] text-slatebody leading-snug text-center" data-i18n="phoneMedsDisclaimer">
+                        Recordatorio organizativo. No sustituye indicaciones médicas ni modifica dosis.
+                      </p>
+                    </div>
+
+                    <div class="px-3 py-2 bg-white border-t border-black/5 flex items-center justify-between text-[9.5px] font-bold">
+                      <span class="text-emeraldcalm" data-i18n="phoneMedsFooterNote">✓ Sincronizado con María</span>
+                      <button type="button" onclick="switchPhoneScreen('home')" class="text-cobalt" data-i18n="phoneMedsBackHome">Volver a Inicio</button>
+                    </div>
+                  </div>
+
                   <!-- Internal Toast -->
                   <div id="phone-toast" class="hidden absolute bottom-16 left-3 right-3 z-30 px-3.5 py-2.5 rounded-2xl bg-ink/95 text-white text-[11px] font-semibold text-center shadow-lg"></div>
                 </div>
@@ -1039,115 +1138,727 @@
       </div>
     </section>
 
-    <!-- ==================== 4. LIVE ANTI-SCAM LAB & SAFE ZONE CONTROL ==================== -->
-    <section id="escudo" data-scene-trigger="1" class="py-20 lg:py-28 px-5 sm:px-8">
-      <div class="max-w-7xl mx-auto space-y-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="labEyebrow">Pruébalo en vivo</span>
-          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="labTitle">
-            Escudo Anti-Estafas y Zona Segura.
+    <!-- ==================== 3.5. CENTRO DE TRANQUILIDAD FAMILIAR: "¿CÓMO ESTÁ MI FAMILIAR HOY?" ==================== -->
+    <section id="panel-familiar" class="py-16 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-7">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="peaceEyebrow">
+            Centro de Tranquilidad Familiar · Panel Demostrativo
+          </span>
+          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="peaceTitle">
+            ¿Cómo está mi familiar hoy?
           </h2>
-          <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="labSubtitle">
-            Prueba un mensaje de estafa y mira cómo el Escudo 3D desintegra las partículas de amenaza en vivo y avisa al teléfono de María.
+          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="peaceSubtitle">
+            Un solo vistazo claro con indicadores verdes, amarillos, rojos y aviso explícito de «Sin registro» cuando falta información. Se actualiza en vivo cuando interactúas con las demostraciones de Eduardo.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <!-- Anti-Scam Lab -->
-          <div class="lg:col-span-7 vision-glass rounded-[36px] p-7 sm:p-9 flex flex-col justify-between reveal">
-            <div>
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="labBadge">
-                Escena 2 · Escudo 3D Reactivo
+        <!-- Scenario Selector + Honesty Rule Banner -->
+        <div class="vision-glass-strong rounded-[32px] p-6 sm:p-8 space-y-6 reveal">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" id="peace-btn-live" onclick="setPeaceCenterScenario('live')" class="touch-pill px-4 py-2 rounded-full bg-ink text-white text-xs font-extrabold shadow-sm" data-i18n="peaceBtnLive">
+                1. En vivo (Sincronizado con demos)
+              </button>
+              <button type="button" id="peace-btn-attention" onclick="setPeaceCenterScenario('attention')" class="touch-pill px-4 py-2 rounded-full bg-white/85 text-ink border border-black/10 text-xs font-bold" data-i18n="peaceBtnAttention">
+                2. Atención (Omisión y batería baja)
+              </button>
+              <button type="button" id="peace-btn-missing" onclick="setPeaceCenterScenario('missing')" class="touch-pill px-4 py-2 rounded-full bg-white/85 text-ink border border-black/10 text-xs font-bold" data-i18n="peaceBtnMissing">
+                3. Datos ausentes («Sin registro»)
+              </button>
+              <button type="button" id="peace-btn-emergency" onclick="setPeaceCenterScenario('emergency')" class="touch-pill px-4 py-2 rounded-full bg-white/85 text-ink border border-black/10 text-xs font-bold" data-i18n="peaceBtnEmergency">
+                4. Alerta SOS prioritaria
+              </button>
+            </div>
+
+            <!-- Traffic-Light Legend -->
+            <div class="flex flex-wrap items-center gap-3 text-xs font-bold text-ink">
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full status-dot-green"></span><span data-i18n="legendGreen">Verde: Confirmado</span></span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full status-dot-yellow"></span><span data-i18n="legendYellow">Amarillo: Revisar</span></span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full status-dot-red"></span><span data-i18n="legendRed">Rojo: Prioritario</span></span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full status-dot-none"></span><span data-i18n="legendNone">Gris: Sin registro</span></span>
+            </div>
+          </div>
+
+          <!-- Mandatory Transparency Principle -->
+          <div class="p-4 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p class="text-xs sm:text-sm font-semibold leading-relaxed" data-i18n="peaceHonestyRule">
+              🛡️ Regla de transparencia: Cuando un dato no ha sido registrado hoy, el panel muestra «Sin registro». Guardian Senior AI nunca interpreta la falta de información como confirmación de que todo está bien.
+            </p>
+            <span class="shrink-0 px-3 py-1 rounded-full bg-white/15 text-[11px] font-extrabold" data-i18n="demoFictionalBadge">Datos ficticios de ejemplo</span>
+          </div>
+
+          <!-- 12 Live Indicator Cards -->
+          <div id="peace-center-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5"></div>
+
+          <!-- 13th Indicator: Smart Daily Summary -->
+          <div class="p-5 rounded-3xl bg-cobalt/8 border border-cobalt/20 space-y-1.5">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="peaceSummaryLabel">Resumen inteligente del día</p>
+            <p id="peace-center-summary" class="text-xs sm:text-sm font-semibold text-ink leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EMERGENCIAS SOS, ESCUDO ANTIESTAFAS Y ZONA SEGURA GPS ==================== -->
+    <section id="escudo" data-scene-trigger="1" class="py-16 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="labEyebrow">Seguridad Activa · Pruébalo en vivo</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="labTitle">
+            Emergencias SOS, Escudo Antiestafas y Zona Segura GPS.
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="labSubtitle">
+            Explora cómo funcionan las alertas de emergencia con respaldo sin conexión, el análisis multicapa de mensajes sospechosos y el perímetro GPS con confirmación de dos lecturas.
+          </p>
+        </div>
+
+        <!-- Block 4A: Emergencias y Botón SOS (Sección 2) -->
+        <div id="emergencias-sos" class="vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-6 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+            <div class="lg:col-span-7 space-y-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-coral/12 text-coral text-[11px] font-extrabold uppercase tracking-wider" data-i18n="sosSecBadge">
+                Emergencias y Botón SOS · Protección de 2 segundos
               </span>
-              <h3 class="mt-2.5 text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="labCardTitle">Laboratorio Anti-Estafas</h3>
-              <p class="mt-1.5 text-sm text-slatebody" data-i18n="labCardDesc">
-                Prueba un mensaje y mira cómo el Escudo 3D frena los fragmentos de riesgo en el fondo antes de escalar al análisis con IA.
+              <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="sosSecTitle">
+                Respuesta rápida para la familia y acceso directo al 911
+              </h3>
+              <p class="text-sm text-slatebody leading-relaxed" data-i18n="sosSecDesc">
+                Diseñado con botones grandes para evitar toques accidentales y mantener informados a los contactos de emergencia incluso si falla momentáneamente la red.
               </p>
 
-              <!-- 3 Preset buttons -->
-              <div class="mt-4 flex flex-wrap gap-2">
-                <button type="button" onclick="fillScamPreset('otp')" class="px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetOtp">
-                  Código OTP
-                </button>
-                <button type="button" onclick="fillScamPreset('link')" class="px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetLink">
-                  Enlace sospechoso
-                </button>
-                <button type="button" onclick="fillScamPreset('family')" class="px-3.5 py-2 rounded-full bg-white hover:bg-emeraldcalm hover:text-white text-ink text-xs font-bold border border-black/5 shadow-sm transition-all" data-i18n="presetFamily">
-                  Mensaje familiar
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-ink font-medium">
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat1">✓ Botón SOS manteniendo presionado 2 segundos (evita activaciones por error)</div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat2">✓ Envío de alertas al círculo familiar con última ubicación disponible</div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat3">✓ Notificaciones prioritarias, alertas en pantalla bloqueada y segundo plano</div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat4">✓ Acceso rápido al 911 y botón independiente para avisar a la familia</div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat5">✓ Contactos de emergencia configurables e historial completo de alertas</div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5" data-i18n="sosFeat6">✓ Registro local de alertas pendientes sin internet y sincronización al reconectar</div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-xs text-ink leading-relaxed" data-i18n="sosHonestyNote">
+                <strong>Nota importante sobre recepción y sonido:</strong> El envío y la recepción de alertas y alarmas sonoras críticas dependen de la conexión a internet, la batería, los permisos otorgados y la configuración del dispositivo. Aunque la app solicita permisos prioritarios, no es posible garantizar que las alarmas superarán siempre el modo Silencio o No molestar en todos los modelos de teléfono. En peligro inmediato, llama siempre al 911.
+              </div>
+            </div>
+
+            <!-- Interactive Offline SOS Queue Simulator -->
+            <div id="sos-offline-demo" class="lg:col-span-5 p-6 rounded-3xl bg-porcelain/95 border border-black/8 space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <h4 class="text-base font-display font-extrabold text-ink" data-i18n="sosDemoTitle">Simulador de Cola SOS Sin Internet</h4>
+                <span class="px-2.5 py-0.5 rounded-full bg-cobalt/12 text-cobalt text-[10px] font-extrabold" data-i18n="interactiveBadge">Interactivo</span>
+              </div>
+              <p class="text-xs text-slatebody leading-relaxed" data-i18n="sosDemoSub">
+                Apaga la conexión simulada, dispara una alerta SOS para ver cómo se resguarda localmente y vuelve a conectar internet para enviarla a María.
+              </p>
+
+              <div class="flex flex-wrap gap-2">
+                <button type="button" id="sos-conn-toggle-btn" onclick="toggleSosConnectionDemo()"></button>
+                <button type="button" onclick="triggerSosQueueDemo()" class="touch-pill px-4 py-2 rounded-full bg-coral hover:bg-red-700 text-white text-xs font-extrabold shadow-sm transition-colors" data-i18n="sosDemoTriggerBtn">
+                  🚨 Enviar SOS de prueba
                 </button>
               </div>
 
-              <div class="mt-4 space-y-3">
-                <textarea id="scam-lab-input" rows="3" data-i18n-placeholder="labPlaceholder" placeholder="Pega aquí un SMS o mensaje de WhatsApp para analizarlo..."
-                  class="w-full p-4 rounded-2xl bg-white/90 border border-black/10 text-sm text-ink focus:outline-none focus:border-cobalt resize-none"></textarea>
+              <p id="sos-queue-status" class="text-xs font-extrabold text-cobalt"></p>
+              <div id="sos-demo-history" class="space-y-2"></div>
+            </div>
+          </div>
+        </div>
 
-                <button type="button" onclick="runScamLabAnalysis()" class="w-full sm:w-auto px-7 py-3 rounded-full bg-cobalt text-white font-bold text-sm shadow-lg shadow-cobalt/25 hover:bg-skysoft transition-all" data-i18n="labAnalyzeBtn">
+        <!-- Block 4B & 4C: Anti-Scam Lab + 3D Safe Zone Control -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Anti-Scam Lab (Sección 4) -->
+          <div class="lg:col-span-7 vision-glass-strong rounded-[36px] p-7 sm:p-9 flex flex-col justify-between space-y-5 reveal">
+            <div class="space-y-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="labBadge">
+                Escena 2 · Escudo Inteligente Antiestafas
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="labCardTitle">Laboratorio Antiestafas Multicapa</h3>
+              <p class="text-sm text-slatebody leading-relaxed" data-i18n="labCardDesc">
+                Combina reglas locales inmediatas y análisis adicional con inteligencia artificial para evaluar mensajes copiados manualmente, capturas de pantalla y notificaciones compatibles (cuando el usuario concede permiso), ofreciendo advertencias claras, qué hacer y aviso familiar cuando corresponde.
+              </p>
+
+              <!-- What it detects tags -->
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-bold text-ink">
+                <span class="px-2.5 py-1 rounded-full bg-porcelain border border-black/5" data-i18n="scamTag1">Enlaces fraudulentos</span>
+                <span class="px-2.5 py-1 rounded-full bg-porcelain border border-black/5" data-i18n="scamTag2">Suplantación bancaria y códigos OTP</span>
+                <span class="px-2.5 py-1 rounded-full bg-porcelain border border-black/5" data-i18n="scamTag3">Medicare e instituciones de gobierno</span>
+                <span class="px-2.5 py-1 rounded-full bg-porcelain border border-black/5" data-i18n="scamTag4">Suplantación de familiares y dinero</span>
+                <span class="px-2.5 py-1 rounded-full bg-porcelain border border-black/5" data-i18n="scamTag5">Amenazas, urgencia o pedir secretos</span>
+              </div>
+
+              <!-- 5 Interactive Preset Buttons -->
+              <div class="pt-1 flex flex-wrap gap-2">
+                <button type="button" onclick="fillScamPreset('otp')" class="touch-pill px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/10 shadow-sm transition-all" data-i18n="presetOtp">
+                  1. Estafa bancaria / OTP
+                </button>
+                <button type="button" onclick="fillScamPreset('impersonation')" class="touch-pill px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/10 shadow-sm transition-all" data-i18n="presetImpersonation">
+                  2. Falso familiar / Secreto
+                </button>
+                <button type="button" onclick="fillScamPreset('medicare')" class="touch-pill px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/10 shadow-sm transition-all" data-i18n="presetMedicare">
+                  3. Medicare / Gobierno
+                </button>
+                <button type="button" onclick="fillScamPreset('link')" class="touch-pill px-3.5 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-xs font-bold border border-black/10 shadow-sm transition-all" data-i18n="presetLink">
+                  4. Premio falso / Enlace
+                </button>
+                <button type="button" onclick="fillScamPreset('family')" class="touch-pill px-3.5 py-2 rounded-full bg-white hover:bg-emeraldcalm hover:text-white text-ink text-xs font-bold border border-black/10 shadow-sm transition-all" data-i18n="presetFamily">
+                  5. Mensaje familiar legítimo
+                </button>
+              </div>
+
+              <div class="space-y-3">
+                <label for="scam-lab-input" class="sr-only" data-i18n="labPlaceholder">Escribe o pega un mensaje para analizarlo</label>
+                <textarea id="scam-lab-input" rows="3" data-i18n-placeholder="labPlaceholder" placeholder="Pega aquí un SMS o mensaje para probar el detector..."
+                  class="w-full p-4 rounded-2xl bg-white border border-black/15 text-sm text-ink focus:outline-none focus:border-cobalt resize-none"></textarea>
+
+                <button type="button" onclick="runScamLabAnalysis()" class="touch-pill w-full sm:w-auto px-7 py-3 rounded-full bg-cobalt text-white font-bold text-sm shadow-lg shadow-cobalt/25 hover:bg-ink transition-all" data-i18n="labAnalyzeBtn">
                   🛡️ Analizar mensaje
                 </button>
               </div>
             </div>
 
-            <div class="mt-4 space-y-3">
-              <div id="scam-lab-verdict" class="hidden p-4 rounded-2xl bg-white border border-black/5 shadow-sm"></div>
-              <p class="text-[11px] text-slatebody" data-i18n="labDemoNote">
-                Nota: esta demostración en el navegador simula localmente el filtro por capas de la app.
+            <div class="space-y-3">
+              <div id="scam-lab-verdict" class="hidden p-4 rounded-2xl bg-white border border-black/10 shadow-sm"></div>
+              <p class="text-xs text-slatebody leading-relaxed" data-i18n="labDemoNote">
+                <strong>Alcance real:</strong> El escudo es una herramienta preventiva de orientación. No bloquea todas las llamadas telefónicas, no lee conversaciones privadas fuera de las notificaciones autorizadas o textos enviados por el usuario y ningún sistema puede garantizar la detección del 100% de las estafas. Los códigos de 4 o más dígitos se ocultan automáticamente como <code>[protegido]</code> antes de procesarse.
               </p>
             </div>
           </div>
 
-          <!-- Safe Zone Control -->
-          <div id="zona-segura" class="lg:col-span-5 vision-glass rounded-[36px] p-7 sm:p-9 flex flex-col justify-between reveal" data-scene-trigger="2">
+          <!-- Safe Zone Control 3D (Sección 3) -->
+          <div id="zona-segura" class="lg:col-span-5 vision-glass-strong rounded-[36px] p-7 sm:p-9 flex flex-col justify-between space-y-5 reveal" data-scene-trigger="2">
             <div class="space-y-4">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-skysoft/20 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="geoBadge">
-                Escena 3 · Diorama GPS 3D
-              </span>
-              <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="geoTitle">Control de Zona Segura</h3>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-skysoft/20 text-cobalt text-[11px] font-extrabold uppercase tracking-wider" data-i18n="geoBadge">
+                  Escena 3 · GPS y Zona Segura (50–500 m)
+                </span>
+                <button type="button" id="geo-tracking-toggle" onclick="toggleSafeZoneTrackingDemo()"></button>
+              </div>
+
+              <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="geoTitle">Localización GPS y Perímetro Configurable</h3>
               <p class="text-sm text-slatebody leading-relaxed" data-i18n="geoDesc">
-                Alterna entre estar en casa y salir de la zona. El diorama 3D, el orbe y ambos teléfonos (Eduardo y María) se actualizan al instante.
+                Configura la zona por dirección o ubicación actual con nombre personalizado (50 a 500 metros). Para reducir falsas alarmas, la salida se confirma tras dos lecturas consecutivas fuera del área y solo se comparte con familiares autorizados.
               </p>
 
+              <!-- Configurable Radius Slider (50 to 500m) -->
+              <div class="p-3.5 rounded-2xl bg-porcelain border border-black/5 space-y-2">
+                <div class="flex items-center justify-between text-xs font-extrabold text-ink">
+                  <span data-i18n="geoZoneNameLabel">Zona: «Casa Jardín» (Dato ficticio)</span>
+                  <span id="geo-radius-val" class="text-cobalt">150 m</span>
+                </div>
+                <input id="geo-radius-slider" type="range" min="50" max="500" step="25" value="150" oninput="updateSafeZoneRadiusDemo(this.value)" class="gsai-slider" aria-label="Radio de Zona Segura entre 50 y 500 metros" />
+                <div class="flex justify-between text-[10.5px] font-semibold text-slatebody">
+                  <span>50 m</span>
+                  <span data-i18n="geoRadiusHint">Radio configurable</span>
+                  <span>500 m</span>
+                </div>
+              </div>
+
+              <!-- 3-Step Two-Reading Confirmation Controls -->
               <div class="p-1.5 rounded-2xl bg-ice border border-black/5 grid grid-cols-1 gap-1.5">
-                <button type="button" id="geo-btn-safe" onclick="setGeofenceSimulation(false)"
-                  class="py-3 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left" data-i18n="geoBtnSafe">
-                  ● En casa (Dentro de zona)
+                <button type="button" id="geo-btn-safe" onclick="setSafeZoneReadingStage(0)"
+                  class="touch-pill py-2.5 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs shadow-sm transition-all text-left justify-start" data-i18n="geoBtnSafe">
+                  ● En casa · Entrada a Zona Segura (18 m del centro)
                 </button>
-                <button type="button" id="geo-btn-alert" onclick="setGeofenceSimulation(true)"
-                  class="py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left" data-i18n="geoBtnAlert">
-                  ⚠ Salió de zona (Simular alerta)
+                <button type="button" onclick="setSafeZoneReadingStage(1)"
+                  class="touch-pill py-2.5 px-4 rounded-xl bg-white/60 hover:bg-white text-ink font-bold text-xs transition-all text-left justify-start" data-i18n="geoBtnRead1">
+                  ⏳ Simular 1.ª lectura fuera (Verificando sin falsa alarma)
+                </button>
+                <button type="button" id="geo-btn-alert" onclick="setSafeZoneReadingStage(2)"
+                  class="touch-pill py-2.5 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs transition-all text-left justify-start" data-i18n="geoBtnAlert">
+                  ⚠ Simular 2.ª lectura consecutiva fuera (Confirmar alerta)
                 </button>
               </div>
+
+              <!-- Live Fictional Telemetry Box -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5">
+                  <span class="text-[10px] font-extrabold uppercase text-slatebody block" data-i18n="geoDistTitle">Distancia al centro</span>
+                  <span id="geo-distance-val" class="font-extrabold text-ink">18 m / 150 m</span>
+                </div>
+                <div class="p-3 rounded-2xl bg-white/90 border border-black/5">
+                  <span class="text-[10px] font-extrabold uppercase text-slatebody block" data-i18n="geoStreetTitle">Calle y ciudad (si disponible)</span>
+                  <span id="geo-street-val" class="font-bold text-ink">Calle Roble 102 (Ficticio)</span>
+                </div>
+              </div>
+
+              <p id="geo-two-readings-status" class="text-xs font-semibold text-ink leading-relaxed"></p>
             </div>
 
-            <div id="geo-caregiver-alert" class="mt-5 p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all">
-              <div class="flex items-center justify-between gap-2">
-                <span id="geo-alert-badge" class="text-[11px] font-extrabold text-emeraldcalm">✓ EN CASA · ZONA SEGURA ACTIVA</span>
-                <span class="text-[10px] text-slatebody font-medium" data-i18n="geoTimeNow">Ahora</span>
+            <div class="space-y-2.5">
+              <div id="geo-caregiver-alert" class="p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all">
+                <div class="flex items-center justify-between gap-2">
+                  <span id="geo-alert-badge" class="text-[11px] font-extrabold text-emeraldcalm">✓ EN CASA · ZONA SEGURA ACTIVA</span>
+                  <button type="button" onclick="shareSimulatedRouteDemo()" class="px-3 py-1 rounded-full bg-white text-cobalt border border-cobalt/25 text-[11px] font-extrabold hover:bg-cobalt hover:text-white transition-colors" data-i18n="geoShareRouteBtn">
+                    Compartir ruta
+                  </button>
+                </div>
+                <p id="geo-alert-text" class="text-xs text-ink mt-1.5 leading-relaxed">
+                  Eduardo se encuentra dentro del perímetro seguro de Casa. Familiares autorizados sin alertas pendientes.
+                </p>
               </div>
-              <p id="geo-alert-text" class="text-xs text-ink mt-1.5 leading-relaxed">
-                Eduardo se encuentra dentro del perímetro seguro de Casa. Familiares en modo alertas sin avisos pendientes.
-              </p>
+              <p id="geo-route-share-feedback" class="hidden text-xs font-bold text-cobalt px-1"></p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 5. TRANSPARENT PRICING SECTION ==================== -->
-    <section id="precios" data-scene-trigger="3" class="py-20 lg:py-28 pb-32 px-5 sm:px-8">
-      <div class="max-w-7xl mx-auto space-y-12">
+    <!-- ==================== 5. CENTRO INTELIGENTE DE MEDICAMENTOS (SECCIÓN PRINCIPAL INDEPENDIENTE) ==================== -->
+    <section id="medicamentos" class="py-16 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-8">
         <div class="text-center max-w-3xl mx-auto reveal">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="priceEyebrow">
-            Escena 4 · Conexión Dual (1 Núcleo + hasta 5 Familiares)
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-emeraldcalm" data-i18n="medSecEyebrow">
+            Sección Principal · Organización Diaria Sincronizada
           </span>
-          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="priceTitle">
-            Empieza con 7 días gratis, precios claros
+          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="medSecTitle">
+            Centro Inteligente de Medicamentos
           </h2>
-          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="priceSubtitle">
-            Prueba todo gratis durante 7 días ($0 hoy). Después cuesta solo $2.99/mes por adulto mayor protegido, incluye hasta 5 familiares gratis y puedes cancelar cuando quieras.
+          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="medSecSubtitle">
+            Registra medicamentos con fotografía, nombre, dosis, múltiples horarios diarios y control de existencias. Cuando Eduardo confirma u omite una toma aquí abajo, el teléfono de María y el panel familiar se actualizan al instante.
           </p>
         </div>
 
-        <!-- 3 Frosted Glass Pricing Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start reveal">
+          <!-- Left: Interactive Eduardo Medication List -->
+          <div class="lg:col-span-7 vision-glass-strong rounded-[36px] p-6 sm:p-8 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="text-xl font-display font-extrabold text-ink" data-i18n="medDemoHeader">Tomas de hoy · Eduardo (Demostración)</h3>
+                <p class="text-xs text-slatebody" data-i18n="medDemoSubheader">Toca «Confirmar toma» o «Omitida» para probar la sincronización familiar.</p>
+              </div>
+              <button type="button" onclick="addSampleMedicationDemo()" class="touch-pill px-4 py-2 rounded-full bg-cobalt hover:bg-ink text-white text-xs font-extrabold transition-colors" data-i18n="medAddBtn">
+                + Agregar ejemplo
+              </button>
+            </div>
+
+            <div id="med-demo-list" class="space-y-3"></div>
+
+            <div class="p-4 rounded-2xl bg-porcelain border border-black/8 text-xs text-ink leading-relaxed" data-i18n="medLegalDisclaimer">
+              <strong>Aviso médico importante:</strong> El Centro de Medicamentos y el asistente de inteligencia artificial son herramientas de organización y recordatorio personal. No constituyen un profesional médico, no diagnostican, no recomiendan medicamentos ni modifican dosis recetadas por tu médico.
+            </div>
+          </div>
+
+          <!-- Right: María's Live Medication Mirror & Full Capabilities -->
+          <div class="lg:col-span-5 vision-glass-strong rounded-[36px] p-6 sm:p-8 space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-cobalt" data-i18n="medMariaEyebrow">Vista Familiar en Vivo · María</span>
+                <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="medMariaTitle">Seguimiento de tomas y existencias</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emeraldcalm/15 text-emeraldcalm text-[11px] font-extrabold" data-i18n="medLiveSyncBadge">⚡ Sincronizado</span>
+            </div>
+
+            <div id="med-family-mirror"></div>
+
+            <div class="space-y-2">
+              <p class="text-xs font-extrabold text-ink" data-i18n="medHistoryTitle">Historial reciente de tomas</p>
+              <div id="med-history-log" class="space-y-1.5"></div>
+            </div>
+
+            <div class="pt-2 border-t border-black/8 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-ink">
+              <span data-i18n="medCap1">✓ Fotografías de envases y pastillas</span>
+              <span data-i18n="medCap2">✓ Múltiples horarios personalizados al día</span>
+              <span data-i18n="medCap3">✓ Control de stock y avisos de pocas existencias</span>
+              <span data-i18n="medCap4">✓ Edición, eliminación e historial completo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EXPLORADOR DE SALUD, DOCUMENTOS, BIENESTAR E IA (SECCIONES 6 A 10) ==================== -->
+    <section id="salud-bienestar" class="py-16 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="suiteEyebrow">Organización Personal y Acompañamiento</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="suiteTitle">
+            Ficha Médica, Citas, Documentos, Bienestar y Voz IA.
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg" data-i18n="suiteSubtitle">
+            Selecciona cada módulo para probar sus herramientas interactivas con información ficticia de demostración y controles claros de privacidad.
+          </p>
+        </div>
+
+        <!-- 5 Accessible Large Module Tabs -->
+        <div role="tablist" aria-label="Módulos de salud y bienestar" class="flex flex-wrap justify-center gap-2 reveal">
+          <button type="button" role="tab" id="suite-tab-medcard" aria-selected="true" aria-controls="suite-panel-medcard" onclick="selectHealthSuiteTab('medcard')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabMedCard">
+            🪪 1. Ficha Médica
+          </button>
+          <button type="button" role="tab" id="suite-tab-calendar" aria-selected="false" aria-controls="suite-panel-calendar" onclick="selectHealthSuiteTab('calendar')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabCalendar">
+            📅 2. Calendario Médico
+          </button>
+          <button type="button" role="tab" id="suite-tab-documents" aria-selected="false" aria-controls="suite-panel-documents" onclick="selectHealthSuiteTab('documents')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabDocuments">
+            🗂️ 3. Documentos Médicos
+          </button>
+          <button type="button" role="tab" id="suite-tab-wellness" aria-selected="false" aria-controls="suite-panel-wellness" onclick="selectHealthSuiteTab('wellness')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabWellness">
+            💧 4. Bienestar Diario
+          </button>
+          <button type="button" role="tab" id="suite-tab-ai" aria-selected="false" aria-controls="suite-panel-ai" onclick="selectHealthSuiteTab('ai')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabAi">
+            🎙️ 5. Asistente IA por Voz
+          </button>
+        </div>
+
+        <!-- PANEL 1: FICHA MÉDICA DE EMERGENCIA (Sección 6) -->
+        <div id="suite-panel-medcard" role="tabpanel" aria-labelledby="suite-tab-medcard" class="vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-coral/12 text-coral text-xs font-extrabold" data-i18n="medCardFictionBadge">
+                PERFIL FICTICIO DE DEMOSTRACIÓN · NO PERTENECE A UNA PERSONA REAL
+              </span>
+              <h3 class="text-2xl font-display font-extrabold text-ink mt-2" data-i18n="medCardTitle">Ficha Médica de Emergencia de Acceso Rápido</h3>
+              <p class="text-sm text-slatebody mt-1" data-i18n="medCardDesc">
+                Reúne únicamente los datos que el adulto mayor o su administrador autorizado decide registrar y compartir voluntariamente para consulta rápida.
+              </p>
+            </div>
+            <button type="button" onclick="toggleMedicalCardSharePreview()" class="touch-pill px-5 py-2.5 rounded-full bg-ink hover:bg-cobalt text-white text-xs font-extrabold transition-colors" data-i18n="medCardShareBtn">
+              Vista previa para compartir tarjeta
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+            <div class="p-4 rounded-2xl bg-white border border-black/8 space-y-1">
+              <span class="text-[11px] font-extrabold uppercase text-slatebody" data-i18n="mcNameLabel">Adulto Mayor y Tipo de Sangre</span>
+              <p class="font-display font-extrabold text-ink text-base" data-i18n="mcNameVal">Eduardo Morales (Ejemplo ficticio)</p>
+              <p class="font-bold text-coral" data-i18n="mcBloodVal">Tipo de sangre registrado: O+</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-black/8 space-y-1">
+              <span class="text-[11px] font-extrabold uppercase text-slatebody" data-i18n="mcAllergyLabel">Alergias y Condiciones Registradas</span>
+              <p class="font-bold text-ink" data-i18n="mcAllergyVal">Alergias: Penicilina (Dato ficticio)</p>
+              <p class="text-slatebody font-medium" data-i18n="mcCondVal">Condición: Hipertensión controlada (Ejemplo)</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-black/8 space-y-1">
+              <span class="text-[11px] font-extrabold uppercase text-slatebody" data-i18n="mcContactLabel">Medicamentos y Contacto de Emergencia</span>
+              <p class="font-bold text-ink" data-i18n="mcMedsVal">Suplementos actuales: Vitamina D3, Magnesio</p>
+              <p class="text-cobalt font-bold" data-i18n="mcEmergVal">Contacto: María Morales (Hija · +1 803-555-0192 ficticio)</p>
+            </div>
+          </div>
+
+          <div id="medcard-share-preview" class="hidden p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/30 text-xs font-semibold text-ink" data-i18n="medCardShareOutput">
+            ✓ Resumen voluntario generado para compartir por WhatsApp o mostrar en pantalla a personal de apoyo (solo incluye campos autorizados por el usuario).
+          </div>
+        </div>
+
+        <!-- PANEL 2: CALENDARIO MÉDICO (Sección 7) -->
+        <div id="suite-panel-calendar" role="tabpanel" aria-labelledby="suite-tab-calendar" class="hidden vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="calTitle">Calendario Médico Familiar</h3>
+              <p class="text-sm text-slatebody mt-1" data-i18n="calDesc">
+                Registra médico o clínica, fecha, hora, motivo y notas adicionales. Permite editar o eliminar citas y compartirlas con los familiares autorizados.
+              </p>
+            </div>
+            <button type="button" onclick="addDemoAppointment()" class="touch-pill px-5 py-2.5 rounded-full bg-cobalt hover:bg-ink text-white text-xs font-extrabold transition-colors" data-i18n="calAddBtn">
+              + Agregar cita de ejemplo
+            </button>
+          </div>
+          <div id="calendar-demo-list" class="space-y-3"></div>
+        </div>
+
+        <!-- PANEL 3: DOCUMENTOS MÉDICOS (Sección 8) -->
+        <div id="suite-panel-documents" role="tabpanel" aria-labelledby="suite-tab-documents" class="hidden vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="docTitle">Organizador Privado de Documentos Médicos</h3>
+              <p class="text-sm text-slatebody mt-1" data-i18n="docDesc">
+                Guarda fotografías de recetas, resultados o tarjetas médicas compatibles, consúltalos cuando los necesites y elimínalos en cualquier momento.
+              </p>
+            </div>
+            <button type="button" onclick="addDemoDocument()" class="touch-pill px-5 py-2.5 rounded-full bg-cobalt hover:bg-ink text-white text-xs font-extrabold transition-colors" data-i18n="docAddBtn">
+              + Simular subida de archivo
+            </button>
+          </div>
+
+          <div id="documents-demo-list" class="space-y-2.5"></div>
+
+          <div class="p-4 rounded-2xl bg-porcelain border border-black/8 text-xs text-ink leading-relaxed" data-i18n="docPrivacyVerified">
+            <strong>Medidas de privacidad verificadas:</strong> Los archivos subidos por el usuario viajan cifrados en tránsito mediante HTTPS/TLS hacia Firebase Storage y su lectura o eliminación está restringida por Firebase Authentication y reglas de seguridad que validan la pertenencia activa al círculo familiar autorizado. No inventamos certificaciones médicas externas ni acceso público sin autenticación.
+          </div>
+        </div>
+
+        <!-- PANEL 4: BIENESTAR Y MONITOREO DIARIO (Sección 9) -->
+        <div id="suite-panel-wellness" role="tabpanel" aria-labelledby="suite-tab-wellness" class="hidden vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="wellTitle">Bienestar y Monitoreo Diario</h3>
+              <p class="text-sm text-slatebody mt-1" data-i18n="wellDesc">
+                Diferencia con total claridad los registros manuales ingresados por el adulto mayor de las mediciones automáticas del teléfono. Todo actualiza el panel «¿Cómo está mi familiar hoy?».
+              </p>
+            </div>
+            <button type="button" id="wellness-sync-btn" onclick="toggleWellnessSyncDemo()"></button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Manual: Hydration -->
+            <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-ink" data-i18n="wellWaterTitle">💧 Hidratación</span>
+                <span class="px-2 py-0.5 rounded-full bg-cobalt/10 text-cobalt text-[10px] font-extrabold" data-i18n="badgeManual">Registro manual</span>
+              </div>
+              <p id="wellness-water-val" class="text-2xl font-display font-extrabold text-ink">5 vasos</p>
+              <div class="flex gap-2">
+                <button type="button" onclick="adjustWaterDemo(-1)" class="touch-pill flex-1 rounded-xl bg-porcelain font-extrabold text-sm">−</button>
+                <button type="button" onclick="adjustWaterDemo(1)" class="touch-pill flex-1 rounded-xl bg-cobalt text-white font-extrabold text-xs">+1 vaso</button>
+              </div>
+            </div>
+
+            <!-- Manual: Sleep -->
+            <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-ink" data-i18n="wellSleepTitle">🌙 Sueño</span>
+                <span class="px-2 py-0.5 rounded-full bg-cobalt/10 text-cobalt text-[10px] font-extrabold" data-i18n="badgeManual2">Registro manual</span>
+              </div>
+              <p id="wellness-sleep-val" class="text-2xl font-display font-extrabold text-ink">7.5 h</p>
+              <div class="flex gap-2">
+                <button type="button" onclick="adjustSleepDemo(-0.5)" class="touch-pill flex-1 rounded-xl bg-porcelain font-extrabold text-sm">−0.5h</button>
+                <button type="button" onclick="adjustSleepDemo(0.5)" class="touch-pill flex-1 rounded-xl bg-cobalt text-white font-extrabold text-xs">+0.5h</button>
+              </div>
+            </div>
+
+            <!-- Manual: Mood -->
+            <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-ink" data-i18n="wellMoodTitle">😊 Ánimo</span>
+                <span class="px-2 py-0.5 rounded-full bg-cobalt/10 text-cobalt text-[10px] font-extrabold" data-i18n="badgeManual3">Registro manual</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" id="mood-btn-calm" onclick="setMoodDemo('calm')" data-i18n="moodCalm">Tranquilo</button>
+                <button type="button" id="mood-btn-happy" onclick="setMoodDemo('happy')" data-i18n="moodHappy">Animado</button>
+                <button type="button" id="mood-btn-tired" onclick="setMoodDemo('tired')" data-i18n="moodTired">Cansado</button>
+                <button type="button" id="mood-btn-none" onclick="setMoodDemo('none')" data-i18n="moodNone">Sin registro</button>
+              </div>
+            </div>
+
+            <!-- Automatic Device Sensor: Steps -->
+            <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-ink" data-i18n="wellStepsTitle">👟 Actividad</span>
+                <span class="px-2 py-0.5 rounded-full bg-emeraldcalm/15 text-emeraldcalm text-[10px] font-extrabold" data-i18n="badgeAuto">Sensor teléfono</span>
+              </div>
+              <p id="wellness-steps-val" class="text-2xl font-display font-extrabold text-emeraldcalm">3,420 pasos</p>
+              <p class="text-[11px] text-slatebody leading-snug" data-i18n="wellStepsNote">Medición automática del podómetro del teléfono cuando el dispositivo cuenta con sensor y permiso.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 5: ASISTENTE DE INTELIGENCIA ARTIFICIAL (Sección 10) -->
+        <div id="suite-panel-ai" role="tabpanel" aria-labelledby="suite-tab-ai" class="hidden vision-glass-strong rounded-[36px] p-7 sm:p-9 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="aiSecTitle">Asistente Conversacional por Voz en Lenguaje Sencillo</h3>
+              <p class="text-sm text-slatebody mt-1" data-i18n="aiSecDesc">
+                Acompaña en el día a día, lee respuestas habladas claras, ayuda a consultar recordatorios o comprender mensajes sospechosos e incluye respuestas locales limitadas cuando no hay conexión con el servicio de IA.
+              </p>
+            </div>
+            <button type="button" id="ai-mode-toggle-btn" onclick="toggleAiModeDemo()"></button>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="runAiPromptDemo('routine', true)" class="touch-pill px-4 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white border border-black/10 text-ink text-xs font-extrabold transition-colors" data-i18n="aiBtnPrompt1">
+              🔊 «¿Qué citas y medicinas tengo hoy?»
+            </button>
+            <button type="button" onclick="runAiPromptDemo('scam', true)" class="touch-pill px-4 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white border border-black/10 text-ink text-xs font-extrabold transition-colors" data-i18n="aiBtnPrompt2">
+              🔊 «Me llegó un SMS sospechoso de Medicare»
+            </button>
+            <button type="button" onclick="runAiPromptDemo('companion', true)" class="touch-pill px-4 py-2 rounded-full bg-white hover:bg-cobalt hover:text-white border border-black/10 text-ink text-xs font-extrabold transition-colors" data-i18n="aiBtnPrompt3">
+              🔊 «Dame una idea tranquila para esta tarde»
+            </button>
+          </div>
+
+          <div class="p-5 rounded-3xl bg-white border border-black/8 space-y-3">
+            <p id="ai-demo-question" class="text-xs sm:text-sm font-extrabold text-cobalt"></p>
+            <p id="ai-demo-answer" class="text-sm text-ink leading-relaxed font-medium"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. MEMORIA COGNITIVA, CÍRCULO FAMILIAR, HOGAR Y ESTADO DEL TELÉFONO (SECCIONES 12 A 15) ==================== -->
+    <section id="vida-cotidiana" class="py-16 lg:py-24 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-cobalt" data-i18n="dailyEyebrow">Participación Cotidiana y Cuidado Práctico</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="dailyTitle">
+            Memoria, Círculo Familiar, Hogar y Estado del Teléfono.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Left 7 cols: Memoria y Estimulación Cognitiva (Sección 13) -->
+          <div id="memoria" class="lg:col-span-7 vision-glass-strong rounded-[36px] p-7 sm:p-8 space-y-6 reveal">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-lavender/20 text-ink text-[11px] font-extrabold" data-i18n="memBadge">Entretenimiento Cotidiano</span>
+                <h3 class="text-2xl font-display font-extrabold text-ink mt-2" data-i18n="memTitle">Memoria, Sopa de Letras y Álbum Familiar</h3>
+              </div>
+              <button type="button" onclick="resetMemoryGameDemo()" class="touch-pill px-4 py-2 rounded-full bg-porcelain hover:bg-ink hover:text-white text-ink text-xs font-extrabold transition-colors" data-i18n="memResetBtn">
+                ↻ Reiniciar parejas
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Playable Memory Match -->
+              <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-3">
+                <div class="flex items-center justify-between">
+                  <h4 class="text-sm font-display font-extrabold text-ink" data-i18n="memPairsTitle">Juego de Encontrar Parejas</h4>
+                  <span id="memory-game-status" class="text-[11px] font-bold text-cobalt"></span>
+                </div>
+                <div id="memory-game-grid" class="grid grid-cols-4 gap-2"></div>
+              </div>
+
+              <!-- Playable Mini Word Search -->
+              <div class="p-4 rounded-3xl bg-white border border-black/8 space-y-3">
+                <h4 class="text-sm font-display font-extrabold text-ink" data-i18n="memWordsTitle">Mini Sopa de Letras (Toca cada palabra)</h4>
+                <div id="word-search-demo" class="space-y-2"></div>
+                <p class="text-[11px] text-slatebody" data-i18n="memAlbumNote">
+                  📸 Incluye también <strong>Álbum de Recuerdos Familiares</strong> con fotografías compartidas por hijos y nietos para disfrutar momentos especiales.
+                </p>
+              </div>
+            </div>
+
+            <p class="text-xs text-slatebody leading-relaxed bg-porcelain p-3.5 rounded-2xl border border-black/5" data-i18n="memDisclaimer">
+              <strong>Nota:</strong> Los juegos de memoria, sopa de letras y actividades recreativas están diseñados exclusivamente para el entretenimiento y la participación cotidiana. No prometen prevenir, diagnosticar ni tratar enfermedades cognitivas o neurológicas.
+            </p>
+          </div>
+
+          <!-- Right 5 cols: Círculo Familiar y Cuidadores (Sección 12) -->
+          <div id="circulo-familiar" class="lg:col-span-5 vision-glass-strong rounded-[36px] p-7 sm:p-8 flex flex-col justify-between space-y-5 reveal">
+            <div class="space-y-4">
+              <span class="px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold" data-i18n="circleBadge">3 Roles con Acceso Autorizado</span>
+              <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="circleTitle">Círculo Familiar y Cuidadores</h3>
+              <p class="text-sm text-slatebody leading-relaxed" data-i18n="circleDesc">
+                Cuentas diferenciadas para <strong>Adulto Mayor</strong>, <strong>Familiar</strong> y <strong>Cuidador</strong>. Vinculación privada por código QR o código temporal de 6 dígitos con autorización explícita para compartir información y contacto directo por teléfono o WhatsApp.
+              </p>
+
+              <!-- Interactive 6-digit invite simulator -->
+              <div class="p-4 rounded-3xl bg-white border border-black/8 flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-[10.5px] font-extrabold uppercase text-slatebody block" data-i18n="circleCodeLabel">Código temporal de 6 dígitos (Demo)</span>
+                  <span id="demo-invite-code" class="text-2xl font-mono font-extrabold text-cobalt tracking-wider">482-915</span>
+                </div>
+                <button type="button" onclick="generateDemoInviteCode()" class="touch-pill px-4 py-2 rounded-full bg-cobalt/12 hover:bg-cobalt hover:text-white text-cobalt text-xs font-extrabold transition-colors" data-i18n="circleNewCodeBtn">
+                  Generar código
+                </button>
+              </div>
+
+              <ul class="space-y-2 text-xs sm:text-sm text-ink font-medium">
+                <li data-i18n="circleItem1">✓ Hasta 5 familiares o cuidadores incluidos en el plan comercial actual</li>
+                <li data-i18n="circleItem2">✓ Acceso según rol autorizado, gestión de contactos y botones de llamada / WhatsApp</li>
+                <li data-i18n="circleItem3">✓ El adulto mayor conserva el control sobre las invitaciones y permisos compartidos</li>
+              </ul>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 text-xs font-bold text-emeraldcalm" data-i18n="circleLimitNote">
+              Capacidad transparente: anunciamos hasta 5 cuentas familiares o de cuidadores por adulto mayor según los parámetros verificados del plan actual.
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Seguridad en el Hogar (Sección 14) + Estado del Teléfono (Sección 15) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Home Safety Checklist -->
+          <div id="seguridad-hogar" class="lg:col-span-5 vision-glass-strong rounded-[36px] p-7 sm:p-8 flex flex-col justify-between space-y-5 reveal">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-xl sm:text-2xl font-display font-extrabold text-ink" data-i18n="homeTitle">Seguridad en el Hogar</h3>
+                <span id="home-safety-progress" class="px-3 py-1 rounded-full bg-emeraldcalm/15 text-emeraldcalm text-xs font-extrabold">2/4</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="homeDesc">
+                Rutina diaria sencilla para confirmar tranquilidad antes de dormir o salir de casa. Toca cada elemento para probar la lista:
+              </p>
+              <div id="home-safety-list" class="space-y-2"></div>
+            </div>
+
+            <p class="text-xs text-slatebody bg-porcelain p-3.5 rounded-2xl border border-black/5" data-i18n="homeManualDisclaimer">
+              <strong>Aclaración importante:</strong> Esta lista consiste en comprobaciones manuales realizadas por el propio usuario como recordatorio cotidiano; no está conectada a sensores automáticos de puertas, gas ni electricidad del hogar.
+            </p>
+          </div>
+
+          <!-- Phone Status & Manufacturer Battery Guide -->
+          <div id="estado-telefono" class="lg:col-span-7 vision-glass-strong rounded-[36px] p-7 sm:p-8 space-y-5 reveal">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-xl sm:text-2xl font-display font-extrabold text-ink" data-i18n="phoneStatTitle">Estado del Teléfono y Guía por Fabricante</h3>
+                <p class="text-xs sm:text-sm text-slatebody mt-0.5" data-i18n="phoneStatDesc">
+                  Monitorea batería, avisos de batería baja, conexión, sincronización y configuración en segundo plano.
+                </p>
+              </div>
+              <span id="phone-demo-bat-label" class="px-3.5 py-1.5 rounded-full bg-ink text-white font-mono text-sm font-extrabold">86%</span>
+            </div>
+
+            <div class="space-y-2">
+              <label for="phone-bat-slider" class="text-xs font-bold text-ink block" data-i18n="phoneBatSliderLabel">Desliza para simular nivel de batería (prueba bajar de 20%):</label>
+              <input id="phone-bat-slider" type="range" min="10" max="100" step="2" value="86" oninput="updateBatteryDemo(this.value)" class="gsai-slider" />
+              <div id="phone-demo-bat-alert"></div>
+            </div>
+
+            <div class="space-y-2.5 pt-1">
+              <p class="text-xs font-extrabold text-ink" data-i18n="brandGuideTitle">Recomendaciones de ahorro de batería según fabricante:</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" id="brand-btn-samsung" onclick="selectManufacturerGuide('samsung')">Samsung</button>
+                <button type="button" id="brand-btn-xiaomi" onclick="selectManufacturerGuide('xiaomi')">Xiaomi / POCO</button>
+                <button type="button" id="brand-btn-oneplus" onclick="selectManufacturerGuide('oneplus')">OnePlus / OPPO</button>
+                <button type="button" id="brand-btn-motorola" onclick="selectManufacturerGuide('motorola')">Motorola / Pixel</button>
+              </div>
+              <div id="manufacturer-guide-box" class="p-4 rounded-2xl bg-white border border-black/8"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PRÓXIMAS FUNCIONES EN DESARROLLO (SECCIÓN 16) ==================== -->
+    <section id="proximamente" class="py-14 lg:py-20 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto vision-glass-strong rounded-[36px] p-7 sm:p-10 space-y-6 reveal">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-xs font-extrabold uppercase tracking-wider" data-i18n="futureEyebrow">
+              Hoja de Ruta · Próximas Funciones
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-display font-extrabold text-ink mt-2" data-i18n="futureTitle">
+              Innovaciones futuras en desarrollo por RubioIIA Services LLC
+            </h2>
+          </div>
+          <span class="self-start md:self-auto px-3.5 py-1.5 rounded-full bg-amber-500/15 text-amber-900 text-xs font-extrabold" data-i18n="futureStatusBadge">
+            En desarrollo · No incluidas en la versión actual
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-5 rounded-3xl bg-white/90 border border-black/8 space-y-2">
+            <span class="text-xl">⌚</span>
+            <h3 class="text-base font-display font-extrabold text-ink" data-i18n="fut1Title">Relojes Inteligentes y SOS en Muñeca</h3>
+            <p class="text-xs text-slatebody leading-relaxed" data-i18n="fut1Desc">Integración futura con smartwatches compatibles para enviar alertas SOS desde la muñeca.</p>
+          </div>
+          <div class="p-5 rounded-3xl bg-white/90 border border-black/8 space-y-2">
+            <span class="text-xl">🔐</span>
+            <h3 class="text-base font-display font-extrabold text-ink" data-i18n="fut2Title">Palabra Secreta Familiar y Anti-Clonación</h3>
+            <p class="text-xs text-slatebody leading-relaxed" data-i18n="fut2Desc">Verificación adicional de identidad familiar, palabra clave acordada y protección avanzada frente a intentos de clonación de voz.</p>
+          </div>
+          <div class="p-5 rounded-3xl bg-white/90 border border-black/8 space-y-2">
+            <span class="text-xl">🧠</span>
+            <h3 class="text-base font-display font-extrabold text-ink" data-i18n="fut3Title">Detección Avanzada de Manipulación Emocional</h3>
+            <p class="text-xs text-slatebody leading-relaxed" data-i18n="fut3Desc">Nuevas capas de análisis para advertir sobre tácticas complejas de presión psicológica o ingeniería social.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. PRECIOS CONFIGURABLES Y PREGUNTAS FRECUENTES (SECCIÓN 17) ==================== -->
+    <section id="precios" data-scene-trigger="3" class="py-20 lg:py-28 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="priceEyebrow">
+            Escena 4 · Conexión Dual (1 Adulto Mayor + hasta 5 Familiares)
+          </span>
+          <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="priceTitle">
+            Empieza con 7 días gratis, precios transparentes
+          </h2>
+          <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="priceSubtitle">
+            Cuenta con funciones básicas gratuitas y prueba Premium de 7 días sin costo inicial ($0 hoy). Después, la tarifa publicada actual es de $2.99/mes por adulto mayor protegido con hasta 5 familiares incluidos, cancelando cuando quieras en Google Play.
+          </p>
+        </div>
+
+        <!-- 3 Frosted Glass Pricing Cards (Synced via site-config.js) -->
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch pt-2">
           <!-- Card 1: Featured -->
           <div class="pricing-card pricing-card-featured reveal relative vision-glass-strong rounded-[32px] p-7 sm:p-8 flex flex-col justify-between lg:-translate-y-2">
@@ -1157,13 +1868,13 @@
             <div class="space-y-5 pt-1">
               <div>
                 <span class="px-3 py-1 rounded-full bg-cobalt/12 text-cobalt text-[11px] font-extrabold" data-i18n="card1Badge">
-                  Plan por dispositivo protegido
+                  Plan por adulto mayor protegido
                 </span>
               </div>
               <div>
                 <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="card1Title">Adulto Mayor Protegido</h3>
                 <div class="mt-3 flex items-baseline gap-1.5">
-                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink">$2.99</span>
+                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink" data-price-base>$2.99</span>
                   <span class="text-sm font-bold text-slatebody" data-i18n="perMonth">/ mes</span>
                 </div>
                 <p class="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-emeraldcalm/12 text-emeraldcalm text-xs font-extrabold" data-i18n="card1TrialNote">
@@ -1171,14 +1882,14 @@
                 </p>
               </div>
               <ul class="space-y-2.5 text-sm text-ink font-medium">
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f1">Asistente por voz y chequeo diario simple</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f2">Escudo Estafas en tiempo real</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f3">Alertas GPS de Zona Segura</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f4">Botón SOS (mantener 2s) + acceso a 911</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f5">Interfaz bilingüe ES / EN sin anuncios</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f1">Botón SOS (2s), Zona Segura GPS (50–500 m) y Escudo Antiestafas</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f2">Centro de Medicamentos, Ficha, Calendario y Documentos Médicos</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f3">Bienestar diario, Asistente por voz y Juegos de Memoria</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f4">Panel «¿Cómo está mi familiar hoy?» para hasta 5 familiares</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c1f5">Interfaz bilingüe ES / EN · 100% libre de anuncios</span></li>
               </ul>
             </div>
-            <button type="button" onclick="openAccessModal()" class="mt-7 w-full py-3.5 rounded-full bg-ink hover:bg-cobalt text-white font-bold text-sm transition-all shadow-md" data-i18n="card1Cta">
+            <button type="button" onclick="openAccessModal()" class="touch-pill mt-7 w-full py-3.5 rounded-full bg-ink hover:bg-cobalt text-white font-bold text-sm transition-all shadow-md" data-i18n="card1Cta">
               Empezar prueba gratis (Acceso Beta)
             </button>
           </div>
@@ -1199,14 +1910,14 @@
                 </div>
               </div>
               <ul class="space-y-2.5 text-sm text-ink font-medium">
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f1">Hasta 5 familiares o cuidadores en modo vista y alertas</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f2">Alertas SOS, avisos de estafas y chequeos diarios</span></li>
-                <li class="flex items-start gap-2"><span class="text-slatebody font-bold">•</span><span data-i18n="c2f3">Sin costo adicional por cada adulto mayor protegido</span></li>
-                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f4">Ideal para hijos, hermanos o cuidadores compartiendo el cuidado</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f1">Hasta 5 cuentas de familiares o cuidadores autorizados</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f2">Alertas SOS, avisos de estafas, tomas de medicinas y GPS</span></li>
+                <li class="flex items-start gap-2"><span class="text-slatebody font-bold">•</span><span data-i18n="c2f3">Sin cargo adicional por cada adulto mayor con plan activo</span></li>
+                <li class="flex items-start gap-2"><span class="text-emeraldcalm font-bold">•</span><span data-i18n="c2f4">Vinculación rápida mediante Código QR o código de 6 dígitos</span></li>
               </ul>
             </div>
             <div class="mt-7 py-3 px-4 rounded-2xl bg-emeraldcalm/10 text-emeraldcalm text-xs font-extrabold text-center" data-i18n="card2Footer">
-              Incluidos gratis desde los 7 días de prueba
+              Incluidos sin costo adicional desde la prueba gratuita
             </div>
           </div>
 
@@ -1221,26 +1932,26 @@
               <div>
                 <h3 class="text-2xl font-display font-extrabold text-ink" data-i18n="card3Title">Adulto Mayor Adicional</h3>
                 <div class="mt-3 flex items-baseline gap-1.5">
-                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink">+$2.99</span>
+                  <span class="text-4xl sm:text-5xl font-display font-extrabold text-ink" data-price-extra>+$2.99</span>
                   <span class="text-sm font-bold text-slatebody" data-i18n="perMonthEach">/ mes c/u</span>
                 </div>
                 <p class="mt-2 text-xs font-bold text-emeraldcalm" data-i18n="card3TrialNote">
-                  ✓ 7 días gratis incluidos · Cancela cuando quieras
+                  ✓ Perfil propio · Cancela cuando quieras
                 </p>
               </div>
               <ul class="space-y-2.5 text-sm text-ink font-medium">
-                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f1">¿Quieres proteger a mamá y papá, o a tus abuelos en casas distintas?</span></li>
-                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f2">Añade otro dispositivo con su propio Escudo, voz y GPS</span></li>
-                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f3">Incluye sus propios hasta 5 familiares observadores</span></li>
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f1">Ideal para proteger a mamá y papá o abuelos en hogares distintos</span></li>
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f2">Cada adulto mayor tiene su propia Zona Segura, medicinas y SOS</span></li>
+                <li class="flex items-start gap-2"><span class="text-cobalt font-bold">•</span><span data-i18n="c3f3">Incluye su propio círculo de hasta 5 familiares autorizados</span></li>
               </ul>
             </div>
-            <button type="button" onclick="incrementCalculatorTo(2)" class="mt-7 w-full py-3.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink border border-black/10 font-bold text-sm transition-all shadow-sm" data-i18n="card3Cta">
+            <button type="button" onclick="incrementCalculatorTo(2)" class="touch-pill mt-7 w-full py-3.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink border border-black/10 font-bold text-sm transition-all shadow-sm" data-i18n="card3Cta">
               Calcular para 2 o más
             </button>
           </div>
         </div>
 
-        <!-- Interactive Pricing Calculator (1 to 5 seniors) -->
+        <!-- Interactive Pricing Calculator (Monthly + Calculated Annual Equivalent vs Real Annual Plan) -->
         <div id="calculadora-precios" class="max-w-4xl mx-auto reveal vision-glass-strong rounded-[36px] p-7 sm:p-10 space-y-6">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="flex-1 space-y-2">
@@ -1256,42 +1967,41 @@
 
             <div class="inline-flex items-center gap-4 p-2 rounded-full bg-white shadow-sm border border-black/5 self-start md:self-auto">
               <button type="button" id="calc-minus" onclick="changeSeniorCount(-1)" data-i18n-aria="calcMinusAria" aria-label="Disminuir"
-                class="w-10 h-10 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
+                class="w-11 h-11 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
                 −
               </button>
               <span id="calc-count" class="w-8 text-center font-display font-extrabold text-2xl text-ink">1</span>
               <button type="button" id="calc-plus" onclick="changeSeniorCount(1)" data-i18n-aria="calcPlusAria" aria-label="Aumentar"
-                class="w-10 h-10 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
+                class="w-11 h-11 rounded-full bg-ice hover:bg-cobalt hover:text-white text-ink font-extrabold text-xl flex items-center justify-center transition-colors">
                 +
               </button>
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcMonthlyLabel">Después de 7 días gratis</p>
+            <div class="p-5 rounded-3xl bg-white/95 border border-black/5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcMonthlyLabel">Pago mensual tras 7 días gratis</p>
               <p id="calc-total" class="mt-1.5 text-3xl font-display font-extrabold text-ink">$2.99<span class="text-sm font-bold text-slatebody">/mes</span></p>
               <p class="text-[11px] text-emeraldcalm font-bold mt-1" data-i18n="calcTodayZero">$0 hoy · Cancela cuando quieras</p>
             </div>
-            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcAnnualLabel">Equivalente anual</p>
+            <div class="p-5 rounded-3xl bg-white/95 border border-black/5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcAnnualLabel">Equivalente anual calculado (12 × mes)</p>
               <p id="calc-annual" class="mt-1.5 text-3xl font-display font-extrabold text-cobalt">$35.88<span class="text-sm font-bold text-slatebody">/año</span></p>
-              <p class="text-[11px] text-slatebody mt-1" data-i18n="calcCancelNote">Sin contratos ni plazos forzosos</p>
+              <p id="calc-real-annual-note" class="text-[11px] text-slatebody mt-1 leading-snug"></p>
             </div>
-            <div class="p-5 rounded-3xl bg-white/90 border border-black/5">
+            <div class="p-5 rounded-3xl bg-white/95 border border-black/5">
               <p class="text-[11px] font-bold uppercase tracking-wider text-slatebody" data-i18n="calcFamilyLabel">Familiares incluidos</p>
               <p id="calc-family" class="mt-1.5 text-2xl sm:text-[26px] font-display font-extrabold text-emeraldcalm leading-tight">Hasta 5 familiares gratis</p>
-              <p class="text-[11px] text-slatebody mt-1" data-i18n="calcFamilyNote">5 por cada adulto mayor</p>
+              <p class="text-[11px] text-slatebody mt-1" data-i18n="calcFamilyNote">Hasta 5 por cada adulto mayor</p>
             </div>
           </div>
 
-          <!-- Trust Line + Family WhatsApp Share CTA -->
           <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3">
             <p class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emeraldcalm/10 text-emeraldcalm text-xs font-bold text-center" data-i18n="calcTrustLine">
-              ✓ 7 días gratis ($0 hoy) · Luego $2.99/mes · Cancela cuando quieras
+              ✓ 7 días gratis ($0 hoy) · Plan básico gratuito disponible · Cancela cuando quieras
             </p>
             <button type="button" onclick="sharePlanWhatsApp()"
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-extrabold shadow-md shadow-[#25D366]/25 transition-all hover:-translate-y-0.5 active:scale-95">
+              class="touch-pill gap-2 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-extrabold shadow-md shadow-[#25D366]/25 transition-all hover:-translate-y-0.5 active:scale-95">
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375h.578c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
               </svg>
@@ -1299,25 +2009,73 @@
             </button>
           </div>
 
-          <p class="text-[11px] text-slatebody text-center" data-i18n="priceFootnote">
-            Precios estimados de la aplicación móvil (impuestos o facturación de tienda pueden aplicar según la región; disponibilidad vía guardianseniorai.com).
+          <p class="text-[11px] text-slatebody text-center leading-relaxed" data-i18n="priceFootnote">
+            Nota comercial: Los precios y ofertas definitivas están sujetos a los planes activos en Google Play Billing e impuestos aplicables según país o estado. El «equivalente anual calculado» multiplica 12 meses de la tarifa mensual a modo informativo y es independiente de cualquier suscripción anual específica publicada en Google Play.
           </p>
+        </div>
+
+        <!-- Preguntas Frecuentes (FAQ) Sincronizadas -->
+        <div id="faq" class="max-w-4xl mx-auto space-y-4 reveal">
+          <div class="text-center space-y-1 pb-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="faqEyebrow">Resolvemos tus dudas</span>
+            <h3 class="text-2xl sm:text-3xl font-display font-extrabold text-ink" data-i18n="faqTitle">Preguntas Frecuentes</h3>
+          </div>
+
+          <details class="faq-item p-5">
+            <summary class="flex items-center justify-between gap-3 font-display font-extrabold text-sm sm:text-base text-ink">
+              <span data-i18n="faq1Q">¿Guardian Senior AI sustituye al médico o al 911?</span>
+              <span class="faq-chevron transition-transform text-cobalt">▾</span>
+            </summary>
+            <p class="pt-2 text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="faq1A">
+              No. Guardian Senior AI es una herramienta de apoyo familiar, organización y prevención cotidiana. No es un dispositivo médico, no diagnostica, no receta ni modifica dosis, y ante cualquier emergencia real siempre debe contactarse directamente al 911 o a los servicios locales de urgencias.
+            </p>
+          </details>
+
+          <details class="faq-item p-5">
+            <summary class="flex items-center justify-between gap-3 font-display font-extrabold text-sm sm:text-base text-ink">
+              <span data-i18n="faq2Q">¿Qué diferencia hay entre el equivalente anual calculado y una suscripción anual?</span>
+              <span class="faq-chevron transition-transform text-cobalt">▾</span>
+            </summary>
+            <p class="pt-2 text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="faq2A">
+              El equivalente anual calculado en la calculadora muestra cuánto sumarían 12 pagos mensuales consecutivos sin contrato forzoso. Una suscripción anual independiente (como el plan anual contemplado en el código de la app) solo aplica cuando está habilitada como producto anual específico dentro de Google Play Store.
+            </p>
+          </details>
+
+          <details class="faq-item p-5">
+            <summary class="flex items-center justify-between gap-3 font-display font-extrabold text-sm sm:text-base text-ink">
+              <span data-i18n="faq3Q">¿Qué ocurre si el adulto mayor no registra agua, sueño o medicamentos un día?</span>
+              <span class="faq-chevron transition-transform text-cobalt">▾</span>
+            </summary>
+            <p class="pt-2 text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="faq3A">
+              El panel familiar muestra explícitamente «Sin registro». Nunca inventamos datos ni interpretamos la falta de registros como confirmación de que todo está bien, ayudando a la familia a decidir cuándo hacer una llamada afectuosa.
+            </p>
+          </details>
+
+          <details class="faq-item p-5">
+            <summary class="flex items-center justify-between gap-3 font-display font-extrabold text-sm sm:text-base text-ink">
+              <span data-i18n="faq4Q">¿Cómo puedo cancelar la suscripción o eliminar mi cuenta y mis datos?</span>
+              <span class="faq-chevron transition-transform text-cobalt">▾</span>
+            </summary>
+            <p class="pt-2 text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="faq4A">
+              Puedes cancelar tu suscripción cuando quieras desde Google Play Store → Pagos y suscripciones. Además, puedes eliminar permanentemente tu cuenta y todos tus registros asociados desde la pestaña Perfil de la app o visitando guardianseniorai.com/delete-account.html.
+            </p>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 5.5. APP PERMISSIONS GUIDE (BILINGUAL ES/EN) ==================== -->
-    <section id="permisos" class="py-20 lg:py-24 px-5 sm:px-8">
+    <!-- ==================== 10. GUÍA DE PERMISOS DE ANDROID (BILINGÜE Y TRANSPARENTE) ==================== -->
+    <section id="permisos" class="py-16 lg:py-24 px-5 sm:px-8">
       <div class="max-w-6xl mx-auto space-y-10">
         <div class="text-center max-w-3xl mx-auto reveal">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full vision-glass text-xs font-extrabold uppercase tracking-wider text-cobalt" data-i18n="permEyebrow">
             Guía fácil · Paso a paso
           </span>
           <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold text-ink tracking-tight" data-i18n="permTitle">
-            Permisos para que la app funcione al 100%
+            Permisos recomendados de Android y para qué sirve cada uno
           </h2>
           <p class="mt-3 text-slatebody text-base sm:text-lg leading-relaxed" data-i18n="permSubtitle">
-            Al instalar Guardian Senior AI en el teléfono del adulto mayor, acepta estos 7 permisos para que la alarma suene fuerte incluso en silencio, el Escudo Antiestafas filtre mensajes al instante y la familia quede conectada sin problemas.
+            Cada permiso es transparente y opcional según las funciones que decidas usar en el teléfono del adulto mayor. Puedes revisarlos o revocarlos en cualquier momento desde Ajustes de Android.
           </p>
         </div>
 
@@ -1328,7 +2086,7 @@
               Cómo empezar en 3 pasos
             </h3>
             <span class="px-3 py-1 rounded-full bg-emeraldcalm/12 text-emeraldcalm text-[11px] font-extrabold" data-i18n="startStepsBadge">
-              Configuración en menos de 2 min
+              Configuración guiada
             </span>
           </div>
 
@@ -1337,7 +2095,7 @@
               <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-cobalt text-white text-xs font-extrabold">1</span>
               <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep1Title">Paso 1</p>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep1Desc">
-                Crea tu cuenta y elige si eres Adulto Mayor o Familiar / Cuidador.
+                Crea tu cuenta y elige tu rol: Adulto Mayor, Familiar o Cuidador.
               </p>
             </div>
 
@@ -1345,7 +2103,7 @@
               <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-cobalt text-white text-xs font-extrabold">2</span>
               <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep2Title">Paso 2</p>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep2Desc">
-                En el teléfono del adulto mayor, configura su Zona Segura (casa y radio de 50 a 500 m) y activa los permisos de esta guía.
+                En el teléfono del adulto mayor, configura su Zona Segura (50 a 500 m) y concede los permisos de las funciones que desees activar.
               </p>
             </div>
 
@@ -1353,29 +2111,23 @@
               <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-emeraldcalm text-white text-xs font-extrabold">3</span>
               <p class="text-xs sm:text-sm font-extrabold text-ink" data-i18n="startStep3Title">Paso 3</p>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="startStep3Desc">
-                En el teléfono del familiar, escanea el Código QR (o escribe el código de 6 dígitos) para quedar conectados al instante.
+                En el teléfono del familiar, escanea el Código QR o ingresa el código temporal de 6 dígitos para vincularse con autorización.
               </p>
             </div>
           </div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          <!-- Featured Permission 1: Acceso a los modos / No molestar -->
+          <!-- Permission 1: Modos / No molestar -->
           <div class="vision-glass-strong rounded-[28px] p-6 border-2 border-cobalt/25 shadow-vision flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
-                <div class="w-11 h-11 rounded-2xl bg-coral/12 text-coral flex items-center justify-center text-xl">
-                  🔕
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-coral/12 text-coral text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permCriticalBadge">
-                  Muy importante
-                </span>
+                <div class="w-11 h-11 rounded-2xl bg-coral/12 text-coral flex items-center justify-center text-xl">🔕</div>
+                <span class="px-2.5 py-1 rounded-full bg-coral/12 text-coral text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permCriticalBadge">Recomendado</span>
               </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm1Title">
-                Acceso a los modos (No molestar)
-              </h3>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm1Title">Acceso a los modos (No molestar)</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm1Desc">
-                Cuando Android te muestre "¿Permitir que Guardian Senior AI acceda a los modos?", toca "Permitir" y activa el interruptor. Esto deja que la alarma de emergencia suene a máximo volumen aunque el teléfono esté en silencio o en modo No molestar.
+                Permite solicitar alertas sonoras prioritarias en emergencias. Ten presente que ciertos fabricantes o perfiles estrictos de silencio pueden limitar el volumen según el dispositivo.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm1Action">
@@ -1383,22 +2135,16 @@
             </div>
           </div>
 
-          <!-- Featured Permission 2: Acceso a notificaciones (Escudo Antiestafas) -->
+          <!-- Permission 2: Acceso a notificaciones -->
           <div class="vision-glass-strong rounded-[28px] p-6 border-2 border-cobalt/25 shadow-vision flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
-                <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">
-                  🛡️
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-cobalt/12 text-cobalt text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permImportantBadge">
-                  Importante
-                </span>
+                <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">🛡️</div>
+                <span class="px-2.5 py-1 rounded-full bg-cobalt/12 text-cobalt text-[10px] font-extrabold uppercase tracking-wide" data-i18n="permImportantBadge">Opcional · Escudo</span>
               </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm6Title">
-                Acceso a notificaciones (Escudo Antiestafas)
-              </h3>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm6Title">Acceso a notificaciones (Escudo Antiestafas)</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm6Desc">
-                Necesario para que Guardian revise automáticamente los SMS y mensajes sospechosos apenas llegan, incluso con la app cerrada.
+                Cuando lo autorizas, permite analizar notificaciones compatibles entrantes para advertir sobre posibles enlaces falsos o solicitudes de códigos OTP sin guardar tus chats privados.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm6Action">
@@ -1409,14 +2155,10 @@
           <!-- Permission 3: Ubicación GPS -->
           <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
-              <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">
-                📍
-              </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm2Title">
-                Ubicación GPS (Siempre)
-              </h3>
+              <div class="w-11 h-11 rounded-2xl bg-cobalt/12 text-cobalt flex items-center justify-center text-xl">📍</div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm2Title">Ubicación GPS en segundo plano</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm2Desc">
-                Permite que la Zona Segura y el botón SOS envíen la ubicación exacta a la familia incluso cuando la pantalla está apagada o la app está en segundo plano.
+                Permite evaluar entradas y salidas de la Zona Segura y compartir la última ubicación disponible durante una alerta SOS incluso con la pantalla bloqueada.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm2Action">
@@ -1427,14 +2169,10 @@
           <!-- Permission 4: Notificaciones y Alarmas -->
           <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
-              <div class="w-11 h-11 rounded-2xl bg-emeraldcalm/12 text-emeraldcalm flex items-center justify-center text-xl">
-                🔔
-              </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm3Title">
-                Notificaciones y Alarmas
-              </h3>
+              <div class="w-11 h-11 rounded-2xl bg-emeraldcalm/12 text-emeraldcalm flex items-center justify-center text-xl">🔔</div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm3Title">Notificaciones y Recordatorios</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm3Desc">
-                Necesario para mostrar alertas de estafas en tiempo real, avisos de chequeo diario y notificaciones prioritarias para la familia.
+                Necesario para recibir recordatorios de medicamentos, avisos de chequeo diario, advertencias de estafas y alertas prioritarias del círculo familiar.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm3Action">
@@ -1445,14 +2183,10 @@
           <!-- Permission 5: Micrófono -->
           <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
-              <div class="w-11 h-11 rounded-2xl bg-lavender/20 text-ink flex items-center justify-center text-xl">
-                🎙️
-              </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm4Title">
-                Micrófono
-              </h3>
+              <div class="w-11 h-11 rounded-2xl bg-lavender/20 text-ink flex items-center justify-center text-xl">🎙️</div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm4Title">Micrófono (Solo al pulsar)</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm4Desc">
-                Se usa únicamente cuando tocas "Presiona para hablar" para escuchar tu voz con calma y responderte al instante.
+                Se utiliza únicamente cuando tocas el botón para hablar con el asistente de voz. No realiza grabación continua ni escuchas en segundo plano.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm4Action">
@@ -1460,17 +2194,13 @@
             </div>
           </div>
 
-          <!-- Permission 6: Cámara (Conexión familiar) -->
+          <!-- Permission 6: Cámara -->
           <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal">
             <div class="space-y-3">
-              <div class="w-11 h-11 rounded-2xl bg-skysoft/20 text-cobalt flex items-center justify-center text-xl">
-                📷
-              </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm7Title">
-                Cámara (Conexión familiar)
-              </h3>
+              <div class="w-11 h-11 rounded-2xl bg-skysoft/20 text-cobalt flex items-center justify-center text-xl">📷</div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm7Title">Cámara (QR, Medicinas y Documentos)</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm7Desc">
-                Se usa únicamente para escanear el código QR del adulto mayor y vincular a la familia en segundos.
+                Se usa exclusivamente cuando escaneas el código QR familiar o decides tomar fotografías de medicamentos o documentos médicos para tu perfil.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm7Action">
@@ -1481,17 +2211,13 @@
           <!-- Permission 7: Batería sin restricciones -->
           <div class="vision-glass rounded-[28px] p-6 flex flex-col justify-between gap-4 reveal md:col-span-2 lg:col-span-3">
             <div class="space-y-3">
-              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center text-xl">
-                🔋
-              </div>
-              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm5Title">
-                Batería sin restricciones
-              </h3>
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center text-xl">🔋</div>
+              <h3 class="text-lg font-display font-extrabold text-ink" data-i18n="perm5Title">Actividad en segundo plano y batería sin restricciones</h3>
               <p class="text-xs sm:text-sm text-slatebody leading-relaxed" data-i18n="perm5Desc">
-                Evita que el teléfono "duerma" o cierre Guardian Senior AI cuando lleva horas sin usarse, asegurando que el botón SOS, el Escudo Anti-Estafas y la Zona Segura estén siempre despiertos las 24 horas.
+                Reduce el riesgo de que el sistema de ahorro de energía cierre Guardian Senior AI cuando lleva horas sin abrirse, ayudando a mantener activos los recordatorios, la Zona Segura y la recepción de alertas SOS.
               </p>
               <p class="text-xs sm:text-sm font-semibold text-amber-800 bg-amber-500/10 border border-amber-500/20 rounded-2xl px-3.5 py-2.5" data-i18n="perm5Tip">
-                Tip: En OnePlus, OPPO o Xiaomi, también puedes bloquear la app con el candado en aplicaciones recientes.
+                Consejo: Consulta arriba la guía específica para Samsung, Xiaomi/POCO, OnePlus/OPPO o Motorola/Pixel.
               </p>
             </div>
             <div class="p-3 rounded-2xl bg-porcelain border border-black/5 text-[11px] font-bold text-ink" data-i18n="perm5Action">
@@ -1501,29 +2227,34 @@
         </div>
       </div>
     </section>
+    </main>
 
-    <!-- ==================== 6. FOOTER ==================== -->
-    <footer class="border-t border-black/5 bg-white/60 backdrop-blur-md pt-10 pb-24 px-5 sm:px-8">
-      <div class="max-w-5xl mx-auto text-center space-y-4">
+    <!-- ==================== 11. FOOTER CORPORATIVO ==================== -->
+    <footer class="border-t border-black/5 bg-white/75 backdrop-blur-md pt-10 pb-28 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto text-center space-y-4">
         <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-slatebody">
           <a href="#la-app" class="hover:text-ink transition-colors" data-i18n="navApp">La App</a>
-          <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">Escudo</a>
+          <a href="#panel-familiar" class="hover:text-ink transition-colors" data-i18n="navPeace">¿Cómo está hoy?</a>
+          <a href="#escudo" class="hover:text-ink transition-colors" data-i18n="navShield">SOS y Escudo</a>
           <a href="#zona-segura" class="hover:text-ink transition-colors" data-i18n="navSafeZone">Zona Segura</a>
-          <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
+          <a href="#medicamentos" class="hover:text-ink transition-colors" data-i18n="navMeds">Medicamentos</a>
+          <a href="#salud-bienestar" class="hover:text-ink transition-colors" data-i18n="navHealth">Salud e IA</a>
+          <a href="#vida-cotidiana" class="hover:text-ink transition-colors" data-i18n="navDaily">Memoria y Hogar</a>
           <a href="#precios" class="hover:text-ink transition-colors" data-i18n="navPricing">Precios</a>
-          <a href="beta.html" class="text-cobalt hover:text-ink font-bold transition-colors" data-i18n="footerBetaCenter">Centro de Descarga Beta</a>
+          <a href="#permisos" class="hover:text-ink transition-colors" data-i18n="navPermissions">Permisos</a>
+          <a href="beta.html" class="text-cobalt hover:text-ink font-extrabold transition-colors" data-i18n="footerBetaCenter">Centro de Descarga Beta</a>
           <a href="privacy.html" class="hover:text-ink transition-colors" data-i18n="footerPrivacy">Privacidad y Términos</a>
           <a href="delete-account.html" class="hover:text-coral transition-colors" data-i18n="footerDelete">Eliminar cuenta</a>
           <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="hover:text-cobalt transition-colors" data-i18n="footerTop">↑ Volver arriba</button>
         </div>
 
-        <p class="text-xs text-slatebody max-w-2xl mx-auto leading-relaxed" data-i18n="medicalDisclaimer">
-          Solo apoyo familiar. No es un dispositivo médico ni sustituye la atención profesional o los servicios de emergencia como el 911.
+        <p class="text-xs text-slatebody max-w-3xl mx-auto leading-relaxed" data-i18n="medicalDisclaimer">
+          Guardian Senior AI es una herramienta de apoyo familiar y organización cotidiana. No es un dispositivo médico ni sustituye la atención profesional de la salud o los servicios oficiales de emergencia como el 911.
         </p>
 
         <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
-          <span class="text-[11px] text-slatebody/90 font-medium">
-            © 2026 <a href="https://rubioiia-services.netlify.app" target="_blank" rel="noopener noreferrer" class="font-bold text-ink hover:text-cobalt transition-colors">RubioIIA Services LLC</a> • Guardian Senior AI • <a href="mailto:rubioservices88@gmail.com" class="hover:text-cobalt transition-colors">rubioservices88@gmail.com</a>
+          <span class="text-xs text-ink/90 font-semibold">
+            © 2026 <a href="https://rubioiia-services.netlify.app" target="_blank" rel="noopener noreferrer" class="font-extrabold text-ink hover:text-cobalt transition-colors">RubioIIA Services LLC</a> (<span data-i18n="footerState">South Carolina, Estados Unidos</span>) • Guardian Senior AI • <a href="mailto:rubioservices88@gmail.com" class="text-cobalt hover:underline">rubioservices88@gmail.com</a>
           </span>
           <div class="lang-switch scale-90" data-lang="es" role="group" data-i18n-aria="langSwitchAria" aria-label="Selector de idioma">
             <div class="lang-pill"></div>
@@ -1676,19 +2407,30 @@
         <!-- Populated dynamically in active language -->
       </div>
 
+      <!-- Security & Non-Solicitation Notice (Section 18) -->
+      <div class="mx-3.5 mb-2 px-3 py-1.5 rounded-xl bg-porcelain border border-black/5 text-[10.5px] font-semibold text-slatebody leading-snug" data-i18n="agentPrivacyNotice">
+        🔒 Nunca te pediremos contraseñas, códigos bancarios ni documentos médicos.
+      </div>
+
       <!-- Quick Question Chips -->
       <div class="px-3.5 pb-2.5 flex flex-wrap gap-1.5">
-        <button type="button" onclick="askAgentQuick('how')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip1">
-          ¿Cómo funciona?
+        <button type="button" onclick="askAgentQuick('sos')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip1">
+          SOS y emergencias
         </button>
-        <button type="button" onclick="askAgentQuick('family')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip2">
-          ¿Incluye familiares?
+        <button type="button" onclick="askAgentQuick('meds')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip2">
+          Medicamentos
         </button>
-        <button type="button" onclick="askAgentQuick('price')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip3">
-          ¿7 días gratis y precio?
+        <button type="button" onclick="askAgentQuick('gps')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip3">
+          GPS y Zona Segura
         </button>
-        <button type="button" onclick="askAgentQuick('download')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip4">
-          ¿Cómo descargar la app?
+        <button type="button" onclick="askAgentQuick('price')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip4">
+          Precios y cancelación
+        </button>
+        <button type="button" onclick="askAgentQuick('battery')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip5">
+          Batería y permisos
+        </button>
+        <button type="button" onclick="askAgentQuick('privacy')" class="px-2.5 py-1.5 rounded-full bg-white hover:bg-cobalt hover:text-white text-ink text-[11px] font-bold border border-black/5 shadow-sm transition-colors" data-i18n="agentChip6">
+          Privacidad y cuenta
         </button>
       </div>
 
@@ -1728,6 +2470,10 @@
       </button>
     </div>
   </div>
+
+  <!-- Bilingual Dictionary Add-ons & Interactive Feature Suite -->
+  <script src="i18n-addons.js"></script>
+  <script src="features-suite.js"></script>
 
   <!-- ==================== BILINGUAL I18N + SOUND ENGINE + THREE.JS + TWIN PHONES ==================== -->
   <script>
@@ -1986,7 +2732,7 @@
           `Hola familia 👋 Miren esta app para cuidar a nuestros mayores: Guardian Senior AI. Tiene 7 días gratis de prueba y después para ${n === 1 ? '1 adulto mayor' : `${n} adultos mayores`} sale en solo $${mo}/mes con hasta ${fam} familiares gratis (se cancela cuando queramos). Échenle un ojo aquí: https://guardianseniorai.com`,
         priceFootnote: 'Precios estimados de la aplicación móvil (impuestos o facturación de tienda pueden aplicar según la región; disponibilidad vía guardianseniorai.com).',
         permEyebrow: 'Guía fácil · Paso a paso',
-        permTitle: 'Permisos para que la app funcione al 100%',
+        permTitle: 'Permisos recomendados de Android y para qué sirve cada uno',
         permSubtitle: 'Al instalar Guardian Senior AI en el teléfono del adulto mayor, acepta estos 7 permisos para que la alarma suene fuerte incluso en silencio, el Escudo Antiestafas filtre mensajes al instante y la familia quede conectada sin problemas.',
         startStepsTitle: 'Cómo empezar en 3 pasos',
         startStepsBadge: 'Configuración en menos de 2 min',
@@ -2318,7 +3064,7 @@
           `Hey family 👋 Take a look at Guardian Senior AI to keep our parents safe: it has a 7-day free trial, and after that for ${n === 1 ? '1 senior' : `${n} seniors`} it's just $${mo}/mo with up to ${fam} family members free (cancel anytime). Check it out: https://guardianseniorai.com`,
         priceFootnote: 'Estimated mobile app pricing (taxes/store billing may apply by region; launch availability via guardianseniorai.com).',
         permEyebrow: 'Easy Guide · Step by Step',
-        permTitle: 'Permissions to keep the app at 100%',
+        permTitle: 'Recommended Android permissions and why each one matters',
         permSubtitle: 'When installing Guardian Senior AI on the senior’s phone, allow these 7 permissions so emergency alarms ring loud even on silent, Scam Shield scans messages instantly, and family stays connected smoothly.',
         startStepsTitle: 'How to get started in 3 steps',
         startStepsBadge: 'Setup in under 2 min',
@@ -2401,8 +3147,17 @@
       },
     };
 
+    let HTML_I18N_KEYS = new Set();
+    if (typeof window.GSAI_BUILD_I18N_ADDONS === 'function') {
+      const addons = window.GSAI_BUILD_I18N_ADDONS();
+      if (addons.es) Object.assign(I18N.es, addons.es);
+      if (addons.en) Object.assign(I18N.en, addons.en);
+      if (Array.isArray(addons.htmlKeys)) HTML_I18N_KEYS = new Set(addons.htmlKeys);
+    }
+
     let currentLang = 'es';
     let lastScamResultState = null;
+    let lastScamRedactedSample = '';
     let lastVoiceReplyVisible = false;
     let lastRoleSelected = null;
 
@@ -2511,6 +3266,11 @@
       }
     }
 
+    window.gsaiSpeakDemoText = function (text) {
+      SoundFX.voiceStart();
+      speakBilingual(text);
+    };
+
     function updateSoundButtonUI() {
       const icon = document.getElementById('sound-toggle-icon');
       const label = document.getElementById('sound-toggle-label');
@@ -2544,18 +3304,22 @@
         amber: 'bg-amber-500/15 text-amber-700',
         cobalt: 'bg-cobalt/12 text-cobalt',
       };
-      container.innerHTML = familyFeedItems.slice(0, 4).map((item, idx) => `
+      container.innerHTML = familyFeedItems.slice(0, 4).map((item, idx) => {
+        const badgeTxt = item.customBadge || tr(item.badgeKey);
+        const bodyTxt = item.customText || tr(item.textKey);
+        return `
         <div class="p-2.5 rounded-2xl bg-white shadow-sm border border-black/5 space-y-1 ${idx === 0 && item.isFresh ? 'feed-item-new' : ''}">
           <div class="flex items-center justify-between gap-2">
-            <span class="px-2 py-0.5 rounded-full text-[8.5px] font-extrabold ${toneStyles[item.tone] || toneStyles.cobalt}">${tr(item.badgeKey)}</span>
+            <span class="px-2 py-0.5 rounded-full text-[8.5px] font-extrabold ${toneStyles[item.tone] || toneStyles.cobalt}">${badgeTxt}</span>
             <span class="text-[8.5px] text-slatebody font-medium">${tr(item.timeKey)}</span>
           </div>
-          <p class="text-[10px] text-ink leading-snug font-medium">${tr(item.textKey)}</p>
+          <p class="text-[10px] text-ink leading-snug font-medium">${bodyTxt}</p>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
-    function syncEventToMaria(badgeKey, textKey, tone = 'emerald', icon = '✓') {
+    function dispatchMariaVisualSync(entryObj, titleStr, bodyStr, tone = 'emerald', icon = '✓') {
       const beamH = document.getElementById('sync-beam-h');
       const beamV = document.getElementById('sync-beam-v');
       const micro = document.getElementById('sync-status-micro');
@@ -2580,7 +3344,7 @@
 
       setTimeout(() => {
         familyFeedItems.forEach((it) => { it.isFresh = false; });
-        familyFeedItems.unshift({ badgeKey, timeKey: 'famLiveNow', textKey, tone, isFresh: true });
+        familyFeedItems.unshift(entryObj);
         if (familyFeedItems.length > 5) familyFeedItems.pop();
         renderFamilyFeed();
 
@@ -2597,8 +3361,8 @@
 
         if (pushBanner && pushIcon && pushTitle && pushBody) {
           pushIcon.textContent = icon;
-          pushTitle.textContent = tr(badgeKey);
-          pushBody.textContent = tr(textKey);
+          pushTitle.textContent = titleStr;
+          pushBody.textContent = bodyStr;
           pushBanner.classList.remove('hidden');
           clearTimeout(familyPushTimer);
           familyPushTimer = setTimeout(() => pushBanner.classList.add('hidden'), 3200);
@@ -2610,6 +3374,26 @@
         }
       }, 360);
     }
+
+    function syncEventToMaria(badgeKey, textKey, tone = 'emerald', icon = '✓') {
+      dispatchMariaVisualSync(
+        { badgeKey, timeKey: 'famLiveNow', textKey, tone, isFresh: true },
+        tr(badgeKey),
+        tr(textKey),
+        tone,
+        icon
+      );
+    }
+
+    window.gsaiPushCustomFamilyEvent = function (customBadge, customText, tone = 'emerald', icon = '✓') {
+      dispatchMariaVisualSync(
+        { customBadge, customText, timeKey: 'famLiveNow', tone, isFresh: true },
+        customBadge,
+        customText,
+        tone,
+        icon
+      );
+    };
 
     window.setLanguage = function (lang) {
       currentLang = lang === 'en' ? 'en' : 'es';
@@ -2629,7 +3413,11 @@
       document.querySelectorAll('[data-i18n]').forEach((el) => {
         const k = el.dataset.i18n;
         if (I18N[currentLang][k] !== undefined && typeof I18N[currentLang][k] === 'string') {
-          el.textContent = I18N[currentLang][k];
+          if (HTML_I18N_KEYS.has(k)) {
+            el.innerHTML = I18N[currentLang][k];
+          } else {
+            el.textContent = I18N[currentLang][k];
+          }
         }
       });
 
@@ -2661,6 +3449,9 @@
 
       updatePricingCalculator();
       syncAgentWelcomeLanguage();
+      if (typeof window.onGsaiSuiteLanguageChange === 'function') {
+        window.onGsaiSuiteLanguageChange(currentLang);
+      }
     };
 
     let activeSceneIdx = 0;
@@ -2674,20 +3465,29 @@
     function initSpatial3D() {
       const canvas = document.getElementById('webgl-stage');
       const fallback = document.getElementById('fallback-2d-bg');
-      if (!canvas || typeof THREE === 'undefined') {
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!canvas || typeof THREE === 'undefined' || prefersReducedMotion) {
+        if (canvas) canvas.style.display = 'none';
         if (fallback) fallback.style.display = 'block';
         return;
       }
 
+      const isBudgetMobile = window.innerWidth < 768 && (navigator.hardwareConcurrency || 8) <= 4;
       let renderer;
       try {
-        renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+        renderer = new THREE.WebGLRenderer({
+          canvas,
+          antialias: !isBudgetMobile,
+          alpha: true,
+          powerPreference: isBudgetMobile ? 'low-power' : 'high-performance',
+        });
       } catch (_) {
         if (fallback) fallback.style.display = 'block';
         return;
       }
 
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      const maxDpr = window.innerWidth < 768 ? 1.4 : 2;
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, maxDpr));
       renderer.setSize(window.innerWidth, window.innerHeight);
 
       const scene = new THREE.Scene();
@@ -2969,14 +3769,21 @@
         });
       }
 
+      let zoneRingScaleTarget = 1.0;
+      window.gsaiUpdate3DZoneRadius = function (meters) {
+        const clamped = Math.max(50, Math.min(500, Number(meters) || 150));
+        zoneRingScaleTarget = 0.65 + ((clamped - 50) / 450) * 0.72;
+      };
+
       threeState = {
-        sculptures, orbUniforms, shieldMat, safeRingMat, safePulseMat, safePulseRing,
+        sculptures, orbUniforms, shieldMat, safeRing, safeRingMat, safePulseMat, safePulseRing,
         pinMat, seniorPin, haloRing, haloRing2, shieldAura, dualGroup, stageRoot, spawnShieldImpact,
       };
 
       const clock = new THREE.Clock();
       function animate() {
         requestAnimationFrame(animate);
+        if (document.hidden) return;
         const dt = Math.min(clock.getDelta(), 0.05);
         const t = clock.getElapsedTime();
 
@@ -3046,12 +3853,15 @@
           }
         });
 
-        const targetPinX = geofenceAlertState ? 2.05 : 0.45;
-        const targetPinZ = geofenceAlertState ? 1.25 : 0.35;
+        const curRingScale = safeRing.scale.x + (zoneRingScaleTarget - safeRing.scale.x) * Math.min(1, dt * 5);
+        safeRing.scale.setScalar(curRingScale);
+
+        const targetPinX = geofenceAlertState ? Math.max(1.95, 1.55 * curRingScale) : 0.45;
+        const targetPinZ = geofenceAlertState ? Math.max(1.2, 0.95 * curRingScale) : 0.35;
         seniorPin.position.x += (targetPinX - seniorPin.position.x) * Math.min(1, dt * 4);
         seniorPin.position.z += (targetPinZ - seniorPin.position.z) * Math.min(1, dt * 4);
         seniorPin.position.y = 0.1 + Math.sin(t * 2.5) * 0.08;
-        const pulseScale = 1 + (Math.sin(t * 2.2) * 0.5 + 0.5) * 0.14;
+        const pulseScale = curRingScale * (1 + (Math.sin(t * 2.2) * 0.5 + 0.5) * 0.14);
         safePulseRing.scale.setScalar(pulseScale);
 
         dualGroup.rotation.y = t * 0.28;
@@ -3103,15 +3913,15 @@
     };
 
     window.switchPhoneScreen = function (name) {
-      ['home', 'welcome', 'scam'].forEach((s) => {
+      ['home', 'welcome', 'scam', 'meds'].forEach((s) => {
         const panel = document.getElementById(`screen-${s}`);
         const tab = document.getElementById(`phone-tab-${s}`);
         const active = s === name;
         if (panel) panel.classList.toggle('hidden', !active);
         if (tab) {
           tab.className = active
-            ? 'px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all'
-            : 'px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all';
+            ? 'touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-white transition-all'
+            : 'touch-pill px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-slatebody hover:text-ink transition-all';
         }
       });
     };
@@ -3250,7 +4060,13 @@
     window.fillScamPreset = function (type) {
       const input = document.getElementById('scam-lab-input');
       if (!input) return;
-      const map = { otp: 'presetTextOtp', link: 'presetTextLink', family: 'presetTextFamily' };
+      const map = {
+        otp: 'presetTextOtp',
+        impersonation: 'presetTextImpersonation',
+        medicare: 'presetTextMedicare',
+        link: 'presetTextLink',
+        family: 'presetTextFamily',
+      };
       input.value = tr(map[type] || 'presetTextOtp');
       runScamLabAnalysis();
     };
@@ -3264,6 +4080,9 @@
         safe: { pill: 'bg-emeraldcalm/15 text-emeraldcalm', badge: tr('verdictSafeBadge'), sub: tr('verdictSafeSub'), reason: tr('verdictSafeReason'), action: tr('verdictSafeAction') },
       };
       const cfg = styles[level] || styles.safe;
+      const redactionHtml = lastScamRedactedSample
+        ? `<p class="mt-2 px-3 py-1.5 rounded-xl bg-porcelain border border-black/5 text-[11px] font-mono text-slatebody">${currentLang === 'en' ? 'Redacted text analyzed:' : 'Texto protegido analizado:'} ${lastScamRedactedSample.replace(/[<>]/g, '')}</p>`
+        : '';
       box.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2">
           <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold ${cfg.pill}">${cfg.badge}</span>
@@ -3271,18 +4090,23 @@
         </div>
         <p class="mt-2 text-xs text-ink leading-relaxed">${cfg.reason}</p>
         <p class="mt-1.5 text-xs font-bold text-ink">${cfg.action}</p>
+        ${redactionHtml}
       `;
       box.classList.remove('hidden');
     }
 
     window.runScamLabAnalysis = function () {
       const input = document.getElementById('scam-lab-input');
-      const text = (input?.value || '').trim().toLowerCase();
+      const rawText = (input?.value || '').trim();
+      const text = rawText.toLowerCase();
       if (!text) return;
 
+      const redacted = rawText.replace(/\b\d{4,}\b/g, '[protegido]');
+      lastScamRedactedSample = redacted !== rawText ? redacted : '';
+
       setManualScene(1);
-      const highRx = /(otp|código|codigo|suspendid|bit\.ly|tinyurl|urgente|urgent|suspended|pin|clave|password|tarifa|fee)/i;
-      const susRx = /(banco|bank|http|www\.|enlace|link|verificar|verify|cuenta|account|premio|prize)/i;
+      const highRx = /(otp|c[oó]digo|suspendid|bit\.ly|tinyurl|urgente|urgent|suspended|pin\b|clave|password|tarifa|fee|medicare|irs\b|seguro social|social security|secreto|secret|no le digas|do not tell|wire|transferencia|cambi[eé] de tel[eé]fono|new phone number|premio|prize|\$5,000)/i;
+      const susRx = /(banco|bank|http|www\.|enlace|link|verificar|verify|cuenta|account|dinero|money)/i;
 
       let level = 'safe';
       if (highRx.test(text)) level = 'high';
@@ -3312,18 +4136,18 @@
 
       if (btnSafe && btnAlert) {
         btnSafe.className = !isAlert
-          ? 'py-3 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left'
-          : 'py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left';
+          ? 'touch-pill py-2.5 px-4 rounded-xl bg-white text-cobalt font-extrabold text-xs shadow-sm transition-all text-left justify-start'
+          : 'touch-pill py-2.5 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs transition-all text-left justify-start';
         btnAlert.className = isAlert
-          ? 'py-3 px-4 rounded-xl bg-amber-500 text-white font-extrabold text-xs sm:text-sm shadow-sm transition-all text-left'
-          : 'py-3 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs sm:text-sm transition-all text-left';
+          ? 'touch-pill py-2.5 px-4 rounded-xl bg-amber-500 text-white font-extrabold text-xs shadow-sm transition-all text-left justify-start'
+          : 'touch-pill py-2.5 px-4 rounded-xl text-slatebody hover:text-ink font-extrabold text-xs transition-all text-left justify-start';
       }
 
       if (card && badge && text) {
         card.className = isAlert
-          ? 'mt-5 p-4 rounded-2xl bg-amber-500/12 border border-amber-500/35 transition-all'
-          : 'mt-5 p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all';
-        badge.className = isAlert ? 'text-[11px] font-extrabold text-amber-700' : 'text-[11px] font-extrabold text-emeraldcalm';
+          ? 'p-4 rounded-2xl bg-amber-500/12 border border-amber-500/35 transition-all'
+          : 'p-4 rounded-2xl bg-emeraldcalm/10 border border-emeraldcalm/25 transition-all';
+        badge.className = isAlert ? 'text-[11px] font-extrabold text-amber-800' : 'text-[11px] font-extrabold text-emeraldcalm';
         badge.textContent = isAlert ? tr('geoAlertBadge') : tr('geoSafeBadge');
         text.textContent = isAlert ? tr('geoAlertText') : tr('geoSafeText');
       }
@@ -3374,7 +4198,19 @@
     };
 
     let seniorCount = 1;
-    const PRICE_PER_SENIOR = 2.99;
+
+    function getCalculatedPlanForCount(count) {
+      if (window.GSAI_PRICING) return window.GSAI_PRICING.calculatePlan(count);
+      const c = Math.max(1, Math.min(5, Number(count) || 1));
+      return {
+        count: c,
+        trialDays: 7,
+        monthlyTotal: c * 2.99,
+        monthlyTotalFormatted: '$' + (c * 2.99).toFixed(2),
+        calculatedAnnualFormatted: '$' + (c * 2.99 * 12).toFixed(2),
+        includedFamilyTotal: c * 5,
+      };
+    }
 
     function updatePricingCalculator() {
       const countEl = document.getElementById('calc-count');
@@ -3384,25 +4220,23 @@
       const annualEl = document.getElementById('calc-annual');
       const familyEl = document.getElementById('calc-family');
 
-      const monthly = (seniorCount * PRICE_PER_SENIOR).toFixed(2);
-      const annual = (seniorCount * PRICE_PER_SENIOR * 12).toFixed(2);
-      const maxFamily = seniorCount * 5;
+      const calc = getCalculatedPlanForCount(seniorCount);
 
       if (countEl) countEl.textContent = String(seniorCount);
       if (sliderEl) sliderEl.value = String(seniorCount);
       if (scenarioEl) scenarioEl.textContent = I18N[currentLang].calcScenario(seniorCount);
-      if (totalEl) totalEl.innerHTML = `$${monthly}<span class="text-sm font-bold text-slatebody">${tr('unitMo')}</span>`;
-      if (annualEl) annualEl.innerHTML = `$${annual}<span class="text-sm font-bold text-slatebody">${tr('unitYr')}</span>`;
-      if (familyEl) familyEl.textContent = I18N[currentLang].calcFamilyFmt(maxFamily);
+      if (totalEl) totalEl.innerHTML = `${calc.monthlyTotalFormatted}<span class="text-sm font-bold text-slatebody">${tr('unitMo')}</span>`;
+      if (annualEl) annualEl.innerHTML = `${calc.calculatedAnnualFormatted}<span class="text-sm font-bold text-slatebody">${tr('unitYr')}</span>`;
+      if (familyEl) familyEl.textContent = I18N[currentLang].calcFamilyFmt(calc.includedFamilyTotal);
     }
 
     window.setSeniorCount = function (val) { seniorCount = Math.max(1, Math.min(5, Number(val) || 1)); updatePricingCalculator(); };
     window.changeSeniorCount = function (delta) { setSeniorCount(seniorCount + delta); };
     window.incrementCalculatorTo = function (target) { setSeniorCount(target); document.getElementById('calculadora-precios')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
     window.sharePlanWhatsApp = function () {
-      const monthly = (seniorCount * PRICE_PER_SENIOR).toFixed(2);
-      const maxFamily = seniorCount * 5;
-      const msg = I18N[currentLang].calcShareWaMsg(seniorCount, monthly, maxFamily);
+      const calc = getCalculatedPlanForCount(seniorCount);
+      const monthlyNum = calc.monthlyTotal.toFixed(2);
+      const msg = I18N[currentLang].calcShareWaMsg(seniorCount, monthlyNum, calc.includedFamilyTotal);
       SoundFX.syncPing();
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     };
@@ -3446,10 +4280,28 @@
     window.dismissAgentTooltip = function () { document.getElementById('agent-tooltip')?.classList.add('hidden'); };
 
     window.askAgentQuick = function (topic) {
-      const qMap = { how: 'agentChip1', family: 'agentChip2', price: 'agentChip3', download: 'agentChip4' };
-      const aMap = { how: 'agentReplyHow', family: 'agentReplyFamily', price: 'agentReplyPrice', download: 'agentReplyDownload' };
-      appendAgentMessage(tr(qMap[topic]), 'user');
-      setTimeout(() => { appendAgentMessage(tr(aMap[topic]), 'bot'); SoundFX.syncPing(); }, 260);
+      const qMap = {
+        sos: 'agentChip1',
+        meds: 'agentChip2',
+        gps: 'agentChip3',
+        price: 'agentChip4',
+        battery: 'agentChip5',
+        privacy: 'agentChip6',
+      };
+      const queryProbeMap = {
+        sos: 'sos emergencias 911',
+        meds: 'medicamentos dosis citas',
+        gps: 'gps zona segura',
+        price: 'precio suscripción mensual',
+        battery: 'batería samsung xiaomi permisos',
+        privacy: 'privacidad eliminar cuenta',
+      };
+      const labelKey = qMap[topic] || 'agentChip1';
+      appendAgentMessage(tr(labelKey), 'user');
+      const reply = typeof window.getElenaComprehensiveReply === 'function'
+        ? window.getElenaComprehensiveReply(queryProbeMap[topic] || topic, currentLang)
+        : tr('agentReplyFallback');
+      setTimeout(() => { appendAgentMessage(reply, 'bot'); SoundFX.syncPing(); }, 240);
     };
 
     window.handleAgentSubmit = function (e) {
@@ -3460,14 +4312,10 @@
       appendAgentMessage(text, 'user');
       input.value = '';
 
-      const lower = text.toLowerCase();
-      let replyKey = 'agentReplyFallback';
-      if (/(reloj|smartwatch|watch|pulsera|muñeca|wrist)/.test(lower)) replyKey = 'agentReplyWatch';
-      else if (/(prueba|trial|7\s*d[ií]as|7-day|cancelar|cancel|precio|cuesta|costo|cuánto|cuanto|plan|price|cost|much|2\.99)/.test(lower)) replyKey = 'agentReplyPrice';
-      else if (/(familiar|cuidador|gratis|incluye|family|caregiver|free|5)/.test(lower)) replyKey = 'agentReplyFamily';
-      else if (/(descarg|apk|beta|android|download|install|instalar)/.test(lower)) replyKey = 'agentReplyDownload';
-      else if (/(funciona|escudo|estafa|gps|sos|zona|work|shield|scam|safe)/.test(lower)) replyKey = 'agentReplyHow';
-      setTimeout(() => { appendAgentMessage(tr(replyKey), 'bot'); SoundFX.syncPing(); }, 320);
+      const reply = typeof window.getElenaComprehensiveReply === 'function'
+        ? window.getElenaComprehensiveReply(text, currentLang)
+        : tr('agentReplyFallback');
+      setTimeout(() => { appendAgentMessage(reply, 'bot'); SoundFX.syncPing(); }, 280);
     };
 
     window.openSosModal = function () { const m = document.getElementById('sos-modal'); m.classList.remove('hidden'); m.classList.add('flex'); };
@@ -3508,9 +4356,10 @@
     }
 
     window.shareBetaWhatsAppFromModal = function () {
+      const calc1 = getCalculatedPlanForCount(1);
       const msg = currentLang === 'en'
-        ? `Hi 👋 Here is the official Android Download Pass for Guardian Senior AI (by RubioIIA Services LLC). Includes a 7-day free trial, Scam Shield, live street GPS, and SOS alerts (with up to 5 family caregivers free): ${latestIssuedPassUrl}`
-        : `Hola 👋 Te comparto el Pase Oficial de Descarga de Guardian Senior AI (de RubioIIA Services LLC) para instalarlo en Android. Incluye 7 días gratis de prueba, Escudo Anti-Estafas, GPS con calle en vivo y botón SOS (con hasta 5 familiares gratis): ${latestIssuedPassUrl}`;
+        ? `Hi 👋 Here is the official Android Download Pass for Guardian Senior AI (by RubioIIA Services LLC). Includes a ${calc1.trialDays}-day free trial, Scam Shield, Medications, Safe Zone GPS, and 2s SOS (with up to ${calc1.includedFamilyTotal} family accounts included): ${latestIssuedPassUrl}`
+        : `Hola 👋 Te comparto el Pase Oficial de Descarga de Guardian Senior AI (de RubioIIA Services LLC) para instalarlo en Android. Incluye ${calc1.trialDays} días gratis de prueba, Escudo Antiestafas, Medicamentos, Zona Segura GPS y botón SOS (con hasta ${calc1.includedFamilyTotal} familiares incluidos): ${latestIssuedPassUrl}`;
       window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
     };
 
@@ -3526,6 +4375,7 @@
       const email = (emailInput?.value || '').trim();
       if (!email) return;
 
+      const calc = getCalculatedPlanForCount(seniorCount);
       const passCode = generateOfficialPassCode();
       const portalParams = new URLSearchParams({ pass: passCode });
       if (name) portalParams.set('name', name.slice(0, 36));
@@ -3538,7 +4388,7 @@
         name: name || 'Sin nombre',
         email,
         seniors: seniorCount,
-        estimatedMonthly: `$${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo`,
+        estimatedMonthly: `${calc.monthlyTotalFormatted}/mo`,
         language: currentLang,
         portalDelivered: latestIssuedPassUrl,
         source: 'guardianseniorai.com',
@@ -3580,8 +4430,8 @@
             ? `Beta Pass Activated (${passCode}) — Guardian Senior AI`
             : `Pase Beta Activado (${passCode}) — Guardian Senior AI`;
           const body = currentLang === 'en'
-            ? `Hi RubioIIA Services LLC!\nI activated Beta Pass ${passCode} on guardianseniorai.com.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mo)`
-            : `¡Hola RubioIIA Services LLC!\nActivé mi Pase Beta ${passCode} en guardianseniorai.com.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} ($${(seniorCount * PRICE_PER_SENIOR).toFixed(2)}/mes)`;
+            ? `Hi RubioIIA Services LLC!\nI activated Beta Pass ${passCode} on guardianseniorai.com.\nName: ${name || '-'}\nEmail: ${email}\nProtected seniors: ${seniorCount} (${calc.monthlyTotalFormatted}/mo)`
+            : `¡Hola RubioIIA Services LLC!\nActivé mi Pase Beta ${passCode} en guardianseniorai.com.\nNombre: ${name || '-'}\nCorreo: ${email}\nAdultos mayores a proteger: ${seniorCount} (${calc.monthlyTotalFormatted}/mes)`;
           mailtoEl.href = `mailto:${WAITLIST_EMAIL_FALLBACK}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
           mailtoEl.classList.remove('hidden');
         } else {
@@ -3628,6 +4478,9 @@
     window.onload = function () {
       let saved = 'es';
       try { saved = localStorage.getItem('gsai_lang') || 'es'; } catch (_) {}
+      if (typeof window.initGsaiSuite === 'function') {
+        window.initGsaiSuite(saved);
+      }
       setLanguage(saved);
       initSpatial3D();
       initPhoneInteractions();
