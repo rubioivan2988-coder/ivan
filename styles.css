@@ -208,3 +208,13 @@ details.faq-item[open] .faq-chevron {
 @media (max-width: 639px) {
   #support-agent-widget { bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); }
 }
+@media (max-width: 639px) {
+  /* El avatar de Elena basta en móvil; el globo de saludo tapaba botones principales */
+  #agent-tooltip { display: none !important; }
+}
+
+/* Escritorio: enlaces del menú principal en una sola línea */
+header nav[aria-label] a { white-space: nowrap; }
+@media (min-width: 1280px) and (max-width: 1499px) {
+  header nav[aria-label] { gap: 0.95rem; font-size: 0.72rem; }
+}
