@@ -26,9 +26,8 @@
     },
 
     pricing: {
-      // Perfil comercial activo publicado actualmente ('current_v2').
-      // Cambiar a 'proposed_2027' únicamente cuando los IDs y ofertas estén aprobados en Google Play Console.
-      activeProfileKey: 'current_v2',
+      // Perfil comercial activo confirmado por el fundador ('proposed_2027': $4.99/mes).
+      activeProfileKey: 'proposed_2027',
 
       profiles: {
         current_v2: {
