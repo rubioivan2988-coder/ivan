@@ -204,13 +204,53 @@ details.faq-item[open] .faq-chevron {
   }
 }
 
-/* Móvil: elevar el asistente Elena para que no tape el dock de módulos 3D inferior */
+/* Móvil: barras sin recortes ni tapar botones o tarjetas */
 @media (max-width: 639px) {
-  #support-agent-widget { bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); }
-}
-@media (max-width: 639px) {
-  /* El avatar de Elena basta en móvil; el globo de saludo tapaba botones principales */
-  #agent-tooltip { display: none !important; }
+  .module-jump-bar {
+    overflow-x: visible;
+    padding: 0.35rem 0.5rem;
+  }
+  .module-jump-bar > div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem;
+    white-space: normal;
+  }
+  .module-jump-bar a {
+    padding: 0.22rem 0.55rem;
+    font-size: 0.65rem;
+  }
+  #spatial-dock {
+    position: static;
+    transform: none;
+    width: calc(100% - 1.5rem);
+    max-width: 26rem;
+    margin: 9.75rem auto -7.5rem;
+    border-radius: 1.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.45rem;
+    overflow: visible;
+  }
+  #spatial-dock button {
+    font-size: 0.6875rem;
+    padding: 0.35rem 0.65rem;
+  }
+  #hero {
+    padding-top: 8.75rem;
+  }
+  #support-agent-widget {
+    bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    right: 0.5rem;
+  }
+  #support-agent-widget > div:last-child button[onclick*="toggleAgentChat"] {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  #agent-tooltip {
+    display: none !important;
+  }
 }
 
 /* Escritorio: enlaces del menú principal en una sola línea */

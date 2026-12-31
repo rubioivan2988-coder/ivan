@@ -102,27 +102,27 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
+<body class="min-h-screen flex flex-col overflow-x-hidden">
   <a href="#delete-main" class="skip-link" data-lang-es="Saltar al contenido principal" data-lang-en="Skip to main content">Saltar al contenido principal</a>
 
-  <header class="sticky top-0 z-40 px-4 sm:px-6 pt-4">
-    <nav class="max-w-4xl mx-auto vision-glass rounded-full px-5 py-3 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2.5 group shrink-0">
-        <svg class="w-8 h-8 rounded-xl shadow-sm" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <header class="sticky top-0 z-40 px-2.5 sm:px-6 pt-3 sm:pt-4">
+    <nav class="max-w-4xl mx-auto vision-glass rounded-full px-3 sm:px-5 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4 min-w-0">
+      <a href="index.html" class="flex items-center gap-2 group min-w-0 shrink">
+        <svg class="w-8 h-8 rounded-xl shadow-sm shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect width="64" height="64" rx="18" fill="#0F172A"/>
           <path d="M32 12l18 9v13c0 12.5-8.5 21.5-18 23-9.5-1.5-18-10.5-18-23V21l18-9z" stroke="#38BDF8" stroke-width="4.5" stroke-linejoin="round"/>
           <path d="M25 33l5 5 10-11" stroke="#6EE7B7" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <div class="leading-tight">
-          <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-ink block">Guardian Senior AI</span>
+        <div class="leading-tight min-w-0">
+          <span class="font-display font-extrabold text-xs sm:text-base tracking-tight text-ink block truncate">Guardian Senior AI</span>
           <span class="hidden sm:block text-[10px] font-semibold text-slatebody">RubioIIA Services LLC</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-3">
-        <a href="index.html" class="text-xs font-bold text-slatebody hover:text-ink transition-colors" data-lang-es="Inicio" data-lang-en="Home">Inicio</a>
-        <a href="beta.html" class="hidden sm:inline text-xs font-bold text-slatebody hover:text-cobalt transition-colors" data-lang-es="Centro Beta" data-lang-en="Beta Center">Centro Beta</a>
-        <a href="privacy.html" class="text-xs font-bold text-slatebody hover:text-cobalt transition-colors" data-lang-es="Privacidad" data-lang-en="Privacy">Privacidad</a>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="index.html" class="text-[11px] sm:text-xs font-bold text-slatebody hover:text-ink transition-colors whitespace-nowrap" data-lang-es="Inicio" data-lang-en="Home">Inicio</a>
+        <a href="beta.html" class="hidden sm:inline text-xs font-bold text-slatebody hover:text-cobalt transition-colors whitespace-nowrap" data-lang-es="Centro Beta" data-lang-en="Beta Center">Centro Beta</a>
+        <a href="privacy.html" class="hidden sm:inline text-xs font-bold text-slatebody hover:text-cobalt transition-colors whitespace-nowrap" data-lang-es="Privacidad" data-lang-en="Privacy">Privacidad</a>
         <div class="lang-switch" data-lang="es" role="group" aria-label="Language switcher">
           <div class="lang-pill"></div>
           <button type="button" onclick="setLanguage('es')" class="lang-btn text-white" data-lang-btn="es">ES</button>

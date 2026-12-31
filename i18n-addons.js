@@ -29,6 +29,9 @@
       es: {
         pageTitle: 'Guardian Senior AI — Más independencia para ellos. Más tranquilidad para quienes los aman.',
         skipToMain: 'Saltar al contenido principal',
+        navMainAria: 'Navegación principal',
+        healthTabsAria: 'Módulos de salud y bienestar',
+        geoRadiusSliderAria: 'Radio de Zona Segura entre 50 y 500 metros',
         navApp: 'La App',
         navPeace: '¿Cómo está hoy?',
         navShield: 'SOS y Escudo',
@@ -340,6 +343,9 @@
       en: {
         pageTitle: 'Guardian Senior AI — More independence for them. More peace of mind for those who love them.',
         skipToMain: 'Skip to main content',
+        navMainAria: 'Main navigation',
+        healthTabsAria: 'Health and wellness modules',
+        geoRadiusSliderAria: 'Safe Zone radius between 50 and 500 meters',
         navApp: 'The App',
         navPeace: 'How Are They Today?',
         navShield: 'SOS & Shield',

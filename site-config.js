@@ -51,8 +51,8 @@
           trialDays: 7,
           hasFreeBasicTier: true,
           monthlyBase: 4.99,
-          extraSeniorMonthly: null, // Pendiente de confirmación comercial en Google Play
-          extraSeniorConfirmed: false,
+          extraSeniorMonthly: 4.99,
+          extraSeniorConfirmed: true,
           realAnnualSubscription: null,
           realAnnualAvailableInStore: false,
           includedFamilyPerSenior: 5,

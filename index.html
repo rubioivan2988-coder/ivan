@@ -525,7 +525,7 @@
           </div>
         </a>
 
-        <nav aria-label="Navegación principal" class="hidden xl:flex items-center gap-5 text-xs font-bold text-slatebody">
+        <nav aria-label="Navegación principal" data-i18n-aria="navMainAria" class="hidden xl:flex items-center gap-5 text-xs font-bold text-slatebody">
           <a href="#la-app" class="hover:text-ink transition-colors py-2" data-i18n="navApp">La App</a>
           <a href="#panel-familiar" class="hover:text-ink transition-colors py-2" data-i18n="navPeace">¿Cómo está hoy?</a>
           <a href="#escudo" class="hover:text-ink transition-colors py-2" data-i18n="navShield">SOS y Escudo</a>
@@ -1345,7 +1345,7 @@
                   <span data-i18n="geoZoneNameLabel">Zona: «Casa Jardín» (Dato ficticio)</span>
                   <span id="geo-radius-val" class="text-cobalt">150 m</span>
                 </div>
-                <input id="geo-radius-slider" type="range" min="50" max="500" step="25" value="150" oninput="updateSafeZoneRadiusDemo(this.value)" class="gsai-slider" aria-label="Radio de Zona Segura entre 50 y 500 metros" />
+                <input id="geo-radius-slider" type="range" min="50" max="500" step="25" value="150" oninput="updateSafeZoneRadiusDemo(this.value)" class="gsai-slider" aria-label="Radio de Zona Segura entre 50 y 500 metros" data-i18n-aria="geoRadiusSliderAria" />
                 <div class="flex justify-between text-[10.5px] font-semibold text-slatebody">
                   <span>50 m</span>
                   <span data-i18n="geoRadiusHint">Radio configurable</span>
@@ -1480,7 +1480,7 @@
         </div>
 
         <!-- 5 Accessible Large Module Tabs -->
-        <div role="tablist" aria-label="Módulos de salud y bienestar" class="flex flex-wrap justify-center gap-2 reveal">
+        <div role="tablist" aria-label="Módulos de salud y bienestar" data-i18n-aria="healthTabsAria" class="flex flex-wrap justify-center gap-2 reveal">
           <button type="button" role="tab" id="suite-tab-medcard" aria-selected="true" aria-controls="suite-panel-medcard" onclick="selectHealthSuiteTab('medcard')" class="suite-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold" data-i18n="tabMedCard">
             🪪 1. Ficha Médica
           </button>

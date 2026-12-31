@@ -132,27 +132,27 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
+<body class="min-h-screen flex flex-col overflow-x-hidden">
   <a href="#beta-main" class="skip-link" data-i18n="skipToMain">Saltar al contenido principal</a>
 
   <!-- Corporate Sticky Header -->
-  <header class="sticky top-0 z-40 px-4 sm:px-6 pt-4">
-    <nav class="max-w-5xl mx-auto vision-glass rounded-full px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-      <a href="index.html" class="flex items-center gap-2.5 group shrink-0">
-        <svg class="w-9 h-9 rounded-xl shadow-sm" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <header class="sticky top-0 z-40 px-2.5 sm:px-6 pt-3 sm:pt-4">
+    <nav class="max-w-5xl mx-auto vision-glass rounded-full px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-3 min-w-0">
+      <a href="index.html" class="flex items-center gap-2 group min-w-0 shrink">
+        <svg class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl shadow-sm shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect width="64" height="64" rx="18" fill="#0F172A"/>
           <path d="M32 12l18 9v13c0 12.5-8.5 21.5-18 23-9.5-1.5-18-10.5-18-23V21l18-9z" stroke="#38BDF8" stroke-width="4.5" stroke-linejoin="round"/>
           <path d="M25 33l5 5 10-11" stroke="#6EE7B7" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <div class="leading-tight">
-          <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-ink block">Guardian Senior AI</span>
-          <span class="text-[10px] font-bold uppercase tracking-wider text-slatebody" data-i18n="headerSub">RubioIIA Services LLC · Release Center</span>
+        <div class="leading-tight min-w-0">
+          <span class="font-display font-extrabold text-xs sm:text-base tracking-tight text-ink block truncate">Guardian Senior AI</span>
+          <span class="hidden sm:block text-[10px] font-bold uppercase tracking-wider text-slatebody" data-i18n="headerSub">RubioIIA Services LLC · Release Center</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-2.5 sm:gap-4">
-        <a href="index.html" class="text-xs font-bold text-slatebody hover:text-ink transition-colors" data-i18n="navHome">← Volver al inicio</a>
-        <a href="index.html#permisos" class="hidden sm:inline text-xs font-bold text-slatebody hover:text-cobalt transition-colors" data-i18n="navPerms">Guía de permisos</a>
+      <div class="flex items-center gap-2 sm:gap-4 shrink-0">
+        <a href="index.html" class="text-[11px] sm:text-xs font-bold text-slatebody hover:text-ink transition-colors whitespace-nowrap" data-i18n="navHome">← Volver al inicio</a>
+        <a href="index.html#permisos" class="hidden sm:inline text-xs font-bold text-slatebody hover:text-cobalt transition-colors whitespace-nowrap" data-i18n="navPerms">Guía de permisos</a>
         <div class="lang-switch" id="lang-switch" data-lang="es" role="group" aria-label="Selector de idioma">
           <div class="lang-pill"></div>
           <button type="button" onclick="setLanguage('es')" class="lang-btn text-white" data-lang-btn="es">ES</button>
@@ -316,7 +316,7 @@
           </button>
         </div>
         <p class="text-[11px] text-slatebody leading-relaxed border-t border-black/5 pt-2" data-i18n="certNote">
-          <strong>Firma del paquete Beta:</strong> Certificado de Acceso Anticipado SHA-1 <code>87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (conservado para actualizar pruebas familiares sin conflicto de firma). La distribución comercial en Google Play utiliza la llave oficial de producción de RubioIIA Services LLC.
+          <strong>Firma del paquete Beta:</strong> Certificado de Acceso Anticipado SHA-1 <code class="break-all">87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (conservado para actualizar pruebas familiares sin conflicto de firma). La distribución comercial en Google Play utiliza la llave oficial de producción de RubioIIA Services LLC.
         </p>
       </div>
     </section>
@@ -514,7 +514,7 @@
           shaLabel: 'Huella Criptográfica SHA-256 del APK (81,268,051 bytes)',
           copyShaBtn: 'Copiar SHA-256',
           copiedShaBtn: '✓ SHA-256 copiado',
-          certNote: '<strong>Firma del paquete Beta:</strong> Certificado de Acceso Anticipado SHA-1 <code>87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (conservado para actualizar pruebas familiares sin conflicto de firma). La distribución comercial en Google Play utiliza la llave oficial de producción de RubioIIA Services LLC.',
+          certNote: '<strong>Firma del paquete Beta:</strong> Certificado de Acceso Anticipado SHA-1 <code class="break-all">87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (conservado para actualizar pruebas familiares sin conflicto de firma). La distribución comercial en Google Play utiliza la llave oficial de producción de RubioIIA Services LLC.',
           guideEyebrow: 'Guía de Instalación Responsable',
           guideTitle: 'Cómo verificar e instalar la versión Beta de forma segura en 4 pasos',
           guideSub: 'Marca cada paso conforme lo completes. Nunca instales archivos APK recibidos fuera del dominio oficial https://guardianseniorai.com.',
@@ -586,7 +586,7 @@
           shaLabel: 'APK SHA-256 Cryptographic Checksum (81,268,051 bytes)',
           copyShaBtn: 'Copy SHA-256',
           copiedShaBtn: '✓ SHA-256 copied',
-          certNote: '<strong>Beta package signature:</strong> Early Access certificate SHA-1 <code>87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (maintained so family testers can install updates seamlessly). The Google Play commercial edition uses RubioIIA Services LLC’s official production upload key.',
+          certNote: '<strong>Beta package signature:</strong> Early Access certificate SHA-1 <code class="break-all">87:C7:39:5D:63:29:29:71:7D:B0:45:13:2D:AE:76:84:F4:D9:BA:CF</code> (maintained so family testers can install updates seamlessly). The Google Play commercial edition uses RubioIIA Services LLC’s official production upload key.',
           guideEyebrow: 'Responsible Installation Guide',
           guideTitle: 'How to safely verify and install the Beta release in 4 steps',
           guideSub: 'Check off each step as you go. Never install APK files received outside the official https://guardianseniorai.com domain.',
