@@ -181,7 +181,7 @@
       if (p.extraSeniorConfirmed && plan1.extraUnitFormatted) {
         el.textContent = '+' + plan1.extraUnitFormatted;
       } else {
-        el.textContent = isEn() ? 'TBD' : 'Por confirmar';
+        el.textContent = isEn() ? 'Coming soon' : 'Próximamente';
       }
     });
 
