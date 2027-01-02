@@ -1375,7 +1375,7 @@
     const en = lang === 'en';
     const text = (rawText || '').trim();
     const lower = text.toLowerCase();
-    const plan1 = window.GSAI_PRICING ? window.GSAI_PRICING.calculatePlan(1) : { monthlyBaseFormatted: '$2.99', trialDays: 7, includedFamilyPerSenior: 5, calculatedAnnualFormatted: '$35.88' };
+    const plan1 = window.GSAI_PRICING ? window.GSAI_PRICING.calculatePlan(1) : { monthlyBaseFormatted: '$4.99', trialDays: 7, includedFamilyPerSenior: 5, calculatedAnnualFormatted: '$59.88' };
 
     // 0. Guardrail de seguridad: NUNCA aceptar contraseñas, códigos OTP/bancarios ni datos sensibles
     if (/(\b\d{4,16}\b|contraseñ|password|clave|pin\b|otp\b|ssn|seguro social|tarjeta de cr[eé]dito|cvv)/i.test(lower)) {

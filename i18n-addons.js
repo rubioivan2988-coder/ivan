@@ -10,7 +10,7 @@
   function buildI18nAddons() {
     const plan1 = window.GSAI_PRICING
       ? window.GSAI_PRICING.calculatePlan(1)
-      : { monthlyBaseFormatted: '$2.99', trialDays: 7, includedFamilyPerSenior: 5, calculatedAnnualFormatted: '$35.88' };
+      : { monthlyBaseFormatted: '$4.99', trialDays: 7, includedFamilyPerSenior: 5, calculatedAnnualFormatted: '$59.88' };
     const base = plan1.monthlyBaseFormatted;
     const days = plan1.trialDays;
     const fam = plan1.includedFamilyPerSenior;
